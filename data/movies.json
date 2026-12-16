@@ -1,110 +1,7 @@
 {
-  "updated_at": "2026-12-15T00:40:49.617877",
+  "updated_at": "2026-12-16T01:57:29.241582",
   "count": 1000,
   "movies": [
-    {
-      "channel_id": "Polsat",
-      "channel_name": "Polsat",
-      "title": "7 sekund",
-      "start_time": "2026-12-13T01:05:00",
-      "end_time": "2026-12-13T03:10:00",
-      "category": "film sensacyjny",
-      "year": 2005,
-      "tmdb": {
-        "tmdb_id": 9721,
-        "title": "7 Sekund",
-        "year": "2005",
-        "poster": "https://image.tmdb.org/t/p/w500/fqIEnDqStEyfh8Rf3vIYaivDT0n.jpg",
-        "rating": 5.463,
-        "overview": "Kapitan Jack Tolliver (Wesley Snipes) jest byłym komandosem z oddziału Delta Force. Przeprowadza perfekcyjnie zaplanowany napad na samochód pancerny przewożący bezcenny obraz Van Gogha. Jednak jeden z członków jego grupy wpada w ręce rosyjskich gangsterów, którzy roszczą sobie prawa do tego samego skoku. Teraz Tolliverowi pozostaje jedno: przeprowadzenie samobójczej misji ratunkowej, w której wrogowie stają się sprzymierzeńcami, najlepszy przyjaciel może okazać się najgorszym koszmarem a przetrwanie jest najtrudniejszą ze sztuk."
-      }
-    },
-    {
-      "channel_id": "Polsat",
-      "channel_name": "Polsat",
-      "title": "Świat według Kiepskich - Zagraniczniak",
-      "start_time": "2026-12-13T03:10:00",
-      "end_time": "2026-12-13T03:45:00",
-      "category": "serial komediowy",
-      "year": 2014
-    },
-    {
-      "channel_id": "Polsat",
-      "channel_name": "Polsat",
-      "title": "Świat według Kiepskich - Nacopoco",
-      "start_time": "2026-12-13T03:45:00",
-      "end_time": "2026-12-13T04:40:00",
-      "category": "serial komediowy",
-      "year": 2014
-    },
-    {
-      "channel_id": "Polsat",
-      "channel_name": "Polsat",
-      "title": "Hotel Transylwania 2",
-      "start_time": "2026-12-13T12:25:00",
-      "end_time": "2026-12-13T14:10:00",
-      "category": "film animowany",
-      "year": 2015,
-      "tmdb": {
-        "tmdb_id": 159824,
-        "title": "Hotel Transylwania 2",
-        "year": "2015",
-        "poster": "https://image.tmdb.org/t/p/w500/eKMSbiw8BEzLPTuPItvkh5vQj7u.jpg",
-        "rating": 6.768,
-        "overview": "Film \"Hotel Transylwania 2\" to kontynuacja przeboju z 2012 roku, opowiadającego o hotelu prowadzonym przez hrabiego Drakulę. Za reżyserie odpowiada twórca pierwszej części Genndy Tartakovsky, a głównym postacią głosu użyczą m.in. Adam Sandler, Selena Gomez oraz Steve Buscemi."
-      }
-    },
-    {
-      "channel_id": "Polsat",
-      "channel_name": "Polsat",
-      "title": "Klik: I robisz, co chcesz",
-      "start_time": "2026-12-13T14:10:00",
-      "end_time": "2026-12-13T16:30:00",
-      "category": "komedia",
-      "year": 2006,
-      "tmdb": {
-        "tmdb_id": 9339,
-        "title": "Klik: I robisz, co chcesz",
-        "year": "2006",
-        "poster": "https://image.tmdb.org/t/p/w500/gcBgdbBzpCu7wnsgiMd3wUatIXu.jpg",
-        "rating": 6.3,
-        "overview": "Goniący za karierą architekt otrzymuje od nowo poznanego sprzedawcy pilota, dzięki któremu może kontrolować różne części swojego życia."
-      }
-    },
-    {
-      "channel_id": "Polsat",
-      "channel_name": "Polsat",
-      "title": "Psy 3. W imię zasad",
-      "start_time": "2026-12-13T20:00:00",
-      "end_time": "2026-12-13T22:45:00",
-      "category": "film sensacyjny",
-      "year": 2020,
-      "tmdb": {
-        "tmdb_id": 642700,
-        "title": "Psy 3: W imię zasad",
-        "year": "2020",
-        "poster": "https://image.tmdb.org/t/p/w500/zACDb1jD9P5M6R5lW6XC0tCwGAS.jpg",
-        "rating": 6.615,
-        "overview": "Po 25 latach odsiadki Franz Maurer wychodzi z więzienia i wkracza w nową Polskę, w której nic nie jest takie, jak zapamiętał. Kto i co czeka na człowieka, który przez ostatnie ćwierć wieku… nie robił nic? Jak odnajdzie się w świecie, w którym dawne zasady i lojalność przestały obowiązywać? Tego dowiemy się, gdy los ponownie połączy Franza i \"Nowego\". Ich spotkanie zmieni wszystko."
-      }
-    },
-    {
-      "channel_id": "Polsat",
-      "channel_name": "Polsat",
-      "title": "Ciacho",
-      "start_time": "2026-12-13T22:45:00",
-      "end_time": "2026-12-14T01:10:00",
-      "category": "komedia",
-      "year": 2010,
-      "tmdb": {
-        "tmdb_id": 38372,
-        "title": "Ciacho",
-        "year": "2010",
-        "poster": "https://image.tmdb.org/t/p/w500/4iQdZH7NV1m9AI6Qgl3PVnhjNlS.jpg",
-        "rating": 3.681,
-        "overview": "Basia to dziewczyna, która potrafi rzucić na kolana niejednego strongmana. Tymczasem jej bracia są… trochę inni. Dawid – zna się na modzie lepiej od Beckhama, Karolek – marzy by być jak Rambo i walczyć niczym Ninja. Krzyś – to pantoflarz i doskonały kucharz w jednym, który żyje na zwolnionych obrotach. Kiedy jednak Basia wpadnie w tarapaty, a jej narzeczony Jan ujawni swoje prawdziwe oblicze, nieporadni, ale zdeterminowani bracia zrobią wszystko, żeby uratować ukochaną siostrę. Zanim jednak wywrócą cały świat do góry nogami na drodze spotkają kilka nieplanowanych zwrotów akcji i… intrygujących kobiet. Zdecydowana bizneswoman, roztrzepana adwokat i seksowna pani psycholog nie oprą się wdziękom trzech braci."
-      }
-    },
     {
       "channel_id": "Polsat",
       "channel_name": "Polsat",
@@ -258,7 +155,7 @@
         "title": "Telefon",
         "year": "2003",
         "poster": "https://image.tmdb.org/t/p/w500/qPx1xbMOgoZSgkeIsQZB0QsAYc1.jpg",
-        "rating": 6.884,
+        "rating": 6.9,
         "overview": "Stu Shepard, cwaniak, oszust i krętacz, pracujący w branży reklamowej. Jego życie jest jednym wielkim kłamstwem - od tandetnego garnituru, podrabianego zegarka po życie zawodowe. Nawet w małżeństwie Stu nie potrafi być uczciwy, codziennie dzwoni do pięknej Pam z budki telefonicznej, która znajduje się na Manhattanie. Pewnego dnia, gdy kończy jedną z takich rozmów, słyszy dzwonek. Gdy odbiera, twardy, zimny głos mówi \"Jeśli odłożysz słuchawkę, zginiesz\". Tak zaczyna się największy koszmar Stu, który zmieni jego życie na zawsze. Albo je skończy. Gdy kilka metrów od automatu zabity zostaje miejscowy alfons, zjawia się policja. Bohater jest uwięziony w ciasnej budce telefonicznej i ma coraz mniej czasu by przechytrzyć psychopatę i przekonać policję, że nie jest mordercą."
       }
     },
@@ -338,7 +235,7 @@
         "title": "Zakochany bez pamięci",
         "year": "2004",
         "poster": "https://image.tmdb.org/t/p/w500/n6QrMP8FjQyWOfdfJnaemhNrp6a.jpg",
-        "rating": 8.091,
+        "rating": 8.1,
         "overview": "Joel odkrywa, że jego wieloletnia dziewczyna Clementine, po rozpadnięciu się ich związku poddała się eksperymentalnej operacji doktora Howarda Mierzwiaka, polegającej na wymazaniu z pamięci wszelkich wspomnień o swoim byłym ukochanym. Sfrustrowany tym faktem, postanawia skontaktować się z tajemniczym psychiatrą, aby również poddać się kuracji i wymazać ze swojej pamięci Clementine. Jednak w trakcie zabiegu, gdy wspomnienia Joela zaczynają stopniowo zanikać, przekonuje się, że wciąż kocha Clementine i tak naprawdę nie chce wyrzucać jej ze swojego umysłu. Ponieważ doktor Mierzwiak i jego współpracownicy ani myślą przerywać operacji, Joel stara się schować wspomnienia wspólnej przeszłości z Clementine w innych zakamarkach pamięci."
       }
     },
@@ -372,7 +269,7 @@
         "title": "Opancerzony",
         "year": "2009",
         "poster": "https://image.tmdb.org/t/p/w500/eYkRuuZsJmTRxSGBb7k4CzGzSWy.jpg",
-        "rating": 5.754,
+        "rating": 5.8,
         "overview": "Ochroniarz-żółtodziób w opancerzonej furgonetce bankowej zostaje przymuszony, przez swoich współpracowników-weteranów, do kradzieży ciężarówki zawierającej 42 miliony dolarów. Ale drobny problem w ich, ponoć niezawodnym planie, rozdziela grupę, co prowadzi do krwawego zajścia."
       }
     },
@@ -584,7 +481,7 @@
         "title": "Królestwo niebieskie",
         "year": "2005",
         "poster": "https://image.tmdb.org/t/p/w500/tDMMmAHTBx23voum8kRq8DEH7tT.jpg",
-        "rating": 7.111,
+        "rating": 7.1,
         "overview": "Akcja filmu toczy się w czasach wypraw krzyżowych. Po stracie żony i syna, kowal Balian traci także wiarę w Boga. Jego życie zmieniają jednak odwiedziny słynnego rycerza, Godfryda z Ibelinu, ojca Baliana. Obaj wyruszają w drogę do Ziemi Świętej, w której panuje chwilowy rozejm między chrześcijanami i muzułmanami. Podczas tej podróży, pod wpływem ojca, Balian przeistacza się w prawdziwego rycerza. W Jerozolimie spotyka go jednak kolejna tragedia..."
       }
     },
@@ -672,7 +569,7 @@
         "title": "Czarownica 2",
         "year": "2019",
         "poster": "https://image.tmdb.org/t/p/w500/1NbwxA7xdk0HJBjuW7vR3KKBKSd.jpg",
-        "rating": 7.3,
+        "rating": 7.285,
         "overview": "Akcja filmu rozpoczyna się kilka lat po wydarzeniach \"Czarownicy\" Już wiemy co utwardziło serce słynnej negatywnej bohaterki Disneya i sprawiło, że rzuciła przekleństwo na maleńką księżniczkę Aurorę. Tym razem zagłębimy się w relacje między Diaboliną i Aurorą, które będą zawierać nowe sojusze oraz staną w obliczu silnych przeciwników w walce o ocalenie wrzosowisk oraz żyjących na nich magicznych stworzeń."
       }
     },
@@ -689,103 +586,86 @@
         "title": "Dzień, w którym Zatrzymała się Ziemia",
         "year": "2008",
         "poster": "https://image.tmdb.org/t/p/w500/p87GaNXjVeyBoXaL4wZkUjOqbhV.jpg",
-        "rating": 5.7,
+        "rating": 5.67,
         "overview": "Do Ziemi zbliża się niezidentyfikowany obiekt pędzący z prędkością 30 00 km/s. Ludzkość staje w obliczu zagłady ponieważ obiekt ten ma uderzyć w samo centrum Nowego Jorku. Niespodziewanie obiekt zwalnia i ląduje w parku, do którego zostają skierowanie wojsko, policja oraz naukowcy w celu zbadania kuli. Z kuli wyłania się postać Klaatu. Prowadzone są na nim badania aby dowiedzieć się w jakim celu kula wylądowała na Ziemi. Klaatu przybywa aby uratować Ziemię. Jednak ratowanie Ziemi wiąże się również z zagładą ludzkości. Helen Benson przewodnicząca grupie naukowców, zrobi wszystko aby go przed tym powstrzymać."
       }
     },
     {
-      "channel_id": "TVN",
-      "channel_name": "TVN",
-      "title": "Skok na głęboką wodę",
-      "start_time": "2026-12-13T01:00:00",
-      "end_time": "2026-12-13T03:25:00",
-      "category": "thriller",
-      "year": 2021,
+      "channel_id": "Polsat",
+      "channel_name": "Polsat",
+      "title": "W pogoni za zemstą",
+      "start_time": "2026-12-19T00:50:00",
+      "end_time": "2026-12-19T02:55:00",
+      "category": "film sensacyjny",
+      "year": 2010,
       "tmdb": {
-        "tmdb_id": 630004,
-        "title": "Skok na głęboką wodę",
-        "year": "2021",
-        "poster": "https://image.tmdb.org/t/p/w500/kWhXubAiIcHW0xn5GThflqaKZqh.jpg",
-        "rating": 6.786,
-        "overview": "Madryt, Hiszpania, 2010 rok. Podczas gdy całe miasto śledzi udany udział drużyny narodowej w Mistrzostwach Świata w piłce nożnej, grupa zuchwałych złodziei szuka drogi do jednego z najbardziej bezpiecznych i strzeżonych miejsc na świecie."
+        "tmdb_id": 41283,
+        "title": "W pogoni za zemstą",
+        "year": "2010",
+        "poster": "https://image.tmdb.org/t/p/w500/xcTCbihGqXyuUhiNshEIz8ocyYc.jpg",
+        "rating": 6.354,
+        "overview": "Po 10 latach spędzonych w więzieniu, Driver (Dwayne Johnson) myśli tylko o jednym – znalezieniu osób odpowiedzialnych za brutalne morderstwo jego brata. Teraz, jako wolny człowiek motywowany straszną myślą, rozpoczyna polowanie na wszystkie osoby zamieszane w tę zbrodnię. Tuż za nim podąża jednak dwóch mężczyzn, którzy zrobią wszystko, by go powstrzymać – policyjny weteran (Billy Bob Thornton) i zawodowy zabójca (Oliver Jackson-Cohen), który w swoim przeciwniku znajduje godnego rywala. Rozpoczyna się wielka rozgrywka, bowiem łowca stał się właśnie zwierzyną.  [opis dystrybutora dvd]"
       }
     },
     {
-      "channel_id": "TVN",
-      "channel_name": "TVN",
-      "title": "Jak to jest zrobione - Ekrany akustyczne, pralki ładowane od frontu, bourbon",
-      "start_time": "2026-12-13T04:45:00",
-      "end_time": "2026-12-13T05:15:00",
-      "category": "serial dokumentalny",
-      "year": 2013
+      "channel_id": "Polsat",
+      "channel_name": "Polsat",
+      "title": "Nasz nowy dom",
+      "start_time": "2026-12-19T02:55:00",
+      "end_time": "2026-12-19T04:00:00",
+      "category": "reality show",
+      "year": 2025
     },
     {
-      "channel_id": "TVN",
-      "channel_name": "TVN",
-      "title": "Kuchenne rewolucje - Tarnowskie Góry - Art-smaku",
-      "start_time": "2026-12-13T06:10:00",
-      "end_time": "2026-12-13T07:10:00",
+      "channel_id": "Polsat",
+      "channel_name": "Polsat",
+      "title": "Kabaretowa Ekstraklasa",
+      "start_time": "2026-12-19T04:00:00",
+      "end_time": "2026-12-19T04:40:00",
       "category": "program rozrywkowy",
-      "year": 2024
+      "year": 2017
     },
     {
-      "channel_id": "TVN",
-      "channel_name": "TVN",
-      "title": "Charlie i fabryka czekolady",
-      "start_time": "2026-12-13T12:45:00",
-      "end_time": "2026-12-13T15:15:00",
-      "category": "komedia przygodowa",
-      "year": 2005,
+      "channel_id": "Polsat",
+      "channel_name": "Polsat",
+      "title": "Avengers: Koniec gry",
+      "start_time": "2026-12-19T12:40:00",
+      "end_time": "2026-12-19T16:30:00",
+      "category": "film SF",
+      "year": 2019,
       "tmdb": {
-        "tmdb_id": 118,
-        "title": "Charlie i fabryka czekolady",
-        "year": "2005",
-        "poster": "https://image.tmdb.org/t/p/w500/7I7hMCmNC9FCEdStfk2kdB2Ltha.jpg",
-        "rating": 7.036,
-        "overview": "Większość kolacji w domu Bucketów to cienki kapuśniak, którym mały Charlie z radością dzieli się ze swoją matką, ojcem i wszystkimi dziadkami. Ich dom jest mały, pochylony i niezbyt ładny, lecz z całą pewnością nie brakuje w nim miłości. Każdego wieczora, ostatnią rzeczą, jaką Charlie widzi przez swoje okno, jest wielka fabryka. Zasypia marząc o tym, co może być w środku. Od niemal piętnastu lat nikt nie widział, by z fabryki wychodził chociaż jeden robotnik, nikt też nie widział samego Willy'ego Wonka, choć - w tajemniczy sposób - fabryka nadal produkowała olbrzymie ilości czekolady, którą wysyłano do sklepów na całym świecie. Pewnego dnia Willy Wonka ogłosił ważną wiadomość. Otworzy bramy swojej fabryki i wyjawi \"wszelkie swe tajemnice i czary\" pięciu szczęśliwym dzieciom, które znajdą złote kupony, ukryte w opakowaniach pięciu losowo wybranych batoników czekoladowych Wonka."
+        "tmdb_id": 299534,
+        "title": "Avengers: Koniec gry",
+        "year": "2019",
+        "poster": "https://image.tmdb.org/t/p/w500/7It0CFUs7MxZKzFFHQzyXeNs0C5.jpg",
+        "rating": 8.246,
+        "overview": "Po dramatycznych wydarzeniach z filmu \"Avengers: Wojna bez granic\" Iron Man samotnie dryfuje po kosmosie, połowa superbohaterów przestała istnieć, a Kapitan Ameryka próbuje pogodzić się z porażką. Świat już nigdy nie będzie taki sam, a ocaleni muszą nauczyć się żyć w nowych warunkach. Nie wszyscy jednak dają za wygraną. Gdy w bazie Avengers pojawia się Ant-Man, w głowach herosów rodzi się szalony plan zmiany obecnego stanu rzeczy. Czy jest możliwe odwrócenie \"Efektu Thanosa\" i przywrócenie do naszego świata tych, co odeszli? Iron Man, Kapitan Ameryka, Thor, Hulk, Czarna Wdowa i pozostali zbierają się ponownie, żeby wyruszyć w pełną przygód podróż po najważniejszych momentach w historii Avengers."
       }
     },
     {
-      "channel_id": "TVN",
-      "channel_name": "TVN",
-      "title": "Kuchenne rewolucje - Marklowice Górne - Przystań na Kępce",
-      "start_time": "2026-12-13T18:00:00",
-      "end_time": "2026-12-13T19:00:00",
+      "channel_id": "Polsat",
+      "channel_name": "Polsat",
+      "title": "Kabaret na żywo. Chyba Czesuaf",
+      "start_time": "2026-12-19T19:55:00",
+      "end_time": "2026-12-19T22:00:00",
       "category": "program rozrywkowy",
       "year": 2025
     },
     {
-      "channel_id": "TVN",
-      "channel_name": "TVN",
-      "title": "Harry Potter i Książę Półkrwi",
-      "start_time": "2026-12-13T19:45:00",
-      "end_time": "2026-12-13T23:05:00",
-      "category": "film przygodowy",
-      "year": 2009,
+      "channel_id": "Polsat",
+      "channel_name": "Polsat",
+      "title": "Ghost Rider",
+      "start_time": "2026-12-19T23:40:00",
+      "end_time": "2026-12-20T02:00:00",
+      "category": "thriller",
+      "year": 2007,
       "tmdb": {
-        "tmdb_id": 767,
-        "title": "Harry Potter i Książę Półkrwi",
-        "year": "2009",
-        "poster": "https://image.tmdb.org/t/p/w500/lRzXVktAIzOh509zALQf1Zhhsh8.jpg",
-        "rating": 7.681,
-        "overview": "Lord Voldemort zaciska swoją złowieszczą pętlę wokół świata Mugoli i czarodziejów, a Hogwart przestaje być – jak dawniej - bezpieczną przystanią. Harry podejrzewa, że niebezpieczeństwo może czaić się w samym zamku, ale Dumbledorowi zależy raczej na przygotowaniu go do ostatecznego starcia, które jego zdaniem nastąpi niebawem. Razem usiłują znaleźć broń zdolną skruszyć zapory Voldemorta. Harry’emu coraz bardziej podoba się Ginny... niestety, Dean Thomas jest nią również zainteresowany. Lavender Brown dochodzi do wniosku, że Ron jest jej przeznaczeniem, nie bierze tylko pod uwagę czekoladek Romildy Vane! No i oczywiście Hermiona, przeżywająca męki zazdrości, lecz zdecydowana nie ujawniać uczuć. Gdy romanse kwitną, tylko jeden uczeń pozostaje wyniosły i obojętny. Postanowił wywrzeć swoje niezatarte – choć mroczne – piętno na życiu Akademii. Miłość wisi w powietrzu, lecz za nią czai się dramat i Hogwart być może już nigdy nie będzie taki jak przedtem."
-      }
-    },
-    {
-      "channel_id": "TVN",
-      "channel_name": "TVN",
-      "title": "Zabójcy",
-      "start_time": "2026-12-13T23:05:00",
-      "end_time": "2026-12-14T01:40:00",
-      "category": "film sensacyjny",
-      "year": 1995,
-      "tmdb": {
-        "tmdb_id": 9691,
-        "title": "Zabójcy",
-        "year": "1995",
-        "poster": "https://image.tmdb.org/t/p/w500/pRXmgxnKYuIWK1aQhLa3xQVwUGf.jpg",
-        "rating": 6.502,
-        "overview": "Świat Roberta (Sylvester Stallone) to niebezpieczne miejsce, w którym przeżyć może jedynie ten, kto żyje w całkowitej izolacji. Przez długie lata najlepszy specjalista od zabijania ma zamiar wykorzystać całą swą wiedzę by zerwać z przeszłością. Miguel Bain (Antonio Banderas) żyje tylko wtedy, gdy obmyśla misterny plan i gdy czuje dreszcz emocji towarzyszący zabijaniu. Wiedząc o tym, w jaki sposób Rath przejął tytuł najlepszego, Bain postanawia powtórzyć historię...  [opis dystrybutora dvd]"
+        "tmdb_id": 1250,
+        "title": "Ghost Rider",
+        "year": "2007",
+        "poster": "https://image.tmdb.org/t/p/w500/t7POKXYq4WhFlwODxKVIqvEpSVg.jpg",
+        "rating": 5.627,
+        "overview": "Dawno temu, gwiazda kaskaderki motocyklowej, Johnny Blaze (Nicolas Cage), zawarł pakt z diabłem, aby chronić tych, których kochał najbardziej: ojca i ukochaną z dzieciństwa, Roxanne (Eva Mendes). Teraz diabeł upomniał się o swoją własność. Za dnia Johnny jest kierowcą motocyklowym... a w nocy, w obecności szatana, staje się Ghost Riderem, piekielnym łowcą zbuntowanych demonów. Zmuszony do wykonywania poleceń szatana, Johnny pragnie za wszelką cenę stawić czoła swojemu przeznaczeniu i wykorzystać klątwę oraz swoją nadprzyrodzoną moc, aby chronić niewinnych."
       }
     },
     {
@@ -907,7 +787,7 @@
         "title": "Czerwona jedynka",
         "year": "2024",
         "poster": "https://image.tmdb.org/t/p/w500/8xfBpl0zisD9wgEvJ1o1egHx5Ep.jpg",
-        "rating": 6.917,
+        "rating": 6.9,
         "overview": "Kiedy Święty Mikołaj – kryptonim: CZERWONA JEDYNKA – zostaje porwany, szef ochrony bieguna północnego musi podjąć współpracę z owianym najgorszą na świecie sławą łowcą nagród. Ich pełne akcji zadanie zabierze ich w podróż po świecie, a wszystko po to, by uratować Boże Narodzenie."
       }
     },
@@ -1004,7 +884,7 @@
         "title": "Diuna",
         "year": "2021",
         "poster": "https://image.tmdb.org/t/p/w500/4L3Dkdujbrq5EKcrVdWEdTEvhtb.jpg",
-        "rating": 7.788,
+        "rating": 7.787,
         "overview": "Diuna opowiada historię niezwykłej, pełnej przygód i emocji podróży Paula Atreidesa (Timothée Chalamet). Temu genialnemu i utalentowanemu młodemu człowiekowi pisane jest wspaniałe przeznaczenie, którego on sam nie jest w stanie pojąć. Najpierw jednak Paul musi się udać na najbardziej niebezpieczną planetę we wszechświecie, żeby ratować rodzinę i rodaków. Na planecie wybucha zażarty konflikt o dostęp do niewystępującej nigdzie indziej, najcenniejszej ze znanych substancji. Wyzwala ona w ludziach ich największy potencjał. Ale wojnę przetrwają tylko ci, którzy pokonają swój strach."
       }
     },
@@ -1250,7 +1130,7 @@
         "title": "Pewnego razu na Dzikim Zachodzie",
         "year": "1968",
         "poster": "https://image.tmdb.org/t/p/w500/1UJi76RRavosnXjLzZqItsIgcsi.jpg",
-        "rating": 8.3,
+        "rating": 8.257,
         "overview": "Jill McBain (Claudia Cardinale) przyjeżdża z Nowego Orleanu do swojego męża, który mieszka w małym miasteczku na Dzikim Zachodzie. Kilka dni przed jej przybyciem McBain i jego dzieci z poprzedniego małżeństwa zostają zamordowani przez bandę Franka (Henry Fonda). Jednak o zbrodnię podejrzewany jest Cheyenne (Jason Robards). W tym czasie w okolicy pojawia się tajemniczy człowiek nazywany \"Harmonijką\" (Charles Bronson)."
       }
     },
@@ -1267,7 +1147,7 @@
         "title": "Wieczór gier",
         "year": "2018",
         "poster": "https://image.tmdb.org/t/p/w500/tOgm8S5DGUW8AGjYxVoWXE3EaZ5.jpg",
-        "rating": 6.8,
+        "rating": 6.851,
         "overview": "Wieczór gier Maksa, Annie i ich przyjaciół przybiera nieoczekiwany obrót, gdy jego przemądrzały brat przygotowuje przerażająco rzeczywistą zagadkę morderstwa."
       }
     },
@@ -1382,403 +1262,88 @@
         "title": "Joker: Folie à Deux",
         "year": "2024",
         "poster": "https://image.tmdb.org/t/p/w500/rc4oXn6mQ1KSwXJo190bFulvHtB.jpg",
-        "rating": 5.399,
+        "rating": 5.4,
         "overview": "Arthur Fleck przebywa w więzieniu Arkham, oczekując na proces za swoje zbrodnie, które popełnił jako Joker. Zmagając się ze swoją podwójną tożsamością, odnajduje prawdziwą miłość, a także muzykę, która zawsze w nim tkwiła."
       }
     },
     {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Miasteczko South Park 16 - Niepewność",
-      "start_time": "2026-12-13T00:00:00",
-      "end_time": "2026-12-13T00:30:00",
-      "category": "serial animowany dla dorosłych",
-      "year": 2012
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Miasteczko South Park 16 - Tubylcem być",
-      "start_time": "2026-12-13T00:30:00",
-      "end_time": "2026-12-13T01:00:00",
-      "category": "serial animowany dla dorosłych",
-      "year": 2012
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Miasteczko South Park 16 - Koszmar na FaceTime",
-      "start_time": "2026-12-13T01:00:00",
-      "end_time": "2026-12-13T01:30:00",
-      "category": "serial animowany dla dorosłych",
-      "year": 2012
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Miasteczko South Park 16 - Postanowienie godne pochwały",
-      "start_time": "2026-12-13T01:30:00",
-      "end_time": "2026-12-13T02:00:00",
-      "category": "serial animowany dla dorosłych",
-      "year": 2012
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Pracoholicy 5 - Zpeyotlowani",
-      "start_time": "2026-12-13T02:00:00",
-      "end_time": "2026-12-13T02:30:00",
-      "category": "serial komediowy",
-      "year": 2011
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Pracoholicy 5 - TACi dzień",
-      "start_time": "2026-12-13T02:30:00",
-      "end_time": "2026-12-13T03:00:00",
-      "category": "serial komediowy",
-      "year": 2011
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Pracoholicy - Siku-miku",
-      "start_time": "2026-12-13T03:00:00",
-      "end_time": "2026-12-13T03:30:00",
-      "category": "serial komediowy",
-      "year": 2011
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Pracoholicy - Niech żyje kosz",
-      "start_time": "2026-12-13T03:30:00",
-      "end_time": "2026-12-13T04:00:00",
-      "category": "serial komediowy",
-      "year": 2011
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Śmieszniej nie będzie 6 - Ała",
-      "start_time": "2026-12-13T04:00:00",
-      "end_time": "2026-12-13T04:30:00",
-      "category": "program rozrywkowy",
-      "year": 2024
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Śmieszniej nie będzie 6 - Pęknięcie",
-      "start_time": "2026-12-13T04:30:00",
-      "end_time": "2026-12-13T05:00:00",
-      "category": "program rozrywkowy",
-      "year": 2024
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Śmieszniej nie będzie 6 - Pierd",
-      "start_time": "2026-12-13T05:00:00",
-      "end_time": "2026-12-13T05:30:00",
-      "category": "program rozrywkowy",
-      "year": 2024
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Śmieszniej nie będzie 6 - Łup",
-      "start_time": "2026-12-13T05:30:00",
-      "end_time": "2026-12-13T06:00:00",
-      "category": "program rozrywkowy",
-      "year": 2024
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Teoria wielkiego podrywu 3 - The Einstein Approximation",
-      "start_time": "2026-12-13T06:00:00",
-      "end_time": "2026-12-13T06:20:00",
-      "category": "serial komediowy",
-      "year": 2009
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Teoria wielkiego podrywu 3 - The Large Hadron Collision",
-      "start_time": "2026-12-13T06:20:00",
-      "end_time": "2026-12-13T06:50:00",
-      "category": "serial komediowy",
-      "year": 2009
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Teoria wielkiego podrywu 3 - The Excelsior Acquisition",
-      "start_time": "2026-12-13T06:50:00",
-      "end_time": "2026-12-13T07:15:00",
-      "category": "serial komediowy",
-      "year": 2009
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Teoria wielkiego podrywu 3 - The Precious Fragmentation",
-      "start_time": "2026-12-13T07:15:00",
-      "end_time": "2026-12-13T07:40:00",
-      "category": "serial komediowy",
-      "year": 2009
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Teoria wielkiego podrywu 3 - The Pants Alternative",
-      "start_time": "2026-12-13T07:40:00",
-      "end_time": "2026-12-13T08:00:00",
-      "category": "serial komediowy",
-      "year": 2009
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Teoria wielkiego podrywu 3 - The Wheaton Recurrence",
-      "start_time": "2026-12-13T08:00:00",
-      "end_time": "2026-12-13T08:30:00",
-      "category": "serial komediowy",
-      "year": 2009
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Teoria wielkiego podrywu 3 - The Spaghetti Catalyst",
-      "start_time": "2026-12-13T08:30:00",
-      "end_time": "2026-12-13T08:55:00",
-      "category": "serial komediowy",
-      "year": 2009
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Teoria wielkiego podrywu 3 - The Plimpton Stimulation",
-      "start_time": "2026-12-13T08:55:00",
-      "end_time": "2026-12-13T09:20:00",
-      "category": "serial komediowy",
-      "year": 2009
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Teoria wielkiego podrywu 4 - Warzywna amplifikacja",
-      "start_time": "2026-12-13T09:20:00",
-      "end_time": "2026-12-13T09:50:00",
-      "category": "serial komediowy",
-      "year": 2010
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Teoria wielkiego podrywu 4 - Kocia substytucja",
-      "start_time": "2026-12-13T09:50:00",
-      "end_time": "2026-12-13T10:10:00",
-      "category": "serial komediowy",
-      "year": 2010
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Teoria wielkiego podrywu 4 - Trollowa aberracja",
-      "start_time": "2026-12-13T10:10:00",
-      "end_time": "2026-12-13T10:35:00",
-      "category": "serial komediowy",
-      "year": 2010
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Teoria wielkiego podrywu 4 - Emanacja desperacji",
-      "start_time": "2026-12-13T10:35:00",
-      "end_time": "2026-12-13T11:00:00",
-      "category": "serial komediowy",
-      "year": 2010
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Hoży doktorzy - My Bad",
-      "start_time": "2026-12-13T11:00:00",
-      "end_time": "2026-12-13T11:30:00",
-      "category": "serial komediowy",
-      "year": 2001
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Hoży doktorzy - My Super Ego",
-      "start_time": "2026-12-13T11:30:00",
-      "end_time": "2026-12-13T12:00:00",
-      "category": "serial komediowy",
-      "year": 2001
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Hoży doktorzy - My Fifteen Minutes",
-      "start_time": "2026-12-13T12:00:00",
-      "end_time": "2026-12-13T12:30:00",
-      "category": "serial komediowy",
-      "year": 2001
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Hoży doktorzy - My Day Off",
-      "start_time": "2026-12-13T12:30:00",
-      "end_time": "2026-12-13T13:00:00",
-      "category": "serial komediowy",
-      "year": 2001
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Hoży doktorzy - My Nickname",
-      "start_time": "2026-12-13T13:00:00",
-      "end_time": "2026-12-13T13:30:00",
-      "category": "serial komediowy",
-      "year": 2001
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Przyjaciele 2 - The One Where Eddie Won't Go",
-      "start_time": "2026-12-13T13:30:00",
-      "end_time": "2026-12-13T13:55:00",
-      "category": "serial komediowy",
-      "year": 1996
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Przyjaciele 2 - The One Where Old Yeller Dies",
-      "start_time": "2026-12-13T13:55:00",
-      "end_time": "2026-12-13T14:25:00",
-      "category": "serial komediowy",
-      "year": 1996
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Przyjaciele 2 - The One with the Bullies",
-      "start_time": "2026-12-13T14:25:00",
-      "end_time": "2026-12-13T14:55:00",
-      "category": "serial komediowy",
-      "year": 1996
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Przyjaciele 2 - The One With Two Parties",
-      "start_time": "2026-12-13T14:55:00",
-      "end_time": "2026-12-13T15:20:00",
-      "category": "serial komediowy",
-      "year": 1996
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Przyjaciele 2 - The One with the Chicken Pox",
-      "start_time": "2026-12-13T15:20:00",
-      "end_time": "2026-12-13T15:50:00",
-      "category": "serial komediowy",
-      "year": 1996
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Forrest Gump",
-      "start_time": "2026-12-13T15:50:00",
-      "end_time": "2026-12-13T18:50:00",
-      "category": "komediodramat",
-      "year": 1994,
-      "tmdb": {
-        "tmdb_id": 13,
-        "title": "Forrest Gump",
-        "year": "1994",
-        "poster": "https://image.tmdb.org/t/p/w500/iixrNXX79OR7knBx1i9S51PfVlz.jpg",
-        "rating": 8.461,
-        "overview": "W ciągu trzech burzliwych dekad, Forrest zmienia się z lekceważonego inwalidy w gwiazdę amerykańskiego futbolu; z bohatera wojny w Wietnamie staje się królem krewetek; od honorów Białego Domu przechodzi w ramiona ukochanej. Jest odzwierciedleniem naszej epoki, ostatnim niewinnym w czasach, kiedy Ameryka utraciła swą niewinność. Serce podpowiada mu w sprawach, których nie ogarnia jego umysł. Jest człowiekiem zasad, a jego sukcesy inspirują wszystkich. \"Forrest Gump\". Oto historia pewnego życia."
-      }
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Jaś Fasola",
-      "start_time": "2026-12-13T18:50:00",
-      "end_time": "2026-12-13T19:25:00",
-      "category": "serial komediowy",
-      "year": 1994
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Jaś Fasola",
-      "start_time": "2026-12-13T19:25:00",
-      "end_time": "2026-12-13T20:00:00",
-      "category": "serial komediowy",
-      "year": 1994
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Choć goni nas czas",
-      "start_time": "2026-12-13T20:00:00",
-      "end_time": "2026-12-13T22:00:00",
-      "category": "komediodramat",
-      "year": 2007,
-      "tmdb": {
-        "tmdb_id": 7350,
-        "title": "Choć goni nas czas",
-        "year": "2007",
-        "poster": "https://image.tmdb.org/t/p/w500/5PuGgEQ9i0qp3Wxn4851OIk1Xuu.jpg",
-        "rating": 7.199,
-        "overview": "Dzieli ich wszystko. Edward Cole jest białym bogaczem, który zbił fortunę na swojej korporacji, zaś Carter Chambers skromnym, czarnoskórym mechanikiem samochodowym. Jednak jest coś, co ich połączy, choroba. Wkrótce okaże się też, że tych podobieństw jest więcej. Najważniejsze z nich to pragnienie spędzenia ostatnich dni życia na spełnieniu swoich najskrytszych marzeń. panowie tworzą więc ich listę i wyruszają w pełną przygód podróż życia. Każda przygoda to kolejny zrealizowany punkt na ich liście marzeń do spełnienia. Dwie wielkie gwiazdy- Nicholson i Freeman w pogodnej opowieści o spełnianiu marzeń i smakowaniu życia, smakowaniu do ostatniej chwili. Znakomite aktorstwo i wielkie wzruszenia."
-      }
-    },
-    {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "The Office PL 5 - Debata",
-      "start_time": "2026-12-13T22:00:00",
-      "end_time": "2026-12-13T22:30:00",
-      "category": "serial komediowy",
+      "channel_id": "TVN",
+      "channel_name": "TVN",
+      "title": "Kuba Wojewódzki",
+      "start_time": "2026-12-19T02:45:00",
+      "end_time": "2026-12-19T03:50:00",
+      "category": "talk-show",
       "year": 2025
     },
     {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "The Office PL 5 - Randka",
-      "start_time": "2026-12-13T22:30:00",
-      "end_time": "2026-12-13T23:05:00",
-      "category": "serial komediowy",
+      "channel_id": "TVN",
+      "channel_name": "TVN",
+      "title": "Jak to jest zrobione - Kominki ceramiczne, syntetyczne korki",
+      "start_time": "2026-12-19T04:50:00",
+      "end_time": "2026-12-19T05:15:00",
+      "category": "serial dokumentalny",
+      "year": 2013
+    },
+    {
+      "channel_id": "TVN",
+      "channel_name": "TVN",
+      "title": "Ukryta prawda",
+      "start_time": "2026-12-19T05:55:00",
+      "end_time": "2026-12-19T06:50:00",
+      "category": "serial paradokumentalny",
+      "year": 2023
+    },
+    {
+      "channel_id": "TVN",
+      "channel_name": "TVN",
+      "title": "Kuchenne rewolucje - Suwałki - Fresco",
+      "start_time": "2026-12-19T06:50:00",
+      "end_time": "2026-12-19T07:45:00",
+      "category": "program rozrywkowy",
+      "year": 2024
+    },
+    {
+      "channel_id": "TVN",
+      "channel_name": "TVN",
+      "title": "Kuchenne rewolucje - Warszawa",
+      "start_time": "2026-12-19T14:25:00",
+      "end_time": "2026-12-19T15:40:00",
+      "category": "program rozrywkowy",
       "year": 2025
     },
     {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Comedy Club 5",
-      "start_time": "2026-12-13T23:05:00",
-      "end_time": "2026-12-13T23:35:00",
-      "category": "program rozrywkowy",
-      "year": 2019
+      "channel_id": "TVN",
+      "channel_name": "TVN",
+      "title": "Harry Potter i Insygnia Śmierci: część 1",
+      "start_time": "2026-12-19T19:45:00",
+      "end_time": "2026-12-19T22:55:00",
+      "category": "film przygodowy",
+      "year": 2010,
+      "tmdb": {
+        "tmdb_id": 12444,
+        "title": "Harry Potter i Insygnia Śmierci: Część I",
+        "year": "2010",
+        "poster": "https://image.tmdb.org/t/p/w500/bx9IkD8kllIuyycE7qWw8VK4DUw.jpg",
+        "rating": 7.732,
+        "overview": "Harry, Ron i Hermiona wyruszają z niebezpieczną misją, by odnaleźć i zniszczyć horkruksy, w których tkwi tajemnica siły Voldemorta. Zdani tylko na siebie, ścigani teraz bardziej niż kiedykolwiek, mogą polegać tylko na sobie, a Siły Ciemności, które są blisko, próbują ich rozdzielić."
+      }
     },
     {
-      "channel_id": "Comedy Central",
-      "channel_name": "Comedy Central",
-      "title": "Comedy Club 5",
-      "start_time": "2026-12-13T23:35:00",
-      "end_time": "2026-12-14T00:05:00",
-      "category": "program rozrywkowy",
-      "year": 2019
+      "channel_id": "TVN",
+      "channel_name": "TVN",
+      "title": "Diuna",
+      "start_time": "2026-12-19T22:55:00",
+      "end_time": "2026-12-20T02:10:00",
+      "category": "film SF",
+      "year": 2021,
+      "tmdb": {
+        "tmdb_id": 438631,
+        "title": "Diuna",
+        "year": "2021",
+        "poster": "https://image.tmdb.org/t/p/w500/4L3Dkdujbrq5EKcrVdWEdTEvhtb.jpg",
+        "rating": 7.787,
+        "overview": "Diuna opowiada historię niezwykłej, pełnej przygód i emocji podróży Paula Atreidesa (Timothée Chalamet). Temu genialnemu i utalentowanemu młodemu człowiekowi pisane jest wspaniałe przeznaczenie, którego on sam nie jest w stanie pojąć. Najpierw jednak Paul musi się udać na najbardziej niebezpieczną planetę we wszechświecie, żeby ratować rodzinę i rodaków. Na planecie wybucha zażarty konflikt o dostęp do niewystępującej nigdzie indziej, najcenniejszej ze znanych substancji. Wyzwala ona w ludziach ich największy potencjał. Ale wojnę przetrwają tylko ci, którzy pokonają swój strach."
+      }
     },
     {
       "channel_id": "Comedy Central",
@@ -3954,7 +3519,7 @@
       "channel_name": "Comedy Central",
       "title": "The Office PL 5 - Marina Siedlce",
       "start_time": "2026-12-18T22:30:00",
-      "end_time": "2026-12-18T23:05:00",
+      "end_time": "2026-12-18T23:00:00",
       "category": "serial komediowy",
       "year": 2025
     },
@@ -3962,8 +3527,8 @@
       "channel_id": "Comedy Central",
       "channel_name": "Comedy Central",
       "title": "Comedy Club 6",
-      "start_time": "2026-12-18T23:05:00",
-      "end_time": "2026-12-18T23:35:00",
+      "start_time": "2026-12-18T23:00:00",
+      "end_time": "2026-12-18T23:30:00",
       "category": "program rozrywkowy",
       "year": 2021
     },
@@ -3971,155 +3536,386 @@
       "channel_id": "Comedy Central",
       "channel_name": "Comedy Central",
       "title": "Comedy Club 6",
-      "start_time": "2026-12-18T23:35:00",
+      "start_time": "2026-12-18T23:30:00",
       "end_time": "2026-12-19T00:05:00",
       "category": "program rozrywkowy",
       "year": 2021
     },
     {
-      "channel_id": "Canal+ Premium",
-      "channel_name": "Canal+ Premium",
-      "title": "Aftermath",
-      "start_time": "2026-12-13T00:30:00",
-      "end_time": "2026-12-13T02:05:00",
-      "category": "thriller",
-      "year": 2024,
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Miasteczko South Park 18 - Inwaliwóz",
+      "start_time": "2026-12-19T00:05:00",
+      "end_time": "2026-12-19T00:30:00",
+      "category": "serial animowany dla dorosłych",
+      "year": 2014
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Miasteczko South Park 18 - Magiczny busz",
+      "start_time": "2026-12-19T00:30:00",
+      "end_time": "2026-12-19T01:00:00",
+      "category": "serial animowany dla dorosłych",
+      "year": 2014
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Pracoholicy 2 - Moc żółwi ninja",
+      "start_time": "2026-12-19T01:00:00",
+      "end_time": "2026-12-19T01:30:00",
+      "category": "serial komediowy",
+      "year": 2011
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Pracoholicy 2 - Karl się żeni",
+      "start_time": "2026-12-19T01:30:00",
+      "end_time": "2026-12-19T02:00:00",
+      "category": "serial komediowy",
+      "year": 2011
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Śmieszniej nie będzie 2 - Psy",
+      "start_time": "2026-12-19T02:00:00",
+      "end_time": "2026-12-19T02:30:00",
+      "category": "program rozrywkowy",
+      "year": 2017
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Śmieszniej nie będzie 2 - Rodzice",
+      "start_time": "2026-12-19T02:30:00",
+      "end_time": "2026-12-19T03:00:00",
+      "category": "program rozrywkowy",
+      "year": 2017
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Miasteczko South Park 18 - Idź się sfinansuj",
+      "start_time": "2026-12-19T03:00:00",
+      "end_time": "2026-12-19T03:30:00",
+      "category": "serial animowany dla dorosłych",
+      "year": 2014
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Miasteczko South Park 18 - Bezglutenowa Ebola",
+      "start_time": "2026-12-19T03:30:00",
+      "end_time": "2026-12-19T04:00:00",
+      "category": "serial animowany dla dorosłych",
+      "year": 2014
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Miasteczko South Park 18 - Mamicycek",
+      "start_time": "2026-12-19T04:00:00",
+      "end_time": "2026-12-19T04:30:00",
+      "category": "serial animowany dla dorosłych",
+      "year": 2014
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Comedy Club 9",
+      "start_time": "2026-12-19T04:30:00",
+      "end_time": "2026-12-19T05:00:00",
+      "category": "program rozrywkowy",
+      "year": 2023
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Comedy Club 9",
+      "start_time": "2026-12-19T05:00:00",
+      "end_time": "2026-12-19T05:30:00",
+      "category": "program rozrywkowy",
+      "year": 2023
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Comedy Club 9",
+      "start_time": "2026-12-19T05:30:00",
+      "end_time": "2026-12-19T06:00:00",
+      "category": "program rozrywkowy",
+      "year": 2023
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Teoria wielkiego podrywu 4 - Barowa konstatacja",
+      "start_time": "2026-12-19T06:00:00",
+      "end_time": "2026-12-19T06:25:00",
+      "category": "serial komediowy",
+      "year": 2010
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Teoria wielkiego podrywu 4 - Przeprosinowa stagnacja",
+      "start_time": "2026-12-19T06:25:00",
+      "end_time": "2026-12-19T06:50:00",
+      "category": "serial komediowy",
+      "year": 2010
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Teoria wielkiego podrywu 4 - 21-sekundowa ekscytacja",
+      "start_time": "2026-12-19T06:50:00",
+      "end_time": "2026-12-19T07:20:00",
+      "category": "serial komediowy",
+      "year": 2010
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Teoria wielkiego podrywu 4 - Narzeczeńska malwersacja",
+      "start_time": "2026-12-19T07:20:00",
+      "end_time": "2026-12-19T07:45:00",
+      "category": "serial komediowy",
+      "year": 2010
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Teoria wielkiego podrywu 4 - Pasożytnicza konfabulacja",
+      "start_time": "2026-12-19T07:45:00",
+      "end_time": "2026-12-19T08:05:00",
+      "category": "serial komediowy",
+      "year": 2010
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Teoria wielkiego podrywu 4 - Superbohaterska rekombinacja",
+      "start_time": "2026-12-19T08:05:00",
+      "end_time": "2026-12-19T08:30:00",
+      "category": "serial komediowy",
+      "year": 2010
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Teoria wielkiego podrywu 4 - Garderobiana utylizacja",
+      "start_time": "2026-12-19T08:30:00",
+      "end_time": "2026-12-19T08:55:00",
+      "category": "serial komediowy",
+      "year": 2010
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Teoria wielkiego podrywu 4 - Sercowe perturbacje",
+      "start_time": "2026-12-19T08:55:00",
+      "end_time": "2026-12-19T09:25:00",
+      "category": "serial komediowy",
+      "year": 2010
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Teoria wielkiego podrywu 4 - Aktorska mobilizacja",
+      "start_time": "2026-12-19T09:25:00",
+      "end_time": "2026-12-19T09:50:00",
+      "category": "serial komediowy",
+      "year": 2010
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Teoria wielkiego podrywu 4 - Naukowa gratyfikacja",
+      "start_time": "2026-12-19T09:50:00",
+      "end_time": "2026-12-19T10:10:00",
+      "category": "serial komediowy",
+      "year": 2010
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Teoria wielkiego podrywu 4 - Formulacja kohabitacji",
+      "start_time": "2026-12-19T10:10:00",
+      "end_time": "2026-12-19T10:35:00",
+      "category": "serial komediowy",
+      "year": 2010
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Teoria wielkiego podrywu 4 - Toastowa prowieniencja",
+      "start_time": "2026-12-19T10:35:00",
+      "end_time": "2026-12-19T11:00:00",
+      "category": "serial komediowy",
+      "year": 2010
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Hoży doktorzy",
+      "start_time": "2026-12-19T11:00:00",
+      "end_time": "2026-12-19T11:30:00",
+      "category": "serial komediowy",
+      "year": 2001
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Hoży doktorzy",
+      "start_time": "2026-12-19T11:30:00",
+      "end_time": "2026-12-19T12:00:00",
+      "category": "serial komediowy",
+      "year": 2001
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Hoży doktorzy",
+      "start_time": "2026-12-19T12:00:00",
+      "end_time": "2026-12-19T12:30:00",
+      "category": "serial komediowy",
+      "year": 2001
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Hoży doktorzy",
+      "start_time": "2026-12-19T12:30:00",
+      "end_time": "2026-12-19T13:00:00",
+      "category": "serial komediowy",
+      "year": 2001
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Hoży doktorzy",
+      "start_time": "2026-12-19T13:00:00",
+      "end_time": "2026-12-19T13:35:00",
+      "category": "serial komediowy",
+      "year": 2001
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Przyjaciele 3 - The One Where Chandler Can't Remember Which Sister",
+      "start_time": "2026-12-19T13:35:00",
+      "end_time": "2026-12-19T14:05:00",
+      "category": "serial komediowy",
+      "year": 1996
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Przyjaciele 3 - The One With All The Jealousy",
+      "start_time": "2026-12-19T14:05:00",
+      "end_time": "2026-12-19T14:40:00",
+      "category": "serial komediowy",
+      "year": 1996
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "The Office PL 5 - Dzień bez telefonu",
+      "start_time": "2026-12-19T14:40:00",
+      "end_time": "2026-12-19T15:10:00",
+      "category": "serial komediowy",
+      "year": 2025
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "The Office PL 5 - Marina Siedlce",
+      "start_time": "2026-12-19T15:10:00",
+      "end_time": "2026-12-19T15:50:00",
+      "category": "serial komediowy",
+      "year": 2025
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Forrest Gump",
+      "start_time": "2026-12-19T15:50:00",
+      "end_time": "2026-12-19T18:50:00",
+      "category": "komediodramat",
+      "year": 1994,
       "tmdb": {
-        "tmdb_id": 1081012,
-        "title": "Aftermath. Most w ogniu",
-        "year": "2024",
-        "poster": "https://image.tmdb.org/t/p/w500/g4QoyfenlzEY4mNJG7q1gvLRabP.jpg",
-        "rating": 6.2,
-        "overview": "Eric Daniels, młody weteran wojenny, wraz z siostrą wyrusza na pozornie spokojną przejażdżkę. Atak terrorystyczny zatrzyma ich i setki niewinnych ludzi na jednym z mostów w Bostonie.Gdy uzbrojeni po zęby terroryści zaczną przejmować kontrolę, wszyscy znajdą się w śmiertelnej pułapce.  Zdeterminowany przywódca bandytów zaczyna zabijać zakładników, a czas ucieka. Eric musi wykorzystać swoje wojskowe umiejętności i uruchomić instynkt przetrwania, aby ocalić siostrę."
+        "tmdb_id": 13,
+        "title": "Forrest Gump",
+        "year": "1994",
+        "poster": "https://image.tmdb.org/t/p/w500/iixrNXX79OR7knBx1i9S51PfVlz.jpg",
+        "rating": 8.461,
+        "overview": "W ciągu trzech burzliwych dekad, Forrest zmienia się z lekceważonego inwalidy w gwiazdę amerykańskiego futbolu; z bohatera wojny w Wietnamie staje się królem krewetek; od honorów Białego Domu przechodzi w ramiona ukochanej. Jest odzwierciedleniem naszej epoki, ostatnim niewinnym w czasach, kiedy Ameryka utraciła swą niewinność. Serce podpowiada mu w sprawach, których nie ogarnia jego umysł. Jest człowiekiem zasad, a jego sukcesy inspirują wszystkich. \"Forrest Gump\". Oto historia pewnego życia."
       }
     },
     {
-      "channel_id": "Canal+ Premium",
-      "channel_name": "Canal+ Premium",
-      "title": "Kiler-ów 2-óch",
-      "start_time": "2026-12-13T03:55:00",
-      "end_time": "2026-12-13T05:50:00",
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Jaś Fasola",
+      "start_time": "2026-12-19T18:50:00",
+      "end_time": "2026-12-19T19:25:00",
+      "category": "serial komediowy",
+      "year": 1994
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Jaś Fasola",
+      "start_time": "2026-12-19T19:25:00",
+      "end_time": "2026-12-19T20:00:00",
+      "category": "serial komediowy",
+      "year": 1994
+    },
+    {
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Poznaj mojego tatę",
+      "start_time": "2026-12-19T20:00:00",
+      "end_time": "2026-12-19T22:10:00",
       "category": "komedia",
-      "year": 1999,
+      "year": 2000,
       "tmdb": {
-        "tmdb_id": 38872,
-        "title": "Kiler-ów 2-óch",
-        "year": "1999",
-        "poster": "https://image.tmdb.org/t/p/w500/y1bF4yRRLpc9M2EVrzwwyDdsjct.jpg",
-        "rating": 7.059,
-        "overview": "Były taksówkarz, Jerzy Kiler, zakłada fundację charytatywną, wspomagającą budżet państwa. Staje się popularną postacią życia publicznego, przyjaźni się z Papieżem, Owsiakiem, Clintonem, grywa w tenisa z prezydentem. Tymczasem Siara nasyła na niego płatnego mordercę, Szakala. Z więzienia wychodzi senator Lipski. Rozpoczyna się pościg za Jerzy Kilerem."
+        "tmdb_id": 1597,
+        "title": "Poznaj mojego tatę",
+        "year": "2000",
+        "poster": "https://image.tmdb.org/t/p/w500/9CQm3hOQVw2TgFAtEzoR7r1Luzu.jpg",
+        "rating": 6.702,
+        "overview": "Pielęgniarz Greg Focker ma oświadczyć się swej dziewczynie Pam podczas weekendu spędzanego w domu jej rodziców. Problem w tym, że... najpierw musi poprosić o rękę swej ukochanej jej ojca. Niestety, cwany Jack Byrnes, zwariowany ojciec Pam, były agent C.I.A., nabiera nagłej awersji do adoratora córki. Zabawny ciąg nieszczęśliwych wypadków i wszech panujące Prawo Murphiego sprawiają, że Greg zostaje mistrzem katastrofy i czynią go pariasem, w oczach całej rodziny... z wyjątkiem jego kontuzjowanej dziewczyny, która nie może uwierzyć w to, że nadal kocha swego siejącego zniszczenie narzeczonego."
       }
     },
     {
-      "channel_id": "Canal+ Premium",
-      "channel_name": "Canal+ Premium",
-      "title": "Making of - Dni Siedlec",
-      "start_time": "2026-12-13T05:50:00",
-      "end_time": "2026-12-13T06:00:00",
-      "category": "magazyn filmowy",
-      "year": null
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "The Office PL 2 - Wizyta",
+      "start_time": "2026-12-19T22:10:00",
+      "end_time": "2026-12-19T22:50:00",
+      "category": "serial komediowy",
+      "year": 2022
     },
     {
-      "channel_id": "Canal+ Premium",
-      "channel_name": "Canal+ Premium",
-      "title": "Dumna królewna",
-      "start_time": "2026-12-13T06:15:00",
-      "end_time": "2026-12-13T07:35:00",
-      "category": "film animowany",
-      "year": 2024,
-      "tmdb": {
-        "tmdb_id": 1134680,
-        "title": "Dumna królewna",
-        "year": "2024",
-        "poster": "https://image.tmdb.org/t/p/w500/c9ZnAqx8xz43SmmED088NmKABbG.jpg",
-        "rating": 6.8,
-        "overview": "Nadszedł czas, aby młody i przystojny król Benjamin znalazł żonę. Kiedy przedstawiono mu portret pięknej księżniczki Karoliny, jest tak oczarowany, że w zamian wysyła jej swój portret, ale rozpieszczona i dumna księżniczka Karolina egoistycznie go odrzuca. Król Benjamin postanawia ją zdobyć i przebrany za ogrodnika udaje mu się pracować w jej zamku”, czytamy w streszczeniu udostępnionym przez All Rights. Dowiaduje się, że księżniczka była kiedyś szczęśliwa i miła, a z pomocą muzyki i kwiatów zakochuje się w nim. Kiedy jej doradcy, chcący pozostać u władzy, uznali ją za słabego księcia, Karolina i Benjamin pospiesznie uciekają razem. Liczne przeszkody, z którymi spotykają się podczas ucieczki, zbliżą ich do siebie. Jednak Benjamin nadal będzie musiał wyjawić prawdę, ale miłość i szczęście zwycięży."
-      }
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "The Office PL 2 - Kartka dla Michała",
+      "start_time": "2026-12-19T22:50:00",
+      "end_time": "2026-12-19T23:25:00",
+      "category": "serial komediowy",
+      "year": 2022
     },
     {
-      "channel_id": "Canal+ Premium",
-      "channel_name": "Canal+ Premium",
-      "title": "Most do Terabithii",
-      "start_time": "2026-12-13T07:35:00",
-      "end_time": "2026-12-13T09:10:00",
-      "category": "film familijny",
-      "year": 2007,
-      "tmdb": {
-        "tmdb_id": 1265,
-        "title": "Most do Terabithii",
-        "year": "2007",
-        "poster": "https://image.tmdb.org/t/p/w500/2YUPJqaih7rRtW5LEIUNgw9JM4e.jpg",
-        "rating": 7.358,
-        "overview": "Szkolny outsider, jedenastoletni Jassie, ma jedno marzenie - chce zostać najszybszym człowiekiem świata. Jednak doskonała okazja, aby pokazać swój talent biegacza, niespodziewanie kończy się katastrofą. Szkolny wyścig wygrywa nowa, niezbyt lubiana uczennica Leslie Burke, która okazuje się być szybszą od wszystkich chłopców... Pomimo tego niefortunnego początku znajomości Jassie i Leslie szybko się zaprzyjaźniają. Dzięki jej odwadze i jego bujnej wyobraźni pewnego dnia odkrywają zamieszkałą przez trolle i elfy magiczną krainę Terabithii. Dzieci przeżyją tam niezwykłe przygody, a piękne chwile będą się przeplatać się z bardzo dramatycznymi wydarzeniami."
-      }
-    },
-    {
-      "channel_id": "Canal+ Premium",
-      "channel_name": "Canal+ Premium",
-      "title": "Niania w Nowym Jorku",
-      "start_time": "2026-12-13T09:10:00",
-      "end_time": "2026-12-13T10:55:00",
-      "category": "komedia romantyczna",
-      "year": 2007,
-      "tmdb": {
-        "tmdb_id": 12435,
-        "title": "Niania w Nowym Jorku",
-        "year": "2007",
-        "poster": "https://image.tmdb.org/t/p/w500/A14aUaa7DJRoie0U1iAB4jup67V.jpg",
-        "rating": 6.392,
-        "overview": "Annie Braddock, absolwentka antropologii, nie ma pomysłu na to, co robić po studiach. Podczas spaceru w parku poznaje Panią X i jej synka. Nowa znajoma proponuje Annie pracę w charakterze opiekunki do dziecka. Dziewczyna przyjmuje ofertę. Państwo X nie mają czasu dla małego Grayera, który jak każde dziecko potrzebuje dużo miłości i ciepła. Annie stara się wynagrodzić chłopcu zaniedbanie ze strony rodziców. Sprawy komplikują się, gdy na horyzoncie pojawia się przystojny chłopak. Anna nazywa go Harvardzkim Ciachem."
-      }
-    },
-    {
-      "channel_id": "Canal+ Premium",
-      "channel_name": "Canal+ Premium",
-      "title": "Bałtyk",
-      "start_time": "2026-12-13T10:55:00",
-      "end_time": "2026-12-13T12:05:00",
-      "category": "film dokumentalny",
-      "year": 2025,
-      "tmdb": {
-        "tmdb_id": 1451423,
-        "title": "Bałtyk",
-        "year": "2025",
-        "poster": "https://image.tmdb.org/t/p/w500/eYwXfsAT12LdCvGXax4YYPHttpu.jpg",
-        "rating": 6.5,
-        "overview": "Charakterna Miecia, zwana przez siebie i wszystkich wokół Królową Łeby, prowadzi nadmorską wędzarnię – prawdziwą perłę i chlubę lokalnej społeczności. Kolejki turystów czekających na jej wyroby widać z daleka, a smaki ryb towarzyszą przyjezdnym z całej Polski na długo po odwiedzinach nad Bałtykiem. Kobieta osiągnęła sukces, ale okupiła go ciężką pracą i problemami ze zdrowiem. Przez 40 lat jej ambicja i poświęcenie stanowiły fundament biznesu, który zapewniał zatrudnienie okolicznym mieszkańcom. Teraz Miecia musi zwolnić tempo i zadbać o siebie, pozostawiając ukochane miejsce swoim współpracownikom. Czy jej królestwo przetrwa?"
-      }
-    },
-    {
-      "channel_id": "Canal+ Premium",
-      "channel_name": "Canal+ Premium",
-      "title": "Pompeje",
-      "start_time": "2026-12-13T15:10:00",
-      "end_time": "2026-12-13T16:55:00",
-      "category": "film katastroficzny",
-      "year": 2014,
-      "tmdb": {
-        "tmdb_id": 76649,
-        "title": "Pompeje",
-        "year": "2014",
-        "poster": "https://image.tmdb.org/t/p/w500/ajHz7pZFWBGqCMVnSUJS19glGWh.jpg",
-        "rating": 5.5,
-        "overview": "Jest 79 rok naszej ery. Rzymskie Pompeje znajdują się w pełni rozkwitu. Milo (Kit Harington), niewolnik, który stał się niezwyciężonym gladiatorem, przybywa do miasta, by stoczyć walkę, która odmieni całe jego życie. Niespodziewanie zakochuje się w pięknej Cassii (Emily Browning), córce bogatego kupca, która została już niestety przeznaczona skorumpowanemu rzymskiemu dowódcy. Wkrótce jednak potęga natury daje o sobie znać. Kiedy Wezuwiusz wybucha, wyrzucając z siebie potoki śmiercionośnej lawy, Milo musi wydostać się z areny, aby uratować życie ukochanej kobiety, podczas gdy majestatyczne Pompeje zostają pochłonięte przez żywioł.  [opis dystrybutora dvd]"
-      }
-    },
-    {
-      "channel_id": "Canal+ Premium",
-      "channel_name": "Canal+ Premium",
-      "title": "Uwierz w Mikołaja 2",
-      "start_time": "2026-12-13T20:00:00",
-      "end_time": "2026-12-13T21:40:00",
-      "category": "komedia",
-      "year": 2025,
-      "tmdb": {
-        "tmdb_id": 1544906,
-        "title": "Uwierz w Mikołaja 2",
-        "year": "2025",
-        "poster": "https://image.tmdb.org/t/p/w500/tujh5b9LboFL7pW46GpfrkNiEIx.jpg",
-        "rating": 5.5,
-        "overview": "Tuż przed świętami Ania z Robertem biorą ślub i wyjeżdżają w krótką podróż poślubną. Zosia zostaje na weekend pod opieką babci Sabinki. Gdy seniorka trafia nagle do szpitala, mała wyrusza na drugi koniec Polski, by odnaleźć prawdziwego świętego Mikołaja – pewna, że tylko on może jej babcię uratować. Z kolei zła macocha Aldona marzy o karierze telewizyjnej gwiazdy – i jest gotowa na wszystko, by dopiąć celu. Tymczasem w Domu Seniora „Happy End” zjawia się nowy pensjonariusz – tajemniczy Aleksander…"
-      }
+      "channel_id": "Comedy Central",
+      "channel_name": "Comedy Central",
+      "title": "Comedy Club 6",
+      "start_time": "2026-12-19T23:25:00",
+      "end_time": "2026-12-20T00:00:00",
+      "category": "program rozrywkowy",
+      "year": 2021
     },
     {
       "channel_id": "Canal+ Premium",
@@ -4134,7 +3930,7 @@
         "title": "Anora",
         "year": "2024",
         "poster": "https://image.tmdb.org/t/p/w500/v1W88wf5jjMIh3XPluUjWGWHQ0S.jpg",
-        "rating": 7.08,
+        "rating": 7.081,
         "overview": "Anora, młoda prostytutka z Brooklynu, dostaje szansę na historię o Kopciuszku, kiedy poznaje syna oligarchy i pod wpływem impulsu poślubia go. Gdy wiadomość dociera do Rosji, jej bajka staje się zagrożona, gdy rodzice wyruszają do Nowego Jorku, aby uzyskać unieważnienie małżeństwa."
       }
     },
@@ -4211,7 +4007,7 @@
         "title": "Ida",
         "year": "2013",
         "poster": "https://image.tmdb.org/t/p/w500/rQnBiFyHeSDxSaIgZpDaK52lflZ.jpg",
-        "rating": 7.211,
+        "rating": 7.212,
         "overview": "Polska, 1962 rok. Anna jest w nowicjacie, została umieszczona w klasztorze jako sierota. Zanim przyjmie święcenia musi odwiedzić Wandę, jej jedyną krewną. Wanda mówi Annie, że jest Żydówką. Obie kobiety zaczynają podróż, która nie tylko ma pomóc odnaleźć tragiczną historię ich rodziny, ale i prawdę o tym, kim są."
       }
     },
@@ -4279,7 +4075,7 @@
         "title": "Listy do Julii",
         "year": "2010",
         "poster": "https://image.tmdb.org/t/p/w500/4Ylcl0CizEQfd41Wq2BCf2IaGWm.jpg",
-        "rating": 6.997,
+        "rating": 6.998,
         "overview": "Młoda dziewczyna po przeczytaniu starego listu pragnie odszukać jego autorkę, by zainspirować ją do odnalezienia mężczyzny poznanego przed wieloma laty"
       }
     },
@@ -4296,7 +4092,7 @@
         "title": "Arco",
         "year": "2025",
         "poster": "https://image.tmdb.org/t/p/w500/chOWYb1m95QKVWg4R1cydCDkYVv.jpg",
-        "rating": 7.531,
+        "rating": 7.532,
         "overview": "A co jeśli tęcze byłyby mężczyznami i kobietami z przyszłości, którzy przybyli, aby obserwować przeszłość? Dziesięcioletni Arco żyje w odległej przyszłości, w roku 2932. Podczas swojego pierwszego lotu w tęczowym kombinezonie zbacza z kursu, traci kontrolę i spada w przeszłość w roku 2075. Iris, mała dziewczynka w jego wieku, widziała, jak spada z nieba. Przyjmuje go i będzie mu pomagać wszelkimi sposobami, aby mógł wrócić do domu..."
       }
     },
@@ -4356,7 +4152,7 @@
         "title": "Przyjmij / Odrzuć",
         "year": "2025",
         "poster": "https://image.tmdb.org/t/p/w500/hSQPSW8aLjsMBfwqGjgJ6HozTkp.jpg",
-        "rating": 6.3,
+        "rating": 6.269,
         "overview": "Violet, owdowiała matka na pierwszej randce od lat, przybywa do ekskluzywnej restauracji, gdzie czuje ulgę, że jej partner, Henry, jest bardziej czarujący i przystojny, niż się spodziewała. Ale ich chemia zaczyna się psuć, gdy Violet zaczyna być zirytowana, a następnie terroryzowana przez serię anonimowych telefonów."
       }
     },
@@ -4561,7 +4357,7 @@
         "title": "Charlie",
         "year": "2012",
         "poster": "https://image.tmdb.org/t/p/w500/yFoWLely1LF0MDgYh3bbbJO858x.jpg",
-        "rating": 7.8,
+        "rating": 7.816,
         "overview": "Nastoletni Charlie jest uczniem pierwszej klasy liceum w Pittsburgu. Nieśmiały i wyobcowany outsider nie ma lekko w nowym środowisku. Nie pasuje do żadnej grupy, a jego niekonwencjonalne poglądy nie ułatwiają mu procesu dopasowywania się do innych. Pierwsze miłosne doświadczenia, samobójstwo przyjaciela, relacje w rodzinie, narkotyki – z tym wszystkim Charlie zmaga się samotnie, aż do chwili, kiedy jego inteligencję i wrażliwość zauważają Sam i Patrick."
       }
     },
@@ -4698,7 +4494,7 @@
         "title": "Kiedy nadchodzi jesień",
         "year": "2024",
         "poster": "https://image.tmdb.org/t/p/w500/zEhKOyBjwIVAulYMBge09p7zIFy.jpg",
-        "rating": 6.6,
+        "rating": 6.602,
         "overview": "Michelle, pod każdym względem dobra babcia, wiedzie spokojną emeryturę w małej wiosce w Burgundii, niedaleko swojej najlepszej przyjaciółki Marie-Claude. W Dzień Wszystkich Świętych odwiedza ją jej córka Valérie i przywozi syna Lucasa na tygodniowe wakacje. Ale nic nie idzie zgodnie z planem."
       }
     },
@@ -4784,7 +4580,7 @@
         "title": "Operacja Kabul",
         "year": "2025",
         "poster": "https://image.tmdb.org/t/p/w500/rHOTaT34vaxzN7TAzgSWHiqCA5p.jpg",
-        "rating": 6.792,
+        "rating": 6.8,
         "overview": "Oparty na prawdziwej historii operacji „Szaman Shield”, podczas której węgierscy żołnierze ewakuowali 540 osób, w tym 180 dzieci, z Afganistanu w związku z wycofywaniem się sił NATO. Premiera jesienią 2025 roku."
       }
     },
@@ -5237,7 +5033,7 @@
         "title": "Gwiazdka w środku lata",
         "year": "2024",
         "poster": "https://image.tmdb.org/t/p/w500/9ykjCB9yKQolzEMIVH6L16wQo27.jpg",
-        "rating": 5.718,
+        "rating": 5.7,
         "overview": "Amerykańska para zabiera swoją 10-letnią córkę, Claire, do hotelu jej dziadka Lawrence'a w Dolomitach we Włoszech. Zazwyczaj przyjeżdżają na Boże Narodzenie, ale w tym roku jest sierpień. Faktem jest, że się rozstają, a gdy Claire zdaje sobie sprawę, że w tym roku nie będzie rodzinnych świąt, nalega, aby wszyscy przyjechali na święta w sierpniu. Claire, w zmowie ze swoim dziadkiem, planuje działania, które mają na celu ponowne zjednoczenie jej rodziców."
       }
     },
@@ -5263,170 +5059,171 @@
         "title": "Lucky Strike",
         "year": "2026",
         "poster": "https://image.tmdb.org/t/p/w500/kzRAd7mj39ZY3FGNrDdZjqx56tn.jpg",
-        "rating": 6.304,
+        "rating": 6.3,
         "overview": "W grudniu 1944 roku, podczas bitwy o Ardeny w czasie II wojny światowej, amerykański żołnierz John Castle jest jedynym rannym ocalałym, gdy cała jego jednostka ginie w nazistowskiej zasadzce. Uzbrojony w radiotelefon polowy o pseudonimie „Lassie” i paczkę papierosów Lucky Strike, Castle przemierza kilometry przez terytorium wroga, unikając jednostek pancernych i patroli SS, by dotrzeć do bezpiecznego miejsca."
       }
     },
     {
-      "channel_id": "Canal+ Film",
-      "channel_name": "Canal+ Film",
-      "title": "Cicha noc, śmierci noc",
-      "start_time": "2026-12-13T01:30:00",
-      "end_time": "2026-12-13T03:05:00",
-      "category": "horror",
+      "channel_id": "Canal+ Premium",
+      "channel_name": "Canal+ Premium",
+      "title": "Afterburn",
+      "start_time": "2026-12-19T00:25:00",
+      "end_time": "2026-12-19T02:10:00",
+      "category": "komedia sensacyjna",
       "year": 2025,
       "tmdb": {
-        "tmdb_id": 801937,
-        "title": "Cicha noc, śmierci noc",
+        "tmdb_id": 507244,
+        "title": "Afterburn",
         "year": "2025",
-        "poster": "https://image.tmdb.org/t/p/w500/xCdSd7NnRdnL8DGLVhI95WhUNoi.jpg",
-        "rating": 6.57,
-        "overview": "Kiedy Billy staje się świadkiem brutalnego morderstwa swoich rodziców przez mężczyznę przebranego za Świętego Mikołaja, jego życie zmienia się na zawsze. Po latach, owładnięty traumą i wypaczoną wizją sprawiedliwości, sam zakłada czerwony kostium i rozpoczyna krwawą odliczankę do Wigilii. Jego nowym celem staje się małe miasteczko – ci którzy byli „niegrzeczni”, zapłacą najwyższą cenę."
+        "poster": "https://image.tmdb.org/t/p/w500/fSXZFZVfJmC2v0TkW711QD5o76N.jpg",
+        "rating": 6.2,
+        "overview": "Wschodnia półkula Ziemi została zniszczona przez potężny rozbłysk słoneczny, a to, co przeżyło, zmutowało w wyniku opadów i promieniowania. Na tle tych wydarzeń grupa poszukiwaczy skarbów stara się wydobywać wartościowe przedmioty, ale muszą stawić czoła licznym zagrożeniom na swojej drodze."
       }
     },
     {
-      "channel_id": "Canal+ Film",
-      "channel_name": "Canal+ Film",
-      "title": "Trzy miłości",
-      "start_time": "2026-12-13T03:05:00",
-      "end_time": "2026-12-13T04:45:00",
-      "category": "thriller erotyczny",
-      "year": 2025,
+      "channel_id": "Canal+ Premium",
+      "channel_name": "Canal+ Premium",
+      "title": "Skarbek",
+      "start_time": "2026-12-19T02:10:00",
+      "end_time": "2026-12-19T03:55:00",
+      "category": "thriller",
+      "year": 2024,
       "tmdb": {
-        "tmdb_id": 1445031,
-        "title": "Trzy miłości",
+        "tmdb_id": 1159939,
+        "title": "Skarbek",
         "year": "2025",
-        "poster": "https://image.tmdb.org/t/p/w500/6QmOcdSWvVwjgAga6csDzY9pNZr.jpg",
-        "rating": 4.5,
-        "overview": "Bohater filmu, Jan, nie mogąc pogodzić się z rozwodem z Leną, wynajmuje mieszkanie z widokiem na jej okna. Podgląda ją przez lunetę, a na telefonie instaluje aplikację szpiegowską. Gdy Lena traci głowę dla młodego chłopaka, Kundla, Jan zrobi wszystko by stanąć na drodze tej relacji. Tymczasem obiekt uczuć Leny niespodziewanie zakochuje się w Janie."
+        "poster": "https://image.tmdb.org/t/p/w500/esfTZyGN7aHZ8yJoKv6fgTpmGJ.jpg",
+        "rating": 5.9,
+        "overview": "Historia Krystyny Skarbek, szpiega brytyjskiej agencji SOE (Kierownictwa Operacji Specjalnych), podczas wojny nazywanej często „ulubionym szpiegiem Churchilla”, po wojnie zapomnianej, z trudem radzącej sobie z codziennością, walczącej nawet o rzecz tak oczywistą jak obywatelstwo brytyjskie. Podobnie jak powojenne losy polskich bohaterów wojennych biorących udział w bitwach podczas II wojny światowej także w tej historii zakończenie ma gorzki posmak i staje się przyczynkiem do refleksji na temat roli Polaków w układzie sił międzynarodowych w czasie i po wojnie."
       }
     },
     {
-      "channel_id": "Canal+ Film",
-      "channel_name": "Canal+ Film",
-      "title": "Żurek",
-      "start_time": "2026-12-13T04:45:00",
-      "end_time": "2026-12-13T06:00:00",
+      "channel_id": "Canal+ Premium",
+      "channel_name": "Canal+ Premium",
+      "title": "Premierowa jazda",
+      "start_time": "2026-12-19T03:55:00",
+      "end_time": "2026-12-19T04:10:00",
+      "category": "magazyn",
+      "year": 2025
+    },
+    {
+      "channel_id": "Canal+ Premium",
+      "channel_name": "Canal+ Premium",
+      "title": "Królowa chmur",
+      "start_time": "2026-12-19T04:10:00",
+      "end_time": "2026-12-19T05:30:00",
       "category": "film obyczajowy",
-      "year": 2003,
-      "tmdb": {
-        "tmdb_id": 89511,
-        "title": "Żurek",
-        "year": "2003",
-        "poster": "https://image.tmdb.org/t/p/w500/2URkAt7FcT1vpCiNYrszBsVyCSQ.jpg",
-        "rating": 6.6,
-        "overview": "Halina samotnie wychowuje cierpiącą na padaczkę Iwonkę. Dziewczyna ma piętnaście lat i w nieznanych okolicznościach zaszła w ciążę. Wdowa postanawia dowiedzieć się, kto jest ojcem dziecka, by zdążyć ochrzcić je przed Bożym Narodzeniem. Ma na to niewiele czasu, a poszukiwania komplikuje fakt, że Iwonka co rusz wskazuje innego mężczyznę."
-      }
+      "year": 2003
     },
     {
-      "channel_id": "Canal+ Film",
-      "channel_name": "Canal+ Film",
-      "title": "Chopin, Chopin",
-      "start_time": "2026-12-13T06:15:00",
-      "end_time": "2026-12-13T08:25:00",
-      "category": "dramat biograficzny",
+      "channel_id": "Canal+ Premium",
+      "channel_name": "Canal+ Premium",
+      "title": "Balony",
+      "start_time": "2026-12-19T05:30:00",
+      "end_time": "2026-12-19T06:00:00",
+      "category": "film krótkometrażowy",
       "year": 2025,
       "tmdb": {
-        "tmdb_id": 1299799,
-        "title": "Chopin, Chopin!",
+        "tmdb_id": 1499132,
+        "title": "Balony",
         "year": "2025",
-        "poster": "https://image.tmdb.org/t/p/w500/f4cLh2vVzKH8WCbplPFo6aCMpRC.jpg",
-        "rating": 6.6,
-        "overview": "Paryż, 1835 rok. Fryderyk Chopin ma 25 lat i jest ulubieńcem paryskich salonów, arystokracji i króla Francji. Żadne znaczące wydarzenie nie może odbyć się bez jego udziału. Widzimy go podczas nocnych eskapad i afterparty po koncertach. Zazwyczaj pełnego energii, przykrywającego chorobę żartem. Jego życie ucieka, jednak Fryderyk nie zwalnia. Komponuje arcydzieła, także na zamówienie. Ze względu na zobowiązania finansowe udziela lekcji gry na fortepianie. Przyjaciele go podziwiają, a kobiety pragną jako kochanka."
-      }
-    },
-    {
-      "channel_id": "Canal+ Film",
-      "channel_name": "Canal+ Film",
-      "title": "Masz ci los",
-      "start_time": "2026-12-13T08:25:00",
-      "end_time": "2026-12-13T09:55:00",
-      "category": "komedia",
-      "year": 2023,
-      "tmdb": {
-        "tmdb_id": 1063637,
-        "title": "Masz ci los!",
-        "year": "2023",
-        "poster": "https://image.tmdb.org/t/p/w500/6w6nrWO8CpjKcPkufMyDbz943YB.jpg",
-        "rating": 5.8,
-        "overview": "Podczas stypy po pogrzebie ukochanego dziadka rodzina orientuje się, że w loterii padły właśnie numery, którymi staruszek grał przez całe życie. Nie ma czasu na rozpacz i łzy, kiedy zwycięski kupon jest w marynarce, 3 metry pod ziemią. Rodzina i przyjaciele nagle z wielką mocą odczuwają potrzebę zobaczenia dziadka jeszcze raz…"
-      }
-    },
-    {
-      "channel_id": "Canal+ Film",
-      "channel_name": "Canal+ Film",
-      "title": "Hollywood Buzz",
-      "start_time": "2026-12-13T09:55:00",
-      "end_time": "2026-12-13T10:20:00",
-      "category": "magazyn filmowy",
-      "year": null,
-      "tmdb": {
-        "tmdb_id": 812983,
-        "title": "The Fly Papers: The Buzz on Hollywood's Scariest Insect",
-        "year": "2000",
-        "poster": "https://image.tmdb.org/t/p/w500/b0HKEaQ6p69TVNBNyBb60TuAl49.jpg",
-        "rating": 9.0,
+        "poster": "https://image.tmdb.org/t/p/w500/9LpooLDXOhrjXqxNy9QAMIx4iCV.jpg",
+        "rating": 0.0,
         "overview": ""
       }
     },
     {
-      "channel_id": "Canal+ Film",
-      "channel_name": "Canal+ Film",
-      "title": "Sigourney Weaver. Ikona kina akcji",
-      "start_time": "2026-12-13T10:20:00",
-      "end_time": "2026-12-13T11:15:00",
-      "category": "film dokumentalny",
-      "year": 2024
-    },
-    {
-      "channel_id": "Canal+ Film",
-      "channel_name": "Canal+ Film",
-      "title": "Liza Minnelli. Niesamowita historia absolutnie prawdziwa",
-      "start_time": "2026-12-13T11:30:00",
-      "end_time": "2026-12-13T13:10:00",
-      "category": "film dokumentalny",
-      "year": 2024
-    },
-    {
-      "channel_id": "Canal+ Film",
-      "channel_name": "Canal+ Film",
-      "title": "Trzej muszkieterowie",
-      "start_time": "2026-12-13T13:10:00",
-      "end_time": "2026-12-13T14:55:00",
-      "category": "film kostiumowy",
-      "year": 2011,
+      "channel_id": "Canal+ Premium",
+      "channel_name": "Canal+ Premium",
+      "title": "Fuks",
+      "start_time": "2026-12-19T06:05:00",
+      "end_time": "2026-12-19T07:30:00",
+      "category": "komedia sensacyjna",
+      "year": 1999,
       "tmdb": {
-        "tmdb_id": 52451,
-        "title": "Trzej Muszkieterowie",
-        "year": "2011",
-        "poster": "https://image.tmdb.org/t/p/w500/atl4i0m9vIFrjYwmpzIgJO6P1N1.jpg",
-        "rating": 5.787,
-        "overview": "Trójka osławionych muszkieterów - Atos, Portos i Aramis – zostaje odsunięta w cień za sprawą spisku tajemniczej Milady (Milla Jovovich). Trzy lata później do Paryża przyjeżdża młody chłopak o nazwisku D’Artagnan, gdzie dołącza do słynnych szermierzy. W tym samym czasie przebiegły kardynał Richelieu (Christoph Waltz) planuje spisek w celu zdobycia królewskiej korony. Pomaga mu w tym Milady oraz niegodziwy Buckingham (Orlando Bloom). Jedynie trzech muszkieterów, wraz z nowym i niezwykle utalentowanym kompanem, jest w stanie zapobiec katastrofie i ocalić wiszący na włosku pokój z Anglią."
+        "tmdb_id": 36387,
+        "title": "Fuks",
+        "year": "1999",
+        "poster": "https://image.tmdb.org/t/p/w500/z6VGEoa8IAU6yV0GunR2OAxo4zL.jpg",
+        "rating": 6.1,
+        "overview": "Dwa rozbite radiowozy policyjne, zniszczenie mienia przez podpalenie za pomocą ładunku wybuchowego, kradzież samochodu. Nieźle, jak na jedną noc! Taki jest bilans osiemnastych urodzin Aleksa - głównego bohatera sensacyjnej komedii romantycznej \"Fuks\". Wesołym solenizantem zaczyna interesować się policja, zwłaszcza doświadczony inspektor, stosujący niekonwencjonalne metody śledcze. Potem w życiu 18-latka pojawia się piękna dziewczyna."
       }
     },
     {
-      "channel_id": "Canal+ Film",
-      "channel_name": "Canal+ Film",
-      "title": "Skok na milion",
-      "start_time": "2026-12-13T14:55:00",
-      "end_time": "2026-12-13T16:25:00",
-      "category": "komedia",
+      "channel_id": "Canal+ Premium",
+      "channel_name": "Canal+ Premium",
+      "title": "Luca. Legenda Ferrari",
+      "start_time": "2026-12-19T07:30:00",
+      "end_time": "2026-12-19T08:20:00",
+      "category": "serial dokumentalny",
+      "year": 2025
+    },
+    {
+      "channel_id": "Canal+ Premium",
+      "channel_name": "Canal+ Premium",
+      "title": "Luca. Legenda Ferrari",
+      "start_time": "2026-12-19T08:20:00",
+      "end_time": "2026-12-19T09:15:00",
+      "category": "serial dokumentalny",
+      "year": 2025
+    },
+    {
+      "channel_id": "Canal+ Premium",
+      "channel_name": "Canal+ Premium",
+      "title": "Zgred",
+      "start_time": "2026-12-19T09:15:00",
+      "end_time": "2026-12-19T10:40:00",
+      "category": "dramat obyczajowy",
       "year": 2025,
       "tmdb": {
-        "tmdb_id": 1274837,
-        "title": "Skok na milion",
+        "tmdb_id": 1478798,
+        "title": "Zgred",
         "year": "2025",
-        "poster": "https://image.tmdb.org/t/p/w500/jMCBMmbyY6wRT0MD9xrCt3TeVFf.jpg",
-        "rating": 5.394,
-        "overview": "Błędnie wierząc, że firma nie da mu awansu, Stan wpada w furię i postanawia ukraść z sejfu szefa walizkę zawierającą milion euro brudnych pieniędzy. Udaje się na lotnisko z dziewczyną... Ale po drodze telefon oznajmia mu, że dostanie awans, o którym marzył. Ma wtedy jedną noc, by naprawić swój błąd i schować milion z powrotem do sejfu. W tym celu zwróci się do Hippolyte'a, ślusarza o niewielkich wątpliwościach etycznych..."
+        "poster": "https://image.tmdb.org/t/p/w500/hlmJ61yWUrqa20TIXSvhcUgDksF.jpg",
+        "rating": 0.0,
+        "overview": "19-letni Zenon ma wszystkiego dość i spontanicznie rusza w podróż autostopem, podczas której w jego ręce trafia pamiętnik ojca z dzieciństwa."
       }
     },
     {
-      "channel_id": "Canal+ Film",
-      "channel_name": "Canal+ Film",
+      "channel_id": "Canal+ Premium",
+      "channel_name": "Canal+ Premium",
+      "title": "Piękna łąka kwietna",
+      "start_time": "2026-12-19T10:40:00",
+      "end_time": "2026-12-19T11:10:00",
+      "category": "film krótkometrażowy",
+      "year": 2022,
+      "tmdb": {
+        "tmdb_id": 1031908,
+        "title": "Piękna łąka kwietna",
+        "year": "2022",
+        "poster": "https://image.tmdb.org/t/p/w500/2rdJnVWXdwk0D5BkAS2aareSl5X.jpg",
+        "rating": 0.0,
+        "overview": "Architekt krajobrazu Emil toczy nierówną walkę ze światem ludzi obojętnych na piękno natury. Przez swoją neurotyczną nieugiętość pogrążą się w spirali absurdalnych wydarzeń, a przy tym wszystkim próbuje jeszcze być dobrym ojcem."
+      }
+    },
+    {
+      "channel_id": "Canal+ Premium",
+      "channel_name": "Canal+ Premium",
+      "title": "Saga Zmierzch: Przed świtem. Część 1",
+      "start_time": "2026-12-19T11:10:00",
+      "end_time": "2026-12-19T13:05:00",
+      "category": "film fantasy",
+      "year": 2011,
+      "tmdb": {
+        "tmdb_id": 50619,
+        "title": "Saga \"Zmierzch\": Przed świtem. Część 1",
+        "year": "2011",
+        "poster": "https://image.tmdb.org/t/p/w500/7GYxvpRdzMT4OwzQeRGZxAE6n1y.jpg",
+        "rating": 6.174,
+        "overview": "Po pięknym ślubie i hucznym weselu, Bella i Edward wyjeżdżają na miesiąc miodowy do Rio de Janeiro. W tym gorącym mieście karnawału, młodzi mogą wreszcie w pełni cieszyć się sobą i oddawać namiętności. Wkrótce Bella odkrywa, że jest w ciąży. Pełne dramatyzmu narodziny dziecka rozpoczynają łańcuch nieodwracalnych zdarzeń - Edward decyduje się podarować Belli nieśmiertelność. Pojawienie się nowego członka w rodzinie budzi niepokój Volturi – przywódców świata wampirów. Czy Edwardowi uda się ocalić to co kocha najbardziej?"
+      }
+    },
+    {
+      "channel_id": "Canal+ Premium",
+      "channel_name": "Canal+ Premium",
       "title": "Miss Potter",
-      "start_time": "2026-12-13T16:25:00",
-      "end_time": "2026-12-13T17:55:00",
+      "start_time": "2026-12-19T13:20:00",
+      "end_time": "2026-12-19T14:50:00",
       "category": "dramat biograficzny",
       "year": 2006,
       "tmdb": {
@@ -5439,11 +5236,45 @@
       }
     },
     {
-      "channel_id": "Canal+ Film",
-      "channel_name": "Canal+ Film",
+      "channel_id": "Canal+ Premium",
+      "channel_name": "Canal+ Premium",
+      "title": "Listy do Julii",
+      "start_time": "2026-12-19T14:50:00",
+      "end_time": "2026-12-19T16:35:00",
+      "category": "komedia romantyczna",
+      "year": 2010,
+      "tmdb": {
+        "tmdb_id": 37056,
+        "title": "Listy do Julii",
+        "year": "2010",
+        "poster": "https://image.tmdb.org/t/p/w500/4Ylcl0CizEQfd41Wq2BCf2IaGWm.jpg",
+        "rating": 6.998,
+        "overview": "Młoda dziewczyna po przeczytaniu starego listu pragnie odszukać jego autorkę, by zainspirować ją do odnalezienia mężczyzny poznanego przed wieloma laty"
+      }
+    },
+    {
+      "channel_id": "Canal+ Premium",
+      "channel_name": "Canal+ Premium",
+      "title": "Thelma",
+      "start_time": "2026-12-19T16:35:00",
+      "end_time": "2026-12-19T18:10:00",
+      "category": "komedia",
+      "year": 2024,
+      "tmdb": {
+        "tmdb_id": 1541,
+        "title": "Thelma i Louise",
+        "year": "1991",
+        "poster": "https://image.tmdb.org/t/p/w500/vbRAGLzbC75QfiKD1lKjmnQGuph.jpg",
+        "rating": 7.599,
+        "overview": "Dwie przyjaciółki, które po tragicznym wypadku w przydrożnym barze ruszają w desperacką podróż przez amerykański południowy zachód. Ścigane przez zdeterminowanego detektywa, spotykają przystojnego autostopowicza, przeżywają moc ekscytujących przygód i nareszcie żyją na wysokich obrotach... do czasu."
+      }
+    },
+    {
+      "channel_id": "Canal+ Premium",
+      "channel_name": "Canal+ Premium",
       "title": "Niemożliwe",
-      "start_time": "2026-12-13T17:55:00",
-      "end_time": "2026-12-13T19:45:00",
+      "start_time": "2026-12-19T18:10:00",
+      "end_time": "2026-12-19T20:00:00",
       "category": "dramat katastroficzny",
       "year": 2012,
       "tmdb": {
@@ -5456,54 +5287,20 @@
       }
     },
     {
-      "channel_id": "Canal+ Film",
-      "channel_name": "Canal+ Film",
-      "title": "Operacja Kabul",
-      "start_time": "2026-12-13T20:00:00",
-      "end_time": "2026-12-13T21:35:00",
-      "category": "film sensacyjny",
-      "year": 2025,
-      "tmdb": {
-        "tmdb_id": 1481600,
-        "title": "Operacja Kabul",
-        "year": "2025",
-        "poster": "https://image.tmdb.org/t/p/w500/rHOTaT34vaxzN7TAzgSWHiqCA5p.jpg",
-        "rating": 6.792,
-        "overview": "Oparty na prawdziwej historii operacji „Szaman Shield”, podczas której węgierscy żołnierze ewakuowali 540 osób, w tym 180 dzieci, z Afganistanu w związku z wycofywaniem się sił NATO. Premiera jesienią 2025 roku."
-      }
-    },
-    {
-      "channel_id": "Canal+ Film",
-      "channel_name": "Canal+ Film",
-      "title": "Shadow Force",
-      "start_time": "2026-12-13T21:35:00",
-      "end_time": "2026-12-13T23:15:00",
+      "channel_id": "Canal+ Premium",
+      "channel_name": "Canal+ Premium",
+      "title": "Stroiciel sejfów",
+      "start_time": "2026-12-19T20:00:00",
+      "end_time": "2026-12-19T21:45:00",
       "category": "thriller",
       "year": 2025,
       "tmdb": {
-        "tmdb_id": 757725,
-        "title": "Jednostka Cieni",
-        "year": "2025",
-        "poster": "https://image.tmdb.org/t/p/w500/9LCpHFXZgkqp2AWiYq0mGbfZauk.jpg",
-        "rating": 6.3,
-        "overview": "Kyrah i Isaac byli kiedyś przywódcami wielonarodowej grupy sił specjalnych o nazwie Shadow Force. Złamali zasady, zakochując się w sobie i aby chronić swojego syna, schodzą do podziemia. Za ich głowy wyznaczono wysoką nagrodę. Shadow Force rusza ich tropem. Walka jednej rodziny o życie w spokoju, przeradza się w wojnę totalną."
-      }
-    },
-    {
-      "channel_id": "Canal+ Film",
-      "channel_name": "Canal+ Film",
-      "title": "Gangi Nowego Jorku",
-      "start_time": "2026-12-13T23:15:00",
-      "end_time": "2026-12-14T01:55:00",
-      "category": "dramat sensacyjny",
-      "year": 2002,
-      "tmdb": {
-        "tmdb_id": 3131,
-        "title": "Gangi Nowego Jorku",
-        "year": "2002",
-        "poster": "https://image.tmdb.org/t/p/w500/uMcROA58iZcLwVMyfNvDTBarImV.jpg",
-        "rating": 7.3,
-        "overview": "XIX-wieczny Nowy Jork. Po szesnastu latach spędzonych w sierocińcu Amsterdam, syn zamordowanego przywódcy gangu irlandzkich imigrantów, wraca do Five Points, by pomścić śmierć ojca. Jego zabójca, William Cutting zwany Billem Rzeźnikiem, sprawuje rządy w dzielnicy. Chłopak postanawia zabić Rzeźnika w czasie dorocznej uroczystości, gdy Bill będzie święcił zwycięstwo nad jego ojcem. By zrealizować plan, przenika w szeregi bandy. Rzeźnik traktuje Amsterdama jak syna. A on wbrew sobie zaczyna darzyć go szacunkiem i zakochuje się w jego wychowanicy."
+        "tmdb_id": 1340206,
+        "title": "Stroiciel sejfów",
+        "year": "2026",
+        "poster": "https://image.tmdb.org/t/p/w500/5OvA3i9wZs5jHu0DCrfmXlzAM67.jpg",
+        "rating": 7.5,
+        "overview": "Utalentowany stroiciel fortepianów, zmagający się z nadwrażliwością słuchową, niespodziewanie odkrywa w sobie talent do otwierania sejfów, co całkowicie wywraca jego życie do góry nogami."
       }
     },
     {
@@ -5638,7 +5435,7 @@
         "title": "Thelma i Louise",
         "year": "1991",
         "poster": "https://image.tmdb.org/t/p/w500/vbRAGLzbC75QfiKD1lKjmnQGuph.jpg",
-        "rating": 7.6,
+        "rating": 7.599,
         "overview": "Dwie przyjaciółki, które po tragicznym wypadku w przydrożnym barze ruszają w desperacką podróż przez amerykański południowy zachód. Ścigane przez zdeterminowanego detektywa, spotykają przystojnego autostopowicza, przeżywają moc ekscytujących przygód i nareszcie żyją na wysokich obrotach... do czasu."
       }
     },
@@ -5877,7 +5674,7 @@
         "title": "Arco",
         "year": "2025",
         "poster": "https://image.tmdb.org/t/p/w500/chOWYb1m95QKVWg4R1cydCDkYVv.jpg",
-        "rating": 7.531,
+        "rating": 7.532,
         "overview": "A co jeśli tęcze byłyby mężczyznami i kobietami z przyszłości, którzy przybyli, aby obserwować przeszłość? Dziesięcioletni Arco żyje w odległej przyszłości, w roku 2932. Podczas swojego pierwszego lotu w tęczowym kombinezonie zbacza z kursu, traci kontrolę i spada w przeszłość w roku 2075. Iris, mała dziewczynka w jego wieku, widziała, jak spada z nieba. Przyjmuje go i będzie mu pomagać wszelkimi sposobami, aby mógł wrócić do domu..."
       }
     },
@@ -5945,7 +5742,7 @@
         "title": "Kiedy nadchodzi jesień",
         "year": "2024",
         "poster": "https://image.tmdb.org/t/p/w500/zEhKOyBjwIVAulYMBge09p7zIFy.jpg",
-        "rating": 6.6,
+        "rating": 6.602,
         "overview": "Michelle, pod każdym względem dobra babcia, wiedzie spokojną emeryturę w małej wiosce w Burgundii, niedaleko swojej najlepszej przyjaciółki Marie-Claude. W Dzień Wszystkich Świętych odwiedza ją jej córka Valérie i przywozi syna Lucasa na tygodniowe wakacje. Ale nic nie idzie zgodnie z planem."
       }
     },
@@ -5962,7 +5759,7 @@
         "title": "Norymberga",
         "year": "2025",
         "poster": "https://image.tmdb.org/t/p/w500/gvDlUs4YlU9vrATXbMVbPePVjmk.jpg",
-        "rating": 7.566,
+        "rating": 7.565,
         "overview": "Jest rok 1945. Cały świat żyje rozpoczynającym się w niemieckiej Norymberdze procesem nazistowskich zbrodniarzy wojennych. Prokurator Robert H. Jackson, który jest głównym oskarżycielem z ramienia Stanów Zjednoczonych ma świadomość jak trudnego podjął się zadania. Wie, że główny oskarżony Hermann Göring jest człowiekiem nie tylko bezlitosnym, ale także błyskotliwie inteligentnym, więc uzyskanie jego obciążających zeznań to zadanie ekstremalnie trudne. Młody psychiatra Douglas Kelley otrzymuje więc misję zbliżenia się do Göringa, nawiązania z nim relacji i uzyskania od niego informacji, które będą miały kluczowy wpływ na wynik procesu. Kelley nie zdaje sobie w pełni sprawy jak trudnego podejmuje się zdania. Jego pacjent to cyniczny manipulator, a jednocześnie człowiek do szpiku kości zły i gotowy na wszystko, by chronić własną skórę."
       }
     },
@@ -5996,7 +5793,7 @@
         "title": "Diamenty",
         "year": "2024",
         "poster": "https://image.tmdb.org/t/p/w500/go0IdqMLj3KyJHClxSMbputDWs3.jpg",
-        "rating": 7.073,
+        "rating": 7.064,
         "overview": "Reżyser filmowy zbiera swoje ulubione aktorki, te, z którymi pracował i te, które kochał. Chce nakręcić film o kobietach, ale niewiele zdradza: obserwuje je, bierze wskazówki, aż jego wyobraźnia rzuca je w inną epokę, w przeszłość, gdzie hałas maszyn do szycia wypełnia miejsce pracy obsługiwane i zaludnione przez kobiety, gdzie mężczyźni mają drugorzędne i marginalne role, a kino można opowiedzieć z innej perspektywy: kostiumu. Pomiędzy samotnością, namiętnościami, lękami, rozdzierającą serce nieobecnością i nierozerwalnymi więzami, rzeczywistość i fikcja przenikają się, podobnie jak życie aktorek i życie postaci."
       }
     },
@@ -6030,7 +5827,7 @@
         "title": "Królestwo Planety Małp",
         "year": "2024",
         "poster": "https://image.tmdb.org/t/p/w500/at3wzYh8xMUGYKjOisInV56Gzqj.jpg",
-        "rating": 7.034,
+        "rating": 7.035,
         "overview": "Wiele lat po panowaniu Cezara młoda małpa wyrusza w podróż, która doprowadzi go do zakwestionowania wszystkiego, czego nauczono go o przeszłości i dokonania wyborów, które określą przyszłość zarówno małp, jak i ludzi."
       }
     },
@@ -6201,7 +5998,7 @@
         "title": "Wojna o przetrwanie",
         "year": "2025",
         "poster": "https://image.tmdb.org/t/p/w500/noujgznyJIaurEinZhcSVzTmkLo.jpg",
-        "rating": 6.522,
+        "rating": 6.521,
         "overview": "Oddział żołnierzy otrzymuje tajną misję - odnaleźć zaginioną jednostkę w gęstej dżungli. Jednak rutynowa operacja, przeradza się w koszmar, gdy odkrywają, że w dżungli żyje coś nieludzkiego - pradawne stworzenia, które powróciły i upominają się o swoje."
       }
     },
@@ -6235,7 +6032,7 @@
         "title": "Anora",
         "year": "2024",
         "poster": "https://image.tmdb.org/t/p/w500/v1W88wf5jjMIh3XPluUjWGWHQ0S.jpg",
-        "rating": 7.08,
+        "rating": 7.081,
         "overview": "Anora, młoda prostytutka z Brooklynu, dostaje szansę na historię o Kopciuszku, kiedy poznaje syna oligarchy i pod wpływem impulsu poślubia go. Gdy wiadomość dociera do Rosji, jej bajka staje się zagrożona, gdy rodzice wyruszają do Nowego Jorku, aby uzyskać unieważnienie małżeństwa."
       }
     },
@@ -6363,7 +6160,7 @@
         "title": "Kiedy nadchodzi jesień",
         "year": "2024",
         "poster": "https://image.tmdb.org/t/p/w500/zEhKOyBjwIVAulYMBge09p7zIFy.jpg",
-        "rating": 6.6,
+        "rating": 6.602,
         "overview": "Michelle, pod każdym względem dobra babcia, wiedzie spokojną emeryturę w małej wiosce w Burgundii, niedaleko swojej najlepszej przyjaciółki Marie-Claude. W Dzień Wszystkich Świętych odwiedza ją jej córka Valérie i przywozi syna Lucasa na tygodniowe wakacje. Ale nic nie idzie zgodnie z planem."
       }
     },
@@ -6380,7 +6177,7 @@
         "title": "Arco",
         "year": "2025",
         "poster": "https://image.tmdb.org/t/p/w500/chOWYb1m95QKVWg4R1cydCDkYVv.jpg",
-        "rating": 7.531,
+        "rating": 7.532,
         "overview": "A co jeśli tęcze byłyby mężczyznami i kobietami z przyszłości, którzy przybyli, aby obserwować przeszłość? Dziesięcioletni Arco żyje w odległej przyszłości, w roku 2932. Podczas swojego pierwszego lotu w tęczowym kombinezonie zbacza z kursu, traci kontrolę i spada w przeszłość w roku 2075. Iris, mała dziewczynka w jego wieku, widziała, jak spada z nieba. Przyjmuje go i będzie mu pomagać wszelkimi sposobami, aby mógł wrócić do domu..."
       }
     },
@@ -6431,7 +6228,7 @@
         "title": "Thelma i Louise",
         "year": "1991",
         "poster": "https://image.tmdb.org/t/p/w500/vbRAGLzbC75QfiKD1lKjmnQGuph.jpg",
-        "rating": 7.6,
+        "rating": 7.599,
         "overview": "Dwie przyjaciółki, które po tragicznym wypadku w przydrożnym barze ruszają w desperacką podróż przez amerykański południowy zachód. Ścigane przez zdeterminowanego detektywa, spotykają przystojnego autostopowicza, przeżywają moc ekscytujących przygód i nareszcie żyją na wysokich obrotach... do czasu."
       }
     },
@@ -6542,7 +6339,7 @@
         "title": "Ida",
         "year": "2013",
         "poster": "https://image.tmdb.org/t/p/w500/rQnBiFyHeSDxSaIgZpDaK52lflZ.jpg",
-        "rating": 7.211,
+        "rating": 7.212,
         "overview": "Polska, 1962 rok. Anna jest w nowicjacie, została umieszczona w klasztorze jako sierota. Zanim przyjmie święcenia musi odwiedzić Wandę, jej jedyną krewną. Wanda mówi Annie, że jest Żydówką. Obie kobiety zaczynają podróż, która nie tylko ma pomóc odnaleźć tragiczną historię ich rodziny, ale i prawdę o tym, kim są."
       }
     },
@@ -6695,7 +6492,7 @@
         "title": "Smashing Machine",
         "year": "2025",
         "poster": "https://image.tmdb.org/t/p/w500/7Ws1LenBwDkIx70sDZ2mQaZQEQA.jpg",
-        "rating": 6.351,
+        "rating": 6.35,
         "overview": "Mark Kerr jest sensacją mieszanych sztuk walki. W ringu jest uosobieniem siły i determinacji, ale poza nim zmaga się ze słabościami i wewnętrznymi demonami, wspomagając się końskimi dawkami środków przeciwbólowych. Gdy po przedawkowaniu trafia do szpitala, zdaje sobie sprawę, że uzależnienie może zniszczyć jego karierę. Mark musi wziąć się w garść, by rozpocząć mordercze treningi przed zbliżającym się turniejem w Japonii, który może dać mu wymarzone trofeum. Czy uda mu się zerwać z nałogiem i uratować rozpadające się małżeństwo, a jednocześnie wypracować życiową formę? Czasu jest niewiele, a wyniszczony organizm stawia opór."
       }
     },
@@ -6734,191 +6531,208 @@
       }
     },
     {
-      "channel_id": "Canal+ Family",
-      "channel_name": "Canal+ Family",
-      "title": "Montana: na dzikiej północy",
-      "start_time": "2026-12-13T01:00:00",
-      "end_time": "2026-12-13T02:00:00",
-      "category": "serial dokumentalny",
-      "year": 2018
-    },
-    {
-      "channel_id": "Canal+ Family",
-      "channel_name": "Canal+ Family",
-      "title": "Survivalowa rodzina",
-      "start_time": "2026-12-13T02:00:00",
-      "end_time": "2026-12-13T02:35:00",
-      "category": "serial dokumentalny",
-      "year": 2019
-    },
-    {
-      "channel_id": "Canal+ Family",
-      "channel_name": "Canal+ Family",
-      "title": "Pogotowie remontowe Wieśka",
-      "start_time": "2026-12-13T02:35:00",
-      "end_time": "2026-12-13T03:10:00",
-      "category": "magazyn poradnikowy",
-      "year": 2018
-    },
-    {
-      "channel_id": "Canal+ Family",
-      "channel_name": "Canal+ Family",
-      "title": "Pogotowie remontowe Wieśka 2",
-      "start_time": "2026-12-13T03:10:00",
-      "end_time": "2026-12-13T03:50:00",
-      "category": "magazyn poradnikowy",
-      "year": 2018
-    },
-    {
-      "channel_id": "Canal+ Family",
-      "channel_name": "Canal+ Family",
-      "title": "Czarna domena - Cyberprzestępczość",
-      "start_time": "2026-12-13T03:50:00",
-      "end_time": "2026-12-13T04:55:00",
-      "category": "serial dokumentalny",
-      "year": 2019
-    },
-    {
-      "channel_id": "Canal+ Family",
-      "channel_name": "Canal+ Family",
-      "title": "Polska z góry: Stadiony - Kraków, Tarnów",
-      "start_time": "2026-12-13T04:55:00",
-      "end_time": "2026-12-13T05:30:00",
-      "category": "serial dokumentalny",
-      "year": 2024
-    },
-    {
-      "channel_id": "Canal+ Family",
-      "channel_name": "Canal+ Family",
-      "title": "Polska z góry: Stadiony - Poznań, Leszno",
-      "start_time": "2026-12-13T05:30:00",
-      "end_time": "2026-12-13T06:00:00",
-      "category": "serial dokumentalny",
-      "year": 2024
-    },
-    {
-      "channel_id": "Canal+ Family",
-      "channel_name": "Canal+ Family",
-      "title": "Kolacja z Gavinem Rossdale'em",
-      "start_time": "2026-12-13T06:00:00",
-      "end_time": "2026-12-13T07:00:00",
-      "category": "serial dokumentalny",
-      "year": 2025
-    },
-    {
-      "channel_id": "Canal+ Family",
-      "channel_name": "Canal+ Family",
-      "title": "Supersamoloty bojowe",
-      "start_time": "2026-12-13T07:00:00",
-      "end_time": "2026-12-13T08:00:00",
-      "category": "serial dokumentalny",
-      "year": 2015
-    },
-    {
-      "channel_id": "Canal+ Family",
-      "channel_name": "Canal+ Family",
-      "title": "II wojna światowa w kolorze: największe bitwy - El Alamein",
-      "start_time": "2026-12-13T08:00:00",
-      "end_time": "2026-12-13T09:00:00",
-      "category": "serial dokumentalny",
-      "year": 2021
-    },
-    {
-      "channel_id": "Canal+ Family",
-      "channel_name": "Canal+ Family",
-      "title": "Porzucona Ameryka 3",
-      "start_time": "2026-12-13T09:00:00",
-      "end_time": "2026-12-13T09:55:00",
-      "category": "serial dokumentalny",
-      "year": 2023
-    },
-    {
-      "channel_id": "Canal+ Family",
-      "channel_name": "Canal+ Family",
-      "title": "Najbardziej ekstremalne miejsca na świecie 2",
-      "start_time": "2026-12-13T09:55:00",
-      "end_time": "2026-12-13T10:55:00",
-      "category": "program rozrywkowy",
-      "year": 2018
-    },
-    {
-      "channel_id": "Canal+ Family",
-      "channel_name": "Canal+ Family",
-      "title": "Futbolowa gorączka. Bitwa o Premier League",
-      "start_time": "2026-12-13T14:35:00",
-      "end_time": "2026-12-13T15:40:00",
-      "category": "serial dokumentalny",
-      "year": 2023
-    },
-    {
-      "channel_id": "Canal+ Family",
-      "channel_name": "Canal+ Family",
-      "title": "Na krawędzi możliwości",
-      "start_time": "2026-12-13T15:40:00",
-      "end_time": "2026-12-13T16:10:00",
-      "category": "serial dokumentalny",
-      "year": 2023
-    },
-    {
-      "channel_id": "Canal+ Family",
-      "channel_name": "Canal+ Family",
-      "title": "Na krawędzi możliwości",
-      "start_time": "2026-12-13T16:10:00",
-      "end_time": "2026-12-13T17:00:00",
-      "category": "serial dokumentalny",
-      "year": 2023
-    },
-    {
-      "channel_id": "Canal+ Family",
-      "channel_name": "Canal+ Family",
-      "title": "Zabójcze drogi",
-      "start_time": "2026-12-13T17:00:00",
-      "end_time": "2026-12-13T18:00:00",
-      "category": "serial dokumentalny",
-      "year": 2019
-    },
-    {
-      "channel_id": "Canal+ Family",
-      "channel_name": "Canal+ Family",
-      "title": "Najbardziej ekstremalne miejsca na świecie 2",
-      "start_time": "2026-12-13T19:00:00",
-      "end_time": "2026-12-13T20:00:00",
-      "category": "program rozrywkowy",
-      "year": 2018
-    },
-    {
-      "channel_id": "Canal+ Family",
-      "channel_name": "Canal+ Family",
-      "title": "Montana: na dzikiej północy",
-      "start_time": "2026-12-13T20:00:00",
-      "end_time": "2026-12-13T21:00:00",
-      "category": "serial dokumentalny",
-      "year": 2018
-    },
-    {
-      "channel_id": "Canal+ Family",
-      "channel_name": "Canal+ Family",
-      "title": "Off road: na ratunek",
-      "start_time": "2026-12-13T21:00:00",
-      "end_time": "2026-12-13T22:00:00",
-      "category": "serial dokumentalny",
-      "year": 2025
-    },
-    {
-      "channel_id": "Canal+ Family",
-      "channel_name": "Canal+ Family",
-      "title": "Pieniądze to nie wszystko",
-      "start_time": "2026-12-13T22:00:00",
-      "end_time": "2026-12-14T00:15:00",
-      "category": "komedia",
-      "year": 2001,
+      "channel_id": "Canal+ Film",
+      "channel_name": "Canal+ Film",
+      "title": "Pies 51",
+      "start_time": "2026-12-19T01:05:00",
+      "end_time": "2026-12-19T02:45:00",
+      "category": "thriller",
+      "year": 2025,
       "tmdb": {
-        "tmdb_id": 39317,
-        "title": "Pieniądze to nie wszystko",
-        "year": "2001",
-        "poster": "https://image.tmdb.org/t/p/w500/rDCReEq6rV0iI0spRrsV34gzo9m.jpg",
-        "rating": 6.643,
-        "overview": "Bohaterem filmu jest 50-letni biznesmen Tomasz Adamczyk, który chce zrezygnować z prowadzenia interesów w branży winiarskiej i poświęcić się swojej pasji życiowej - filozofii. Pomysł ten nie przypada do gustu jego wspólnikowi. Do tego wszystkiego Tomasz ulega wypadkowi i zostaje wzięty jako zakładnik przez miłośników produkowanego przez siebie wina."
+        "tmdb_id": 1266798,
+        "title": "Pies 51",
+        "year": "2025",
+        "poster": "https://image.tmdb.org/t/p/w500/pBKRADvTZHZeYDYurZqOL3bL3T9.jpg",
+        "rating": 6.178,
+        "overview": "W niedalekiej przyszłości Paryż został podzielony na trzy strefy, rozdzielające klasy społeczne, gdzie sztuczna inteligencja ALMA zrewolucjonizowała pracę policji. Dopóki jej wynalazca nie zostaje zamordowany, Salia i Zem, dwaj policjanci będący całkowitymi przeciwieństwami, są zmuszeni do współpracy, by poprowadzić śledztwo."
+      }
+    },
+    {
+      "channel_id": "Canal+ Film",
+      "channel_name": "Canal+ Film",
+      "title": "Quebonafide: Północ/Południe",
+      "start_time": "2026-12-19T02:45:00",
+      "end_time": "2026-12-19T03:55:00",
+      "category": "musical",
+      "year": 2025,
+      "tmdb": {
+        "tmdb_id": 1504442,
+        "title": "Północ, Południe",
+        "year": "2025",
+        "poster": "https://image.tmdb.org/t/p/w500/1DOYZiMCQSg4d4BrgltQUtNVVWe.jpg",
+        "rating": 6.0,
+        "overview": "Opowieść łącząca formę musicalu z elementami kina muzycznego i osobistego dokumentu, której bohaterem i narratorem jest Quebonafide. Znany artysta na chwilę zniknął ze sceny, by teraz powrócić, spojrzeć ponownie na najważniejsze momenty swojej kariery i opowiedzieć o zmaganiach z chorobą afektywną dwubiegunową. W projekcie można usłyszeć nowe utwory, specjalnie skomponowane na potrzeby filmu."
+      }
+    },
+    {
+      "channel_id": "Canal+ Film",
+      "channel_name": "Canal+ Film",
+      "title": "Królestwo",
+      "start_time": "2026-12-19T03:55:00",
+      "end_time": "2026-12-19T05:45:00",
+      "category": "dramat obyczajowy",
+      "year": 2025,
+      "tmdb": {
+        "tmdb_id": 653346,
+        "title": "Królestwo Planety Małp",
+        "year": "2024",
+        "poster": "https://image.tmdb.org/t/p/w500/at3wzYh8xMUGYKjOisInV56Gzqj.jpg",
+        "rating": 7.035,
+        "overview": "Wiele lat po panowaniu Cezara młoda małpa wyrusza w podróż, która doprowadzi go do zakwestionowania wszystkiego, czego nauczono go o przeszłości i dokonania wyborów, które określą przyszłość zarówno małp, jak i ludzi."
+      }
+    },
+    {
+      "channel_id": "Canal+ Film",
+      "channel_name": "Canal+ Film",
+      "title": "Miss mokrego podkoszulka",
+      "start_time": "2026-12-19T06:05:00",
+      "end_time": "2026-12-19T07:00:00",
+      "category": "komedia",
+      "year": 2002
+    },
+    {
+      "channel_id": "Canal+ Film",
+      "channel_name": "Canal+ Film",
+      "title": "Masz ci los",
+      "start_time": "2026-12-19T07:00:00",
+      "end_time": "2026-12-19T08:30:00",
+      "category": "komedia",
+      "year": 2023,
+      "tmdb": {
+        "tmdb_id": 1063637,
+        "title": "Masz ci los!",
+        "year": "2023",
+        "poster": "https://image.tmdb.org/t/p/w500/6w6nrWO8CpjKcPkufMyDbz943YB.jpg",
+        "rating": 5.8,
+        "overview": "Podczas stypy po pogrzebie ukochanego dziadka rodzina orientuje się, że w loterii padły właśnie numery, którymi staruszek grał przez całe życie. Nie ma czasu na rozpacz i łzy, kiedy zwycięski kupon jest w marynarce, 3 metry pod ziemią. Rodzina i przyjaciele nagle z wielką mocą odczuwają potrzebę zobaczenia dziadka jeszcze raz…"
+      }
+    },
+    {
+      "channel_id": "Canal+ Film",
+      "channel_name": "Canal+ Film",
+      "title": "Sigourney Weaver. Ikona kina akcji",
+      "start_time": "2026-12-19T08:30:00",
+      "end_time": "2026-12-19T09:25:00",
+      "category": "film dokumentalny",
+      "year": 2024
+    },
+    {
+      "channel_id": "Canal+ Film",
+      "channel_name": "Canal+ Film",
+      "title": "Chopin, Chopin",
+      "start_time": "2026-12-19T09:25:00",
+      "end_time": "2026-12-19T11:35:00",
+      "category": "dramat biograficzny",
+      "year": 2025,
+      "tmdb": {
+        "tmdb_id": 1299799,
+        "title": "Chopin, Chopin!",
+        "year": "2025",
+        "poster": "https://image.tmdb.org/t/p/w500/f4cLh2vVzKH8WCbplPFo6aCMpRC.jpg",
+        "rating": 6.6,
+        "overview": "Paryż, 1835 rok. Fryderyk Chopin ma 25 lat i jest ulubieńcem paryskich salonów, arystokracji i króla Francji. Żadne znaczące wydarzenie nie może odbyć się bez jego udziału. Widzimy go podczas nocnych eskapad i afterparty po koncertach. Zazwyczaj pełnego energii, przykrywającego chorobę żartem. Jego życie ucieka, jednak Fryderyk nie zwalnia. Komponuje arcydzieła, także na zamówienie. Ze względu na zobowiązania finansowe udziela lekcji gry na fortepianie. Przyjaciele go podziwiają, a kobiety pragną jako kochanka."
+      }
+    },
+    {
+      "channel_id": "Canal+ Film",
+      "channel_name": "Canal+ Film",
+      "title": "Arco",
+      "start_time": "2026-12-19T11:40:00",
+      "end_time": "2026-12-19T13:05:00",
+      "category": "film animowany",
+      "year": 2025,
+      "tmdb": {
+        "tmdb_id": 804370,
+        "title": "Arco",
+        "year": "2025",
+        "poster": "https://image.tmdb.org/t/p/w500/chOWYb1m95QKVWg4R1cydCDkYVv.jpg",
+        "rating": 7.532,
+        "overview": "A co jeśli tęcze byłyby mężczyznami i kobietami z przyszłości, którzy przybyli, aby obserwować przeszłość? Dziesięcioletni Arco żyje w odległej przyszłości, w roku 2932. Podczas swojego pierwszego lotu w tęczowym kombinezonie zbacza z kursu, traci kontrolę i spada w przeszłość w roku 2075. Iris, mała dziewczynka w jego wieku, widziała, jak spada z nieba. Przyjmuje go i będzie mu pomagać wszelkimi sposobami, aby mógł wrócić do domu..."
+      }
+    },
+    {
+      "channel_id": "Canal+ Film",
+      "channel_name": "Canal+ Film",
+      "title": "Peacock",
+      "start_time": "2026-12-19T13:05:00",
+      "end_time": "2026-12-19T14:35:00",
+      "category": "thriller",
+      "year": 2010,
+      "tmdb": {
+        "tmdb_id": 11761,
+        "title": "Peacock",
+        "year": "2010",
+        "poster": "https://image.tmdb.org/t/p/w500/iEtrsxfNw9qmAeML3QSzOe0hrS0.jpg",
+        "rating": 6.131,
+        "overview": "Peacock to niewielkie miasto w stanie Nebrasca, w którym rozgrywają się losy bohaterów. Film opowiada historię cichego urzędnika bankowego (Cillian Murphy) z sekretnym żeńskim alter ego o imieniu Emma. Pewnego dnia życie Johna zmienia się całkowicie, gdy na jego podwórzu wykoleja się pociąg i miasteczko poznaje Emmę. Od tej pory musi on oszukiwać mieszkańców swojego miasteczka, że jego dwie osobowości są mężem i żoną. Tymczasem Emma zbliża się do młodej, samotnej matki (Ellen Page), w której rękach znajduje się klucz do przeszłości mężczyzny..."
+      }
+    },
+    {
+      "channel_id": "Canal+ Film",
+      "channel_name": "Canal+ Film",
+      "title": "Saga Zmierzch: Zaćmienie",
+      "start_time": "2026-12-19T16:10:00",
+      "end_time": "2026-12-19T18:10:00",
+      "category": "film fantasy",
+      "year": 2010,
+      "tmdb": {
+        "tmdb_id": 24021,
+        "title": "Saga „Zmierzch”: Zaćmienie",
+        "year": "2010",
+        "poster": "https://image.tmdb.org/t/p/w500/mDw2UjTZ5pDqdL3kHUaQ0kr4N3j.jpg",
+        "rating": 6.178,
+        "overview": "Edward (Robert Pattinson) zgadza się zamienić Bellę (Kristen Stewart) w wampira – pod warunkiem jednak, że wezmą ślub. Ten pomysł nie podoba się zazdrosnemu o dziewczynę Jacobowi (Taylor Lautner). Zgodnie z zasadami swojego plemienia, młody wilkołak wraz ze swoimi towarzyszami ma za zadanie bronić okolic Forks przed wampirami. Jacob oferuje Belli coś, czego Edward nigdy nie będzie w stanie jej zapewnić – normalne życie bez konieczności picia krwi i ukrywania swojej tożsamości przed światem.  Tymczasem do mieszkańców miasteczka dochodzą niepokojące wieści o zniknięciach kolejnych osób. Rodzina Cullenów wkrótce odkrywa, że nie są jedynymi wampirami zamieszkującymi okolice stanu Waszyngton. Na domiar złego w lasach ukrywa się czyhająca na życie Belli Victoria (Bryce Dallas Howard), która chce pomścić śmierć swojego przyjaciela – Jamesa. Rodzina wampirów i plemię wilkołaków będzie musiało załagodzić spór i nauczyć się współpracować, aby oddalić zbliżające się niebezpieczeństwo."
+      }
+    },
+    {
+      "channel_id": "Canal+ Film",
+      "channel_name": "Canal+ Film",
+      "title": "Niania w Nowym Jorku",
+      "start_time": "2026-12-19T18:10:00",
+      "end_time": "2026-12-19T19:55:00",
+      "category": "komedia romantyczna",
+      "year": 2007,
+      "tmdb": {
+        "tmdb_id": 12435,
+        "title": "Niania w Nowym Jorku",
+        "year": "2007",
+        "poster": "https://image.tmdb.org/t/p/w500/A14aUaa7DJRoie0U1iAB4jup67V.jpg",
+        "rating": 6.392,
+        "overview": "Annie Braddock, absolwentka antropologii, nie ma pomysłu na to, co robić po studiach. Podczas spaceru w parku poznaje Panią X i jej synka. Nowa znajoma proponuje Annie pracę w charakterze opiekunki do dziecka. Dziewczyna przyjmuje ofertę. Państwo X nie mają czasu dla małego Grayera, który jak każde dziecko potrzebuje dużo miłości i ciepła. Annie stara się wynagrodzić chłopcu zaniedbanie ze strony rodziców. Sprawy komplikują się, gdy na horyzoncie pojawia się przystojny chłopak. Anna nazywa go Harvardzkim Ciachem."
+      }
+    },
+    {
+      "channel_id": "Canal+ Film",
+      "channel_name": "Canal+ Film",
+      "title": "Druhny na medal",
+      "start_time": "2026-12-19T20:00:00",
+      "end_time": "2026-12-19T21:35:00",
+      "category": "komedia",
+      "year": 2024,
+      "tmdb": {
+        "tmdb_id": 974613,
+        "title": "Druhny na medal",
+        "year": "2024",
+        "poster": "https://image.tmdb.org/t/p/w500/g7kZFm81LBr2wf34MAdKexkZ0NH.jpg",
+        "rating": 5.9,
+        "overview": "Trzy przyjaciółki od zawsze jadą do Key West na Florydzie, aby zostać druhnami na niespodziewanym ślubie swojej dziewczyny ze studiów, Marilyn (Bette Midler). Po dotarciu na miejsce odżywają na nowo wspomnienia, przeszłość odżywa w całej swojej okazałości, a iskier, drinków i romansów jest wystarczająco dużo, aby zmienić ich życie w sposób, którego nigdy się nie spodziewały."
+      }
+    },
+    {
+      "channel_id": "Canal+ Film",
+      "channel_name": "Canal+ Film",
+      "title": "Zza grobu",
+      "start_time": "2026-12-19T21:35:00",
+      "end_time": "2026-12-19T23:30:00",
+      "category": "horror",
+      "year": 2024,
+      "tmdb": {
+        "tmdb_id": 970947,
+        "title": "Zza grobu",
+        "year": "2025",
+        "poster": "https://image.tmdb.org/t/p/w500/7JdUJJM3YsqaVYphRHU2NL3zt30.jpg",
+        "rating": 5.844,
+        "overview": "W niesamowitej, zwodniczo spokojnej niedalekiej przyszłości technoprzedsiębiorca imieniem Karsh (Vincent Cassel) opracował nowe oprogramowanie, które pozwoli osobom pogrążonym w żałobie być świadkiem stopniowego rozkładu bliskich zmarłych i pochowanych w ziemi. Podczas gdy Karsh wciąż nie może się otrząsnąć po stracie żony (Diane Kruger) spowodowanej chorobą nowotworową i wdał się w osobliwy związek seksualny z siostrą swojej żony (również Kruger), fala zdewastowanych grobów, w których wykorzystano jego technologię, zaczyna sprawiać, że jego przedsiębiorstwo ma problem, co prowadzi go do odkrycia potencjalnie rozległego spisku."
       }
     },
     {
@@ -8137,208 +7951,247 @@
       "year": 2019
     },
     {
-      "channel_id": "HBO",
-      "channel_name": "HBO",
-      "title": "Złoto",
-      "start_time": "2026-12-13T01:15:00",
-      "end_time": "2026-12-13T02:55:00",
-      "category": "film sensacyjny",
-      "year": 2022,
-      "tmdb": {
-        "tmdb_id": 760926,
-        "title": "Złoto",
-        "year": "2022",
-        "poster": "https://image.tmdb.org/t/p/w500/bRIu8PW5l9X5jxlcwYE1zTNK18T.jpg",
-        "rating": 6.2,
-        "overview": "Dwaj nieznajomi w trakcie podróży przez pustynię natrafiają na największy samorodek złota, jaki kiedykolwiek został znaleziony. Szybko opracowują plan wydostania grudy złota i jej ochrony. Pierwszy z mężczyzn wyrusza po niezbędny sprzęt. Drugi walczył będzie z przeciwnościami przyrody, dzikimi psami oraz tajemniczymi intruzami. A także z rosnącym przekonaniem, że został pozostawiony na pastwę losu."
-      }
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "Okręty wojenne",
+      "start_time": "2026-12-19T00:00:00",
+      "end_time": "2026-12-19T01:00:00",
+      "category": "serial dokumentalny",
+      "year": 2017
     },
     {
-      "channel_id": "HBO",
-      "channel_name": "HBO",
-      "title": "River Wild",
-      "start_time": "2026-12-13T02:55:00",
-      "end_time": "2026-12-13T04:25:00",
-      "category": "thriller",
-      "year": 2023,
-      "tmdb": {
-        "tmdb_id": 8987,
-        "title": "Dzika Rzeka",
-        "year": "1994",
-        "poster": "https://image.tmdb.org/t/p/w500/xihBwGkPA0IWUFn59H3DiTdAQKk.jpg",
-        "rating": 6.488,
-        "overview": "Z okazji 10. urodzin syna małżonkowie Gail i Tom planują spływ jedną z dzikich rzek stanu Kolorado. Z powodu pilnej pracy, Tom musi odłożyć wyjazd. Matka i syn postanawiają, więc wyruszyć sami. Odwiedzają po drodze dziadków. W ostatniej chwili dołącza do nich Tom. Rodzina rusza na spotkanie wielkiej przygody. Nikt się nie spodziewa, że długo oczekiwana wspólna wyprawa wkrótce zamieni się w prawdziwe piekło."
-      }
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "Pokonani",
+      "start_time": "2026-12-19T01:00:00",
+      "end_time": "2026-12-19T02:00:00",
+      "category": "serial kryminalny",
+      "year": 2020
     },
     {
-      "channel_id": "HBO",
-      "channel_name": "HBO",
-      "title": "Oszukana przez męża: Historia Morgan Metzer",
-      "start_time": "2026-12-13T04:25:00",
-      "end_time": "2026-12-13T06:00:00",
-      "category": "dramat obyczajowy",
-      "year": 2024,
-      "tmdb": {
-        "tmdb_id": 1302733,
-        "title": "Oszukana przez męża: Historia Morgan Metzer",
-        "year": "2024",
-        "poster": "https://image.tmdb.org/t/p/w500/8ZNcl3dkxGrkjQcZhRifBkPK1h3.jpg",
-        "rating": 5.7,
-        "overview": "Morgan zostaje zaatakowana w domu przez zamaskowanego intruza. Kiedy jej mąż pojawia się kilka minut później z chaotyczną historią, która nie ma sensu, władze biorą go za głównego podejrzanego."
-      }
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "Twardzielki - Ewa Piątkowska",
+      "start_time": "2026-12-19T02:00:00",
+      "end_time": "2026-12-19T02:35:00",
+      "category": "serial dokumentalny",
+      "year": 2019
     },
     {
-      "channel_id": "HBO",
-      "channel_name": "HBO",
-      "title": "Zabawy z piłką",
-      "start_time": "2026-12-13T06:00:00",
-      "end_time": "2026-12-13T07:30:00",
-      "category": "komedia",
-      "year": 2004,
-      "tmdb": {
-        "tmdb_id": 9472,
-        "title": "Zabawy z piłką",
-        "year": "2004",
-        "poster": "https://image.tmdb.org/t/p/w500/eo9zNNH2DJu96uowIc3ZtrQtWvY.jpg",
-        "rating": 6.364,
-        "overview": "Pracownicy oraz klienci zadłużonej finansowo siłowni walczą na turnieju gry w zbijaka. Wygrana zawodów pozwoli właścicielowi spłacić dług i ocalić interes przed bankructwem."
-      }
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "Pogotowie remontowe Wieśka",
+      "start_time": "2026-12-19T02:35:00",
+      "end_time": "2026-12-19T03:10:00",
+      "category": "magazyn poradnikowy",
+      "year": 2018
     },
     {
-      "channel_id": "HBO",
-      "channel_name": "HBO",
-      "title": "Gru i Minionki: Pod przykrywką",
-      "start_time": "2026-12-13T07:30:00",
-      "end_time": "2026-12-13T09:00:00",
-      "category": "film animowany",
-      "year": 2024,
-      "tmdb": {
-        "tmdb_id": 519182,
-        "title": "Gru i Minionki: Pod przykrywką",
-        "year": "2024",
-        "poster": "https://image.tmdb.org/t/p/w500/92a2vvO8wysBryFlC8QgyX3CuJA.jpg",
-        "rating": 6.944,
-        "overview": "Gru, ulubiony super-złoczyńca świata, powraca w ekscytującej, nowej odsłonie komedii animowanej „Gru i Minionki: Pod przykrywką”. Gru i Lucy oraz ich córeczki: – Margo , Edith i Agnes powitają nowego członka rodziny Gru juniora. Gru będzie musiał zmierzyć się z nowym nemezis w postaci Maxime’a Le Mala i jego femme fatale, Valentiny. Pełen nieprzerwanej akcji i charakterystycznego, przewrotnego humoru film „Gru i Minionki: Pod Przykrywką” został wyreżyserowany przez nominowanego do Oscara® Chrisa Renauda i wyprodukowany przez Illumination."
-      }
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "Pogotowie remontowe Wieśka 2",
+      "start_time": "2026-12-19T03:10:00",
+      "end_time": "2026-12-19T03:45:00",
+      "category": "magazyn poradnikowy",
+      "year": 2018
     },
     {
-      "channel_id": "HBO",
-      "channel_name": "HBO",
-      "title": "Happy Feet: Tupot małych stóp",
-      "start_time": "2026-12-13T10:20:00",
-      "end_time": "2026-12-13T12:05:00",
-      "category": "film animowany",
-      "year": 2006,
-      "tmdb": {
-        "tmdb_id": 9836,
-        "title": "Happy Feet: Tupot małych stóp",
-        "year": "2006",
-        "poster": "https://image.tmdb.org/t/p/w500/hxzYeirpNdDdMhfdqWuB5MwjFbb.jpg",
-        "rating": 6.2,
-        "overview": "W Imperium Pingwinów, wszystkie te ptaki uprzyjemniają sobie czas śpiewaniem. Jest to ich naturalny dar, który wykorzystują z wielkim zapałem. Jednak któregoś dnia rodzi się jeden maluszek, który nie potrafi śpiewać. Na szczęście malec wyjątkowo dobrze stepuje i po wielu perypetiach zdobywa upragnioną akceptację."
-      }
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "Przykrywkowcy. Podwójna gra",
+      "start_time": "2026-12-19T03:45:00",
+      "end_time": "2026-12-19T04:55:00",
+      "category": "serial dokumentalny",
+      "year": 2019
     },
     {
-      "channel_id": "HBO",
-      "channel_name": "HBO",
-      "title": "Happy Feet: Tupot małych stóp 2",
-      "start_time": "2026-12-13T12:05:00",
-      "end_time": "2026-12-13T13:45:00",
-      "category": "film animowany",
-      "year": 2011,
-      "tmdb": {
-        "tmdb_id": 65759,
-        "title": "Happy Feet: Tupot małych stóp 2",
-        "year": "2011",
-        "poster": "https://image.tmdb.org/t/p/w500/coLkdhQx9wTXTnPwFexzVz9fGyj.jpg",
-        "rating": 6.209,
-        "overview": "W kontynuacji wyróżnionego nagrodą Akademii hitu kasowego Happy Feet 2 widzowie znów zobaczą bajeczne krajobrazy Antarktyki i spotkają się z najpopularniejszym stepującym pingwinem Mambo, miłością jego życia Glorią i ich starymi znajomymi Ramonem i Lovelace’em. Mambo i Gloria mają syna Erika, który próbuje znaleźć swoje powołanie w świecie cesarskich pingwinów. Nowe zagrożenia nadciągają jednak nad populację pingwinów i aby ocaleć, wszystkie pingwiny będą musiały współpracować — i tańczyć."
-      }
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "Polska z góry: Stadiony 2 - GKS Katowice, ROW Rybnik",
+      "start_time": "2026-12-19T04:55:00",
+      "end_time": "2026-12-19T05:30:00",
+      "category": "serial dokumentalny",
+      "year": 2025
     },
     {
-      "channel_id": "HBO",
-      "channel_name": "HBO",
-      "title": "Jumanji: Przygoda w dżungli",
-      "start_time": "2026-12-13T13:45:00",
-      "end_time": "2026-12-13T15:45:00",
-      "category": "film przygodowy",
-      "year": 2017,
-      "tmdb": {
-        "tmdb_id": 353486,
-        "title": "Jumanji: Przygoda w dżungli",
-        "year": "2017",
-        "poster": "https://image.tmdb.org/t/p/w500/7qYiXYyNdUkY7bmPKf6269rZNG7.jpg",
-        "rating": 6.8,
-        "overview": "Czwórka licealistów podczas odbywania szkolnej kary znajduje starą konsolę do gier wideo z nieznaną grą, o której nigdy nawet nie słyszeli. Po jej uruchomieniu zostają natychmiast wciągnięci do dżungli z wirtualnego świata Jumanji w ciałach swoich awatarów (Dwayne Johnson, Jack Black, Kevin Hart i Karen Gillan). Szybko się orientują, że to nie oni grają w Jumanji, lecz Jumanji gra nimi. Przeżywają emocjonującą przygodę życia, pełną zabawy, ale i całkiem realnych zagrożeń i niebezpieczeństw. Muszą doprowadzić grę do końca, bo w przeciwnym razie utkną w niej na zawsze!"
-      }
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "Polska z góry: Stadiony 2 - Motor Lublin",
+      "start_time": "2026-12-19T05:30:00",
+      "end_time": "2026-12-19T06:00:00",
+      "category": "serial dokumentalny",
+      "year": 2025
     },
     {
-      "channel_id": "HBO",
-      "channel_name": "HBO",
-      "title": "Wartość sentymentalna",
-      "start_time": "2026-12-13T15:45:00",
-      "end_time": "2026-12-13T17:55:00",
-      "category": "dramat psychologiczny",
-      "year": 2025,
-      "tmdb": {
-        "tmdb_id": 1124566,
-        "title": "Wartość sentymentalna",
-        "year": "2025",
-        "poster": "https://image.tmdb.org/t/p/w500/7usTJBFqp8bY0vEWwMYwPtiWnb6.jpg",
-        "rating": 7.48,
-        "overview": "W życiu dwóch sióstr pojawia się ich dawno niewidziany ojciec, który ma dla nich pewną propozycję.\r Po śmierci matki Nora i Agnes ponownie dostrzegają w swoim życiu ojca Gustava. Dawniej znany reżyser filmowy napisał scenariusz, w którym chciał, aby główną rolę zagrała Nora, obecnie aktorka, ale ona kategorycznie odmówiła. Podczas retrospektywy poświęconej jemu na francuskim festiwalu Gustav poznał młodą gwiazdę Hollywood, która poruszona jednym z jego filmów wyraziła chęć współpracy z nim. Zaproponował jej rolę pierwotnie przeznaczoną dla Nory, widząc w tym nieoczekiwaną szansę na ponowne rozpoczęcie kariery. Kręcenie filmu w Norwegii staje się dla Gustava okazją do zmierzenia się ze swoimi demonami i daje mu ostatnią szansę na odbudowanie relacji z córkami."
-      }
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "13 posterunek 2",
+      "start_time": "2026-12-19T06:00:00",
+      "end_time": "2026-12-19T06:40:00",
+      "category": "serial komediowy",
+      "year": 2000
     },
     {
-      "channel_id": "HBO",
-      "channel_name": "HBO",
-      "title": "Creed 2",
-      "start_time": "2026-12-13T17:55:00",
-      "end_time": "2026-12-13T20:00:00",
-      "category": "dramat obyczajowy",
-      "year": 2018,
-      "tmdb": {
-        "tmdb_id": 480530,
-        "title": "Creed II",
-        "year": "2018",
-        "poster": "https://image.tmdb.org/t/p/w500/324EuV8gEBRyN0T78CUnunMjNgY.jpg",
-        "rating": 7.0,
-        "overview": "Adonis Creed stara się pogodzić sprawy osobiste z treningami do najważniejszego bokserskiego starcia w karierze. Będzie musiał stanąć na ringu do walki z przeciwnikiem pośrednio związanym z tragedią, która dotknęła niegdyś jego rodzinę. Adonis ma jednak wciąż w swym narożniku Rocky'ego Balboę, który wspiera go we wszystkich trudnych chwilach. Razem stawią czoło demonom przeszłości, podadzą w wątpliwość wyznawane wartości i staną w obronie wspólnego dziedzictwa. Powrót do korzeni pozwoli im zrozumieć, dlaczego stali się bokserskimi legendami."
-      }
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "13 posterunek 2",
+      "start_time": "2026-12-19T06:40:00",
+      "end_time": "2026-12-19T07:20:00",
+      "category": "serial komediowy",
+      "year": 2000
     },
     {
-      "channel_id": "HBO",
-      "channel_name": "HBO",
-      "title": "Martwe zło: Przebudzenie",
-      "start_time": "2026-12-13T22:15:00",
-      "end_time": "2026-12-13T23:50:00",
-      "category": "horror",
-      "year": 2023,
-      "tmdb": {
-        "tmdb_id": 713704,
-        "title": "Martwe zło: Przebudzenie",
-        "year": "2023",
-        "poster": "https://image.tmdb.org/t/p/w500/tcyrWQ9H64g0V8giMUNO1FDsZle.jpg",
-        "rating": 6.946,
-        "overview": "Fabuła opowiada o dwóch nieutrzymujących ze sobą kontaktu siostrach. Ich spotkanie zostaje przerwane pojawieniem się demonów, które potrafią przejmować panowanie nad ludzkimi ciałami. W obliczu najkoszmarniejszej wersji rodziny, jaką można sobie wyobrazić, siostry zmuszone są podjąć brutalną walkę o przetrwanie."
-      }
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "The Office PL - Równouprawnienie",
+      "start_time": "2026-12-19T07:20:00",
+      "end_time": "2026-12-19T08:00:00",
+      "category": "serial komediowy",
+      "year": 2021
     },
     {
-      "channel_id": "HBO",
-      "channel_name": "HBO",
-      "title": "Uciekaj",
-      "start_time": "2026-12-13T23:50:00",
-      "end_time": "2026-12-14T01:35:00",
-      "category": "horror",
-      "year": 2017,
-      "tmdb": {
-        "tmdb_id": 419430,
-        "title": "Uciekaj!",
-        "year": "2017",
-        "poster": "https://image.tmdb.org/t/p/w500/lnvWEZcADx3UvoMW6LVfDMRLv8y.jpg",
-        "rating": 7.626,
-        "overview": "Wstrząsający thriller \"Uciekaj!\" to historia młodego czarnoskórego chłopaka, Chrisa Washingtona (Daniel Kaluuya), który wybiera się z zapoznawczą wizytą do posiadłości rodziców jego białej dziewczyny, Rose Armitage (Allison Williams). Szybko orientuje się, że atmosfera domu jest, mówiąc delikatnie, dziwna. Nie spodziewa się jednak, że powodem zaproszenia nie jest wyłącznie chęć poznania go przez rodziców Rose. Chris wierzy, że nerwowa atmosfera panująca w domu Armitage'ów wynika z przyczyn rasowych. Niedługo jednak odkryje zadziwiającą prawdę. Prawdę, jakiej nie mógł się spodziewać."
-      }
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "Porzucone konstrukcje",
+      "start_time": "2026-12-19T08:00:00",
+      "end_time": "2026-12-19T09:00:00",
+      "category": "serial dokumentalny",
+      "year": 2016
+    },
+    {
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "Zholowani: ciężarówki w opałach 7",
+      "start_time": "2026-12-19T09:55:00",
+      "end_time": "2026-12-19T10:50:00",
+      "category": "serial dokumentalny",
+      "year": 2023
+    },
+    {
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "Co poszło nie tak 5",
+      "start_time": "2026-12-19T10:50:00",
+      "end_time": "2026-12-19T11:50:00",
+      "category": "serial dokumentalny",
+      "year": 2025
+    },
+    {
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "Najbardziej ekstremalne miejsca na świecie 2",
+      "start_time": "2026-12-19T11:50:00",
+      "end_time": "2026-12-19T12:45:00",
+      "category": "program rozrywkowy",
+      "year": 2018
+    },
+    {
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "Supersamoloty bojowe",
+      "start_time": "2026-12-19T12:45:00",
+      "end_time": "2026-12-19T13:45:00",
+      "category": "serial dokumentalny",
+      "year": 2018
+    },
+    {
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "Speedshop: warsztat marzeń",
+      "start_time": "2026-12-19T13:45:00",
+      "end_time": "2026-12-19T15:00:00",
+      "category": "serial dokumentalny",
+      "year": 2020
+    },
+    {
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "Planeta Abstrakcja - podróże poza szlakiem",
+      "start_time": "2026-12-19T15:00:00",
+      "end_time": "2026-12-19T16:00:00",
+      "category": "serial dokumentalny",
+      "year": 2025
+    },
+    {
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "Kolacja z Gavinem Rossdale'em",
+      "start_time": "2026-12-19T16:00:00",
+      "end_time": "2026-12-19T16:55:00",
+      "category": "serial dokumentalny",
+      "year": 2025
+    },
+    {
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "Śladami Marco Polo",
+      "start_time": "2026-12-19T16:55:00",
+      "end_time": "2026-12-19T18:00:00",
+      "category": "serial dokumentalny",
+      "year": 2023
+    },
+    {
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "Koleją przez świat - Syberia",
+      "start_time": "2026-12-19T18:00:00",
+      "end_time": "2026-12-19T19:00:00",
+      "category": "serial dokumentalny",
+      "year": 2014
+    },
+    {
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "Off road: na ratunek",
+      "start_time": "2026-12-19T19:00:00",
+      "end_time": "2026-12-19T20:00:00",
+      "category": "serial dokumentalny",
+      "year": 2025
+    },
+    {
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "Na krawędzi możliwości",
+      "start_time": "2026-12-19T20:00:00",
+      "end_time": "2026-12-19T20:30:00",
+      "category": "serial dokumentalny",
+      "year": 2023
+    },
+    {
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "Na krawędzi możliwości",
+      "start_time": "2026-12-19T20:30:00",
+      "end_time": "2026-12-19T21:00:00",
+      "category": "serial dokumentalny",
+      "year": 2023
+    },
+    {
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "Zabójcze drogi",
+      "start_time": "2026-12-19T21:00:00",
+      "end_time": "2026-12-19T22:00:00",
+      "category": "serial dokumentalny",
+      "year": 2019
+    },
+    {
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "Porzucona Ameryka 3",
+      "start_time": "2026-12-19T22:00:00",
+      "end_time": "2026-12-19T22:55:00",
+      "category": "serial dokumentalny",
+      "year": 2023
+    },
+    {
+      "channel_id": "Canal+ Family",
+      "channel_name": "Canal+ Family",
+      "title": "W trasie z Normanem Reedusem",
+      "start_time": "2026-12-19T22:55:00",
+      "end_time": "2026-12-20T00:00:00",
+      "category": "serial dokumentalny",
+      "year": 2016
     },
     {
       "channel_id": "HBO",
@@ -8438,7 +8291,7 @@
         "title": "Karate Kid: Legendy",
         "year": "2025",
         "poster": "https://image.tmdb.org/t/p/w500/c90Lt7OQGsOmhv6x4JoFdoHzw5l.jpg",
-        "rating": 6.97,
+        "rating": 6.968,
         "overview": "Po rodzinnej tragedii utalentowany zawodnik kung fu Li Forg (Ben Warg) jest zmuszony do przeprowadzki z matką z Pekinu do Nowego Jorku. Li stara się zapomnieć o swojej przeszłości, próbując dopasować się do nowych okoliczności. Kiedy nowa znajoma potrzebuje pomocy, Li postanawia wziąć udział w turnieju karate, lecz jego umiejętności okazują się niewystarczające. Jego nauczyciel Pan Han (Jackie Chan) zwraca się o pomoc do Daniela LaRusso (Ralph Macchio), aby nauczył chłopca nowego stylu walki. Połączenie dwóch różnych filozofii ma pomóc Li w wygraniu turnieju i przezwyciężeniu własnych słabości."
       }
     },
@@ -8472,7 +8325,7 @@
         "title": "Po polowaniu",
         "year": "2025",
         "poster": "https://image.tmdb.org/t/p/w500/uMSibITWxOp33VhGdwwxYP952hA.jpg",
-        "rating": 5.656,
+        "rating": 5.7,
         "overview": "Po oskarżeniu, które wstrząsa akademickim światem, ceniona profesor uniwersytetu staje w obliczu życiowego przełomu — zarówno zawodowego, jak i osobistego. Gdy jedna z jej najzdolniejszych studentek oskarża kolegę z wydziału o poważne nadużycie, kobieta zostaje zmuszona do opowiedzenia się po jednej ze stron. Jednak sprawa komplikuje się jeszcze bardziej, gdy mroczny sekret z jej własnej przeszłości zaczyna wypływać na powierzchnię. Czy lojalność, którą darzy uczelnię i współpracowników, przetrwa konfrontację z prawdą? A może to, co próbowała ukryć przez lata, zniszczy wszystko, na co pracowała?"
       }
     },
@@ -8617,7 +8470,7 @@
         "title": "I Swear",
         "year": "2025",
         "poster": "https://image.tmdb.org/t/p/w500/vUwyhNWBKkSwK8ELvEeBRwV724h.jpg",
-        "rating": 8.276,
+        "rating": 8.275,
         "overview": "John Davidson, u którego w wieku 15 lat zdiagnozowano zespół Tourette'a, wbrew przeciwnościom losu przechodzi on przez trudny okres dojrzewania i wchodzi w dorosłość. Czerpie inspirację z życzliwości innych ludzi i odkrywa w ten sposób swój prawdziwy cel w życiu."
       }
     },
@@ -8779,7 +8632,7 @@
         "title": "Diuna",
         "year": "2021",
         "poster": "https://image.tmdb.org/t/p/w500/4L3Dkdujbrq5EKcrVdWEdTEvhtb.jpg",
-        "rating": 7.788,
+        "rating": 7.787,
         "overview": "Diuna opowiada historię niezwykłej, pełnej przygód i emocji podróży Paula Atreidesa (Timothée Chalamet). Temu genialnemu i utalentowanemu młodemu człowiekowi pisane jest wspaniałe przeznaczenie, którego on sam nie jest w stanie pojąć. Najpierw jednak Paul musi się udać na najbardziej niebezpieczną planetę we wszechświecie, żeby ratować rodzinę i rodaków. Na planecie wybucha zażarty konflikt o dostęp do niewystępującej nigdzie indziej, najcenniejszej ze znanych substancji. Wyzwala ona w ludziach ich największy potencjał. Ale wojnę przetrwają tylko ci, którzy pokonają swój strach."
       }
     },
@@ -8796,7 +8649,7 @@
         "title": "Materialiści",
         "year": "2025",
         "poster": "https://image.tmdb.org/t/p/w500/eDo0pNruy0Qgj6BdTyHIR4cxHY8.jpg",
-        "rating": 6.235,
+        "rating": 6.234,
         "overview": "Lucy jest przebojową swatką z Nowego Yorku. Dzięki jej pracy udało się związać wiele szczęśliwych par. Lucy ma bardzo duże oczekiwania w stosunku do mężczyzn. Pewnego dnia poznaje idealnego mężczyznę, który spełnia wszystkie jej wymagania, ale jednocześnie zaczyna kwestionować, co tak naprawdę stanowi idealne dopasowanie, gdy jej były chłopak ponownie ją zauroczy."
       }
     },
@@ -8864,7 +8717,7 @@
         "title": "Uciekaj!",
         "year": "2017",
         "poster": "https://image.tmdb.org/t/p/w500/lnvWEZcADx3UvoMW6LVfDMRLv8y.jpg",
-        "rating": 7.626,
+        "rating": 7.627,
         "overview": "Wstrząsający thriller \"Uciekaj!\" to historia młodego czarnoskórego chłopaka, Chrisa Washingtona (Daniel Kaluuya), który wybiera się z zapoznawczą wizytą do posiadłości rodziców jego białej dziewczyny, Rose Armitage (Allison Williams). Szybko orientuje się, że atmosfera domu jest, mówiąc delikatnie, dziwna. Nie spodziewa się jednak, że powodem zaproszenia nie jest wyłącznie chęć poznania go przez rodziców Rose. Chris wierzy, że nerwowa atmosfera panująca w domu Armitage'ów wynika z przyczyn rasowych. Niedługo jednak odkryje zadziwiającą prawdę. Prawdę, jakiej nie mógł się spodziewać."
       }
     },
@@ -8915,7 +8768,7 @@
         "title": "Materialiści",
         "year": "2025",
         "poster": "https://image.tmdb.org/t/p/w500/eDo0pNruy0Qgj6BdTyHIR4cxHY8.jpg",
-        "rating": 6.235,
+        "rating": 6.234,
         "overview": "Lucy jest przebojową swatką z Nowego Yorku. Dzięki jej pracy udało się związać wiele szczęśliwych par. Lucy ma bardzo duże oczekiwania w stosunku do mężczyzn. Pewnego dnia poznaje idealnego mężczyznę, który spełnia wszystkie jej wymagania, ale jednocześnie zaczyna kwestionować, co tak naprawdę stanowi idealne dopasowanie, gdy jej były chłopak ponownie ją zauroczy."
       }
     },
@@ -9026,7 +8879,7 @@
         "title": "Złodziej z przypadku",
         "year": "2025",
         "poster": "https://image.tmdb.org/t/p/w500/1BHrxIpMcJxYgSsVMILNhsEh6NR.jpg",
-        "rating": 6.802,
+        "rating": 6.803,
         "overview": "Wypalony były baseballista Hank Thompson niespodziewanie zostaje wplątany w niebezpieczną walkę o przetrwanie w kryminalnym półświatku Nowego Jorku lat 90. XX wieku, zmuszony poruszać się po zdradliwym półświatku, którego nigdy sobie nie wyobrażał."
       }
     },
@@ -9244,199 +9097,207 @@
       }
     },
     {
-      "channel_id": "Cinemax",
-      "channel_name": "Cinemax",
-      "title": "Ad Astra: Ku gwiazdom",
-      "start_time": "2026-12-13T00:25:00",
-      "end_time": "2026-12-13T02:30:00",
-      "category": "film przygodowy",
-      "year": 2019
-    },
-    {
-      "channel_id": "Cinemax",
-      "channel_name": "Cinemax",
-      "title": "M jak Mabel",
-      "start_time": "2026-12-13T02:30:00",
-      "end_time": "2026-12-13T04:30:00",
-      "category": "dramat obyczajowy",
-      "year": 2025,
+      "channel_id": "HBO",
+      "channel_name": "HBO",
+      "title": "Więzień labiryntu: Lek na śmierć",
+      "start_time": "2026-12-19T00:00:00",
+      "end_time": "2026-12-19T02:20:00",
+      "category": "thriller SF",
+      "year": 2018,
       "tmdb": {
-        "tmdb_id": 1243006,
-        "title": "M jak Mabel",
-        "year": "2025",
-        "poster": "https://image.tmdb.org/t/p/w500/eg301AEGyYX4gtc0A8DEXQ0VMhK.jpg",
-        "rating": 7.027,
-        "overview": "Po stracie ukochanego ojca Helen znajduje życiowy ratunek w przyjaźni z niesfornym jastrzębiem o imieniu Mabel."
+        "tmdb_id": 336843,
+        "title": "Więzień labiryntu: Lek na śmierć",
+        "year": "2018",
+        "poster": "https://image.tmdb.org/t/p/w500/64BBJaeYIDDqHHguK7GyZiALrsa.jpg",
+        "rating": 7.065,
+        "overview": "W spektakularnym finale epickiej sagi o „Więźniu Labiryntu” Thomas (Dylan O'Brien) staje na czele grupy zbiegłych Streferów, którzy wyruszają z ostateczną misją. Jeśli chcą ocalić swych przyjaciół, muszą wkraść się do legendarnego Ostatniego Miasta – kontrolowanego przez DRESZCZ labiryntu, który kryje w sobie najniebezpieczniejszą z dotychczasowych pułapek. Ci, którzy wyjdą z niej żywi, poznają odpowiedzi na pytania, które Streferzy zadają sobie od chwili, gdy znaleźli się w pierwszym labiryncie."
       }
     },
     {
-      "channel_id": "Cinemax",
-      "channel_name": "Cinemax",
-      "title": "Pod szarym niebem",
-      "start_time": "2026-12-13T04:30:00",
-      "end_time": "2026-12-13T06:00:00",
-      "category": "dramat biograficzny",
+      "channel_id": "HBO",
+      "channel_name": "HBO",
+      "title": "Budka z przekąskami",
+      "start_time": "2026-12-19T02:20:00",
+      "end_time": "2026-12-19T04:10:00",
+      "category": "komedia",
       "year": 2024,
       "tmdb": {
-        "tmdb_id": 1252178,
-        "title": "Pod szarym niebem",
-        "year": "2025",
-        "poster": "https://image.tmdb.org/t/p/w500/u7O3nuy683ose22DIgxlULbkh2x.jpg",
-        "rating": 10.0,
-        "overview": "Białoruś, 2020. Masowe protesty po wyborach sfałszowanych przez Łukaszenkę. Antyreżimowa dziennikarka Lena transmituje na żywo brutalne stłumienie pokojowej demonstracji i zostaje wyśledzona przez policyjny dron. Niemniej jednak kontynuuje transmisję i zostaje aresztowana. Mąż Leny, Ilia, przygotowuje awaryjną ewakuację za granicę, ale system nie ma takiego zamiaru zostaw ją. Próbując to zrobić, Lena i Ilya muszą dokonać wyborów nie do zniesienia pozostać wierni sobie, podczas gdy reżim jest zdecydowany złamać ich obu."
+        "tmdb_id": 1037113,
+        "title": "Budka z przekąskami",
+        "year": "2024",
+        "poster": "https://image.tmdb.org/t/p/w500/wCXd5tpUSc12LVPd2oN9OKU1EVQ.jpg",
+        "rating": 7.399,
+        "overview": "Nierozłączni najlepsi przyjaciele, AJ i Moose, postanawiają poprowadzić bar z przekąskami na lokalnym basenie po tym, jak ich plan sprzedaży piwa warzonego w domu idzie na marne. Sprawy przybierają obrót, gdy spotykają Brooke, naturalnie fajną ratowniczkę, która zagraża ich wielkim planom i przyjaźni."
       }
     },
     {
-      "channel_id": "Cinemax",
-      "channel_name": "Cinemax",
-      "title": "Ella i John",
-      "start_time": "2026-12-13T06:00:00",
-      "end_time": "2026-12-13T07:50:00",
-      "category": "komedia przygodowa",
-      "year": 2017,
-      "tmdb": {
-        "tmdb_id": 449749,
-        "title": "Ella i John",
-        "year": "2018",
-        "poster": "https://image.tmdb.org/t/p/w500/1IOnJzgbgVj85vDEIf1fPmCQ7KP.jpg",
-        "rating": 7.061,
-        "overview": "Film opowiada historię starszego małżeństwa, które wyrusza w niezaplanowaną podróż, aby odwiedzić dom Ernesta Hemingwaya, mieszczącego się w Key West, w stanie Floryda. Podróż jest jednocześnie ucieczką od dorosłych, nadopiekuńczych dzieci i lekarzy. John cierpi na alzheimera, a jego żona, Ella, chora na raka, postanawia wykorzystać wspólny czas, jaki im pozostał, na próbach przypomnienia swojemu mężowi, jakim kiedyś był człowiekiem."
-      }
-    },
-    {
-      "channel_id": "Cinemax",
-      "channel_name": "Cinemax",
-      "title": "Żona na niby",
-      "start_time": "2026-12-13T07:50:00",
-      "end_time": "2026-12-13T09:45:00",
-      "category": "komedia",
-      "year": 2011,
-      "tmdb": {
-        "tmdb_id": 50546,
-        "title": "Żona na niby",
-        "year": "2011",
-        "poster": "https://image.tmdb.org/t/p/w500/jUceAAdIds4SUEdKIPrXFNkKSqx.jpg",
-        "rating": 6.699,
-        "overview": "Danny Maccabee spotyka dziewczynę swoich marzeń. By zakamuflować powiedziane jej lekkomyślnie kłamstwo, mężczyzna zmusza swoją lojalną asystentkę Katherine do udawania jego wkrótce-byłej-żony. Kiedy pojawiają się kolejne kłamstwa, zatuszować je pomagają włączone do gry dzieci Katherine i wkrótce wszyscy trafiają na Hawaje, gdzie czeka na nich absurdalny, wymykający się spod kontroli weekend, który ujawnia, gdzie leżą granice wytrzymałości i jak daleko można posunąć się dla miłości."
-      }
-    },
-    {
-      "channel_id": "Cinemax",
-      "channel_name": "Cinemax",
-      "title": "Tess",
-      "start_time": "2026-12-13T09:45:00",
-      "end_time": "2026-12-13T12:35:00",
-      "category": "dramat obyczajowy",
-      "year": 1979,
-      "tmdb": {
-        "tmdb_id": 11121,
-        "title": "Tess",
-        "year": "1979",
-        "poster": "https://image.tmdb.org/t/p/w500/m2qx66UNTMg17CoFSGZWC7csG7M.jpg",
-        "rating": 7.077,
-        "overview": "XIX-wieczna Anglia. Ubogi woźnica John Durbeyfield dowiaduje się, że może być spokrewniony z bogatą rodziną D'Ubervillów. Wysyła więc do ich domu niezwykle piękną córkę, szesnastoletnią Tess. Dziewczyna poznaje tam Aleca Stoke-D'Ubervilla. Między młodymi ludźmi dochodzi do zbliżenia. Przerażona Tess ucieka, a jesienią rodzi dziecko, które niestety szybko umiera. Tess sama grzebie nieochrzczone niemowlę na cmentarzu. Po tragicznych wydarzeniach dziewczyna rozpoczyna pracę na farmie mlecznej, gdzie zakochuje się w niej Angel Clare pochodzący z rodziny pastorskiej. Zakochani pokonują przeciwności losu i wkrótce biorą ślub. Podczas nocy poślubnej Tess wyjawia mężowi swój „grzech”. Wstrząśnięty Angel porzuca żonę i wyjeżdża do Brazylii. Rodzina Durbeyfieldów popada w coraz większą nędzę i traci dach nad głową. Nieoczekiwanie Tess ponownie spotyka Aleca D'Ubervilla."
-      }
-    },
-    {
-      "channel_id": "Cinemax",
-      "channel_name": "Cinemax",
-      "title": "Francuski minister",
-      "start_time": "2026-12-13T12:35:00",
-      "end_time": "2026-12-13T14:25:00",
+      "channel_id": "HBO",
+      "channel_name": "HBO",
+      "title": "To już jest koniec",
+      "start_time": "2026-12-19T04:10:00",
+      "end_time": "2026-12-19T06:00:00",
       "category": "komedia",
       "year": 2013,
       "tmdb": {
-        "tmdb_id": 209355,
-        "title": "Francuski minister",
+        "tmdb_id": 109414,
+        "title": "To już jest koniec",
         "year": "2013",
-        "poster": "https://image.tmdb.org/t/p/w500/oxloXzgxjWXiM5JiK0hdNgV9JDU.jpg",
-        "rating": 6.03,
-        "overview": "Młody i ambitny Arthur Vlaminck otrzymuje pracę w biurze ministra spraw zagranicznych Francji. Mężczyzna szybko przekonuje się, że panuje tam chaos."
+        "poster": "https://image.tmdb.org/t/p/w500/tNIW0NhX1hKvUsy6PQ80DOKUhkD.jpg",
+        "rating": 6.255,
+        "overview": "Komedia “To już jest koniec” to opowieść o sześciu kumplach-aktorach, uwięzionych w domu jednego z nich po tym, jak seria dziwnych i katastroficznych wydarzeń zmienia Los Angeles w kupę gruzu. Świat na zewnątrz się rozpada, a kurczące się zapasy żywności i przymusowe towarzystwo wewnątrz kryjówki sprawia, że kruszą się silne dotąd więzi przyjaźni. Ostatecznie nasi bohaterowi muszą wychynąć z kryjówki i stawić czoła przeznaczeniu, by odkryć, czym naprawdę jest męska przyjaźń."
       }
     },
     {
-      "channel_id": "Cinemax",
-      "channel_name": "Cinemax",
-      "title": "Człowiek z Rzymu",
-      "start_time": "2026-12-13T14:25:00",
-      "end_time": "2026-12-13T16:15:00",
-      "category": "dramat obyczajowy",
+      "channel_id": "HBO",
+      "channel_name": "HBO",
+      "title": "Spider-Man 2",
+      "start_time": "2026-12-19T06:00:00",
+      "end_time": "2026-12-19T08:05:00",
+      "category": "film przygodowy",
+      "year": 2004,
+      "tmdb": {
+        "tmdb_id": 558,
+        "title": "Spider-Man 2",
+        "year": "2004",
+        "poster": "https://image.tmdb.org/t/p/w500/aGuvNAaaZuWXYQQ6N2v7DeuP6mB.jpg",
+        "rating": 7.344,
+        "overview": "Tobey Maguire powraca jako układny i łagodny Peter Parker, który zdecydował się przyjąć na siebie obowiązki Spider-Mana, Człowieka-Pająka o nadzwyczajnych umiejętnościach. Jest to zarówno dar jak i przekleństwo Petera. Prowadzenie podwójnego życia ma destrukcyjny wpływ na jego prywatne relacje z najbliższymi. Chce nawet porzucić maskę super bohatera i wyznać miłość swej ukochanej Mary Jane (Kirsten Dunst). Czeka go jednak kolejne wyzwanie. Musi stawić czoła demonicznemu Dr Otto Octopusowi (Alfred Molina), który zagraża miastu."
+      }
+    },
+    {
+      "channel_id": "HBO",
+      "channel_name": "HBO",
+      "title": "Pies i Robot",
+      "start_time": "2026-12-19T08:05:00",
+      "end_time": "2026-12-19T09:45:00",
+      "category": "film animowany",
       "year": 2023,
       "tmdb": {
-        "tmdb_id": 1029862,
-        "title": "Człowiek z Rzymu",
-        "year": "2022",
-        "poster": "https://image.tmdb.org/t/p/w500/7MPpwvAOugVbvJTTuba9qbukkEr.jpg",
-        "rating": 5.967,
-        "overview": "Przystojny ksiądz Lorenzo Quart, będący agentem specjalnym Watykanu, wyrusza do Sewilli, aby rozwikłać zagadkę serii śmierci w zabytkowym kościele. Swoje rodzaju klerykalny thriller, dla którego za podstawę posłużyła powieść Arturo Pérez-Reverte, przetłumaczona w Polsce jako „Ostatnia bitwa templariusza”. W głównej roli – Richard Armitage."
+        "tmdb_id": 838240,
+        "title": "Pies i Robot",
+        "year": "2023",
+        "poster": "https://image.tmdb.org/t/p/w500/2UL8aZu39AzY9tde2mzGAYk9XBO.jpg",
+        "rating": 7.95,
+        "overview": "Za oknem kolorowy, pełen życia i śmiechu Nowy Jork. Zwierzęta, tak jak ludzie, żyją swoimi sprawami, zakochują się, kłócą, znajdują przyjaciół – wszyscy z wyjątkiem Psa, który ze swojego mieszkania patrzy na zwariowane miasto ze smutkiem i nutką zazdrości. On też chciałby mieć przyjaciela, tylko… brakuje mu odwagi. Pewnego dnia ulega słodkiej obietnicy reklamy i kupuje sobie przyjaciela – Robota. Kiedy Robot ożywa, staje się dla Psa najlepszym kumplem na świecie. Wrotki, muzyka, hot dogi, wygłupy – tak wyglądają ich pełne zabawy dni. Wszystko zmienia się w ostatni dzień lata, gdy wybierają się na plażę. Żeby ratować kumpla, który próbował zaprzyjaźnić się z wodą, Pies musi zostawić go na chwilę samego. Jak się skończy ta przygoda?"
       }
     },
     {
-      "channel_id": "Cinemax",
-      "channel_name": "Cinemax",
-      "title": "Żona na niby",
-      "start_time": "2026-12-13T16:15:00",
-      "end_time": "2026-12-13T18:10:00",
+      "channel_id": "HBO",
+      "channel_name": "HBO",
+      "title": "W stronę słońca",
+      "start_time": "2026-12-19T12:05:00",
+      "end_time": "2026-12-19T13:50:00",
+      "category": "film SF",
+      "year": 2007,
+      "tmdb": {
+        "tmdb_id": 1272,
+        "title": "W stronę słońca",
+        "year": "2007",
+        "poster": "https://image.tmdb.org/t/p/w500/yLnZagbOUh5fKLDja9mH3wWqC3u.jpg",
+        "rating": 6.975,
+        "overview": "Jest rok 2057, słońce zaczyna gwałtownie gasnąć, ludzkości grozi śmiertelne niebezpieczeństwo. Jedyną nadzieją planety jest ekspedycja, która ładunkiem nuklearnym ponownie obudzi kulę ognia. Ośmiu mężczyzn i jedna kobieta wyruszają w krucjatę o przetrwanie miliardów istnień. Poza zasięgiem radiowym ich misja zaczyna nabierać całkiem nowego znaczenia i ujawnia liczne sekrety. Zaskakujące momenty, zmieniające kierunek akcji i niewiarygodnie mocne alternatywne zakończenie sprawią, że tej podróży w przyszłość długo nie zapomnisz!"
+      }
+    },
+    {
+      "channel_id": "HBO",
+      "channel_name": "HBO",
+      "title": "Wyśnione piosenki",
+      "start_time": "2026-12-19T13:50:00",
+      "end_time": "2026-12-19T15:25:00",
+      "category": "dramat obyczajowy",
+      "year": 2025,
+      "tmdb": {
+        "tmdb_id": 1362670,
+        "title": "Wyśnione piosenki",
+        "year": "2025",
+        "poster": "https://image.tmdb.org/t/p/w500/6aFsJeeJKJ7JDsTuB5rLmMoAbRW.jpg",
+        "rating": 4.5,
+        "overview": "Utalentowana nastolatka tworząca piosenki żyje w cieniu zmarłego ojca. W rocznicę jego debiutu musi zmierzyć się z porzuceniem."
+      }
+    },
+    {
+      "channel_id": "HBO",
+      "channel_name": "HBO",
+      "title": "Problemista",
+      "start_time": "2026-12-19T15:25:00",
+      "end_time": "2026-12-19T17:10:00",
       "category": "komedia",
-      "year": 2011,
+      "year": 2023,
       "tmdb": {
-        "tmdb_id": 50546,
-        "title": "Żona na niby",
-        "year": "2011",
-        "poster": "https://image.tmdb.org/t/p/w500/jUceAAdIds4SUEdKIPrXFNkKSqx.jpg",
-        "rating": 6.699,
-        "overview": "Danny Maccabee spotyka dziewczynę swoich marzeń. By zakamuflować powiedziane jej lekkomyślnie kłamstwo, mężczyzna zmusza swoją lojalną asystentkę Katherine do udawania jego wkrótce-byłej-żony. Kiedy pojawiają się kolejne kłamstwa, zatuszować je pomagają włączone do gry dzieci Katherine i wkrótce wszyscy trafiają na Hawaje, gdzie czeka na nich absurdalny, wymykający się spod kontroli weekend, który ujawnia, gdzie leżą granice wytrzymałości i jak daleko można posunąć się dla miłości."
+        "tmdb_id": 852247,
+        "title": "Problemista",
+        "year": "2024",
+        "poster": "https://image.tmdb.org/t/p/w500/yiOuLdreveT8Pp5DQ2JQPy5Opu1.jpg",
+        "rating": 6.704,
+        "overview": "Alejandro jest aspirującym projektantem zabawek, który stara się wcielić w życie swoje niezwykłe pomysły w Nowym Jorku. Gdy kończy mu się wiza pracownicza, praca u wyrzutka świata sztuki staje się jego jedyną nadzieją na pozostanie w kraju i realizację marzeń."
       }
     },
     {
-      "channel_id": "Cinemax",
-      "channel_name": "Cinemax",
-      "title": "Ella i John",
-      "start_time": "2026-12-13T18:10:00",
-      "end_time": "2026-12-13T20:00:00",
-      "category": "komedia przygodowa",
-      "year": 2017,
+      "channel_id": "HBO",
+      "channel_name": "HBO",
+      "title": "Karate Kid: Legendy",
+      "start_time": "2026-12-19T17:10:00",
+      "end_time": "2026-12-19T18:45:00",
+      "category": "film przygodowy",
+      "year": 2025,
       "tmdb": {
-        "tmdb_id": 449749,
-        "title": "Ella i John",
-        "year": "2018",
-        "poster": "https://image.tmdb.org/t/p/w500/1IOnJzgbgVj85vDEIf1fPmCQ7KP.jpg",
-        "rating": 7.061,
-        "overview": "Film opowiada historię starszego małżeństwa, które wyrusza w niezaplanowaną podróż, aby odwiedzić dom Ernesta Hemingwaya, mieszczącego się w Key West, w stanie Floryda. Podróż jest jednocześnie ucieczką od dorosłych, nadopiekuńczych dzieci i lekarzy. John cierpi na alzheimera, a jego żona, Ella, chora na raka, postanawia wykorzystać wspólny czas, jaki im pozostał, na próbach przypomnienia swojemu mężowi, jakim kiedyś był człowiekiem."
+        "tmdb_id": 1011477,
+        "title": "Karate Kid: Legendy",
+        "year": "2025",
+        "poster": "https://image.tmdb.org/t/p/w500/c90Lt7OQGsOmhv6x4JoFdoHzw5l.jpg",
+        "rating": 6.968,
+        "overview": "Po rodzinnej tragedii utalentowany zawodnik kung fu Li Forg (Ben Warg) jest zmuszony do przeprowadzki z matką z Pekinu do Nowego Jorku. Li stara się zapomnieć o swojej przeszłości, próbując dopasować się do nowych okoliczności. Kiedy nowa znajoma potrzebuje pomocy, Li postanawia wziąć udział w turnieju karate, lecz jego umiejętności okazują się niewystarczające. Jego nauczyciel Pan Han (Jackie Chan) zwraca się o pomoc do Daniela LaRusso (Ralph Macchio), aby nauczył chłopca nowego stylu walki. Połączenie dwóch różnych filozofii ma pomóc Li w wygraniu turnieju i przezwyciężeniu własnych słabości."
       }
     },
     {
-      "channel_id": "Cinemax",
-      "channel_name": "Cinemax",
-      "title": "13 godzin: Tajna misja w Benghazi",
-      "start_time": "2026-12-13T20:00:00",
-      "end_time": "2026-12-13T22:25:00",
-      "category": "film sensacyjny",
-      "year": 2016,
+      "channel_id": "HBO",
+      "channel_name": "HBO",
+      "title": "Gnijąca panna młoda Tima Burtona",
+      "start_time": "2026-12-19T18:45:00",
+      "end_time": "2026-12-19T20:00:00",
+      "category": "film animowany dla dorosłych",
+      "year": 2005,
       "tmdb": {
-        "tmdb_id": 300671,
-        "title": "13 Godzin: Tajna misja w Benghazi",
-        "year": "2016",
-        "poster": "https://image.tmdb.org/t/p/w500/6MerPEFQ0AUav4pDSMsCnqTCkR6.jpg",
-        "rating": 7.284,
-        "overview": "Zrealizowana z epickim rozmachem opowieść o ataku na amerykańską placówkę dyplomatyczną w libijskim mieście Benghazi. 11 września 2012 roku grupa uzbrojonych islamskich bojowników zorganizowała atak terrorystyczny na konsulat USA w libijskim mieście Benghazi. Zespół sześciu świetnie wyszkolonych ochroniarzy, byłych wojskowych, ruszył dyplomatom na pomoc. Żołnierze przez kilkanaście dramatycznych godzin toczyli heroiczną walkę z przeważającymi siłami wroga. Pełna napięcia, oparta na faktach opowieść o bohaterstwie i poczuciu odpowiedzialności za kraj i jego obywateli."
+        "tmdb_id": 3933,
+        "title": "Gnijąca panna młoda",
+        "year": "2005",
+        "poster": "https://image.tmdb.org/t/p/w500/xpc12sKfmICyHe8d2WY6E6gyGuS.jpg",
+        "rating": 7.598,
+        "overview": "Scenariusz filmu powstał na podstawie XIX-wiecznej legendy, pochodzącej z jednego z krajów Europy Wschodniej. Akcja filmu skupia się na losach młodzieńca o imieniu Viktor, który razem ze swoim przyjacielem wraca z podróży, aby poślubić swoją narzeczoną Victorię. Gdy zatrzymują się w lesie, Victor znajduje patyk (który tak naprawdę jest skostniałym palcem) na który dla zabawy nakłada obrączkę, po czym wypowiada słowa przysięgi małżeńskiej. Okazuje się jednak, że to palec i na dodatek należący do zamordowanej dziewczyny... Victor decyduje się zawędrować do świata zmarłych, aby ją odnaleźć i poślubić (gdyż dziewczyna uważa się za jego prawowitą małżonkę). W tym czasie jego przyszła żona, Victoria, zastanawia się gdzie jest jej ukochany..."
       }
     },
     {
-      "channel_id": "Cinemax",
-      "channel_name": "Cinemax",
-      "title": "Raport",
-      "start_time": "2026-12-13T22:25:00",
-      "end_time": "2026-12-14T00:25:00",
-      "category": "dramat biograficzny",
-      "year": 2019,
+      "channel_id": "HBO",
+      "channel_name": "HBO",
+      "title": "Beetlejuice Beetlejuice",
+      "start_time": "2026-12-19T20:00:00",
+      "end_time": "2026-12-19T21:40:00",
+      "category": "horror komediowy",
+      "year": 2024,
       "tmdb": {
-        "tmdb_id": 180,
-        "title": "Raport mniejszości",
-        "year": "2002",
-        "poster": "https://image.tmdb.org/t/p/w500/9BtQ0dL3aVb9hQLL6dCR725FFBo.jpg",
-        "rating": 7.362,
-        "overview": "Waszyngton roku 2054 - futurystyczny świat, w którym nie ma zbrodni, przyszłość można przewidzieć, a winnych ukarać, zanim popełnią planowane przestępstwo. Dowodów niedoszłych zbrodni dostarcza trójka Jasnowidzów na usługach Agencji Prewencji Departamentu Sprawiedliwości, nad której sprawnym działaniem czuwa komisarz John Anderton (Tom Cruise). Jako pierwszy ogląda obrazy przekazywane przez Jasnowidzów. Ich werdykt nie pozostawia wątpliwości - za niespełna 36 godzin John Anderton zabije człowieka, którego nawet nie zna. Rozpoczyna się szaleńczy wyścig z czasem. Anderton musi wykryć, kto go wrabia albo stanie się ofiarą \"idealnego\" systemu, który sam pomagał tworzyć. Aby wygrać musi odpowiedzieć sobie na pytanie, które jeszcze nie tak dawno nie przyszłoby mu nawet na myśl: czy Jasnowidze mogą się mylić?"
+        "tmdb_id": 4011,
+        "title": "Sok z żuka",
+        "year": "1988",
+        "poster": "https://image.tmdb.org/t/p/w500/rD36yxmak3b5VSnnpPoXG8P1D3M.jpg",
+        "rating": 7.367,
+        "overview": "Co ma zrobić para sympatycznych, kochających spokój duchów, kiedy ich dom w Nowej Anglii zostaje zajęty przez młodych nowojorczyków? \"Wezwijmy tego Beetlejuice\" - decydują. Tak więc kontaktują się z niezależnym pośmiertnym bio-egzorcystą, aby wystraszyć rodzinę. I każdy dostaje więcej niż mógłby się spodziewać."
+      }
+    },
+    {
+      "channel_id": "HBO",
+      "channel_name": "HBO",
+      "title": "Bez wyjścia",
+      "start_time": "2026-12-19T23:55:00",
+      "end_time": "2026-12-20T02:10:00",
+      "category": "komediodramat",
+      "year": 2025,
+      "tmdb": {
+        "tmdb_id": 639988,
+        "title": "Bez wyjścia",
+        "year": "2025",
+        "poster": "https://image.tmdb.org/t/p/w500/i0wW7s5hR0lMI8bRC9D1CZyNYF.jpg",
+        "rating": 7.504,
+        "overview": "Oddany człowiek rodziny i doświadczony kierownik papierni You Man-su pogrąża się w chaosie po zwolnieniu i odrzuceniu przez bezwzględny rynek pracy. Upokorzony nieudanymi rozmowami kwalifikacyjnymi i wyśmiany przez korporacyjnych strażników, postanawia odzyskać godność za wszelką cenę – decyzja ta pcha go na ścieżkę przemocy, z której nie ma już odwrotu."
       }
     },
     {
@@ -9547,7 +9408,7 @@
         "title": "Mężczyzna, który widział niedźwiedzia",
         "year": "2025",
         "poster": "https://image.tmdb.org/t/p/w500/xAQF7bXkaQwEdwpHGXXjiDISpSa.jpg",
-        "rating": 5.5,
+        "rating": 5.477,
         "overview": "Grégoire i Michel nie należą do tego samego pokolenia, ale łączy ich przyjaźń, miłość do natury i wielka sympatia do niedźwiedzia, który uciekł z cyrku."
       }
     },
@@ -10135,7 +9996,7 @@
         "title": "Sztuka kradzieży",
         "year": "2013",
         "poster": "https://image.tmdb.org/t/p/w500/swddUOsS9HeSx0DzJt84yGh53He.jpg",
-        "rating": 6.164,
+        "rating": 6.161,
         "overview": "Crunch Calhoun, brawurowy motocyklista i prawie-nawrócony złodziej dzieł sztuki, godzi się wrócić do przestępczej gry i wziąć udział w jeszcze jednej, niezwykle zyskownej kradzieży, razem ze swoim nieodpowiedzialnym bratem Nickym. Crunch zbiera stary zespół i opracowuje plan kradzieży bezcennego starodruku. Jednak udany skok prowadzi do kolejnego, daleko bardziej ryzykownego planu autorstwa Nicky'ego. To z czego bracia nie zdają sobie sprawy to fakt, że każdy chce osiągnąć inny cel, a plan idzie nie po ich myśli."
       }
     },
@@ -10152,7 +10013,7 @@
         "title": "Podziemny krąg",
         "year": "1999",
         "poster": "https://image.tmdb.org/t/p/w500/efBb4gjjKneUoBVgfFOUu2OwihS.jpg",
-        "rating": 8.4,
+        "rating": 8.438,
         "overview": "Cierpiący na bezsenność mężczyzna poznaje gardzącego konsumpcyjnym stylem życia Tylera Durdena, który jest jego zupełnym przeciwieństwem."
       }
     },
@@ -10288,7 +10149,7 @@
         "title": "Sztuka kradzieży",
         "year": "2013",
         "poster": "https://image.tmdb.org/t/p/w500/swddUOsS9HeSx0DzJt84yGh53He.jpg",
-        "rating": 6.164,
+        "rating": 6.161,
         "overview": "Crunch Calhoun, brawurowy motocyklista i prawie-nawrócony złodziej dzieł sztuki, godzi się wrócić do przestępczej gry i wziąć udział w jeszcze jednej, niezwykle zyskownej kradzieży, razem ze swoim nieodpowiedzialnym bratem Nickym. Crunch zbiera stary zespół i opracowuje plan kradzieży bezcennego starodruku. Jednak udany skok prowadzi do kolejnego, daleko bardziej ryzykownego planu autorstwa Nicky'ego. To z czego bracia nie zdają sobie sprawy to fakt, że każdy chce osiągnąć inny cel, a plan idzie nie po ich myśli."
       }
     },
@@ -10305,7 +10166,7 @@
         "title": "Dwóch gniewnych ludzi",
         "year": "2003",
         "poster": "https://image.tmdb.org/t/p/w500/39gvJYnGkh2TEx100A1M0iPUo8A.jpg",
-        "rating": 6.157,
+        "rating": 6.156,
         "overview": "Adam Sandler i Jack Nicholson występują jako pacjent i jego terapeuta, chociaż czasem można mieć wątpliwości, który z nich jest kim. Po drobnym nieporozumieniu powstałym przy wejściu do samolotu, następuje ciąg niekontrolowanych zdarzeń, które skutkują skierowaniem przez sędzinę Daniels (Lynn Thigpen) dotąd raczej spokojnego i opanowanego Dave'a Buznika (Adam Sandler) na terapię, mającą nauczyć go kontrolować swój gniew. Prowadzi ją doktor Buddy Rydell (Jack Nicholson), zaś uczęszczają na nią bardzo ekscentryczni i wybuchowi pacjenci."
       }
     },
@@ -10605,7 +10466,7 @@
         "title": "Milczenie owiec",
         "year": "1991",
         "poster": "https://image.tmdb.org/t/p/w500/qWG1nSFlp4oNwSSTCPk3Q3n4FlD.jpg",
-        "rating": 8.3,
+        "rating": 8.346,
         "overview": "Psychopata porywa i morduje młode kobiety na środkowym zachodzie. Wierząc, że w ujęciu tego mordercy dopomoże tylko inny przestępca, F.B.I. wysyła agentkę Clarice Starling (Jodie Foster) na wywiad z obłąkanym więźniem, który może dostarczyć psychologicznych przesłanek i tropów do kolejnych działań zabójcy. Więzień, psychiatra, dr. Hannibal Lecter (Anthony Hopkins) jest genialnym mordercą-kanibalem, który pomoże Agentce Starling, jeżeli ona będzie karmić jego chorą ciekawość detalami ze swojego skomplikowanego życia. Ta pokręcona relacja zmusza Starling nie tylko do konfrontacji z jej psychicznymi demonami, ale doprowadza ją również do spotkania twarzą w twarz z szalonym, ohydnym mordercą, wcieleniem zła tak potężnym, że nie będzie miała odwagi - ani siły - by go zatrzymać!"
       }
     },
@@ -10627,220 +10488,233 @@
       }
     },
     {
-      "channel_id": "Kino Polska",
-      "channel_name": "Kino Polska",
-      "title": "Ciemno, prawie noc",
-      "start_time": "2026-12-13T00:00:00",
-      "end_time": "2026-12-13T02:45:00",
-      "category": "thriller",
-      "year": 2019,
+      "channel_id": "Cinemax",
+      "channel_name": "Cinemax",
+      "title": "Urodzeni mordercy",
+      "start_time": "2026-12-19T00:15:00",
+      "end_time": "2026-12-19T02:15:00",
+      "category": "dramat sensacyjny",
+      "year": 1994,
       "tmdb": {
-        "tmdb_id": 573858,
-        "title": "Ciemno, prawie noc",
-        "year": "2019",
-        "poster": "https://image.tmdb.org/t/p/w500/yneUj7BytuFSlq8EFVfq5WLFyxn.jpg",
-        "rating": 3.9,
-        "overview": "Kiedy Wałbrzychem wstrząsa seria tajemniczych zaginięć dzieci, do miasta przybywa dziennikarka Alicja Tabor. Powracająca po latach w rodzinne strony, nieustępliwa reporterka chce poznać rodziny zaginionych i rozwikłać zagadkę, wobec której nawet policja okazuje się bezsilna."
+        "tmdb_id": 241,
+        "title": "Urodzeni mordercy",
+        "year": "1994",
+        "poster": "https://image.tmdb.org/t/p/w500/cYbt1gMi49BimIvkI5CwlCepcOU.jpg",
+        "rating": 7.042,
+        "overview": "Oliver Stone w swoim najnowszym filmie ukazuje historię dwójki młodych bezwzględnych morderców, dokonujących serii przestępstw z zimną krwią. Ukazuje mass media, które z Micki i Mallory Knox czynią prawdziwych kultowych bohaterów. A także amerykańskie społeczeństwo, które pozornie przestraszone, nieodparcie ciągnie do miejsca zbrodni nawet gdyby miało się okazać, że następna kula będzie wymierzona prosto w ich serca."
       }
     },
     {
-      "channel_id": "Kino Polska",
-      "channel_name": "Kino Polska",
-      "title": "Wesele",
-      "start_time": "2026-12-13T02:45:00",
-      "end_time": "2026-12-13T05:40:00",
-      "category": "dramat obyczajowy",
-      "year": 2021,
+      "channel_id": "Cinemax",
+      "channel_name": "Cinemax",
+      "title": "Thinestra",
+      "start_time": "2026-12-19T02:15:00",
+      "end_time": "2026-12-19T03:40:00",
+      "category": "horror",
+      "year": 2025,
       "tmdb": {
-        "tmdb_id": 521844,
-        "title": "I znowu wesele",
-        "year": "2019",
-        "poster": "https://image.tmdb.org/t/p/w500/jX3F1YswbWByfJgHG6Ppy6eS3yx.jpg",
-        "rating": 5.9,
-        "overview": "Unikająca zobowiązań 27-letnia, Maya Baylor podczas jednego ze spotkań ze swoim przyjacielem Alexem postanawia zaryzykować i umówić się na randkę w ciemno z nieznajomym mężczyzną przez aplikację. Kiedy poznaje Jake’a - swojego pierwszego kandydata, jej strach przed związkami z dnia na dzień coraz bardziej wydaje się ustępować prawdziwej miłości. Wszystko zaczyna się komplikować, gdy jako początkująca para zostają zaproszeni na nadchodzące siedem wesel, które mocno namieszają w ich relacji, a dawne problemy z zaangażowaniem powrócą ze zdwojoną siłą."
+        "tmdb_id": 1481946,
+        "title": "Thinestra",
+        "year": "2026",
+        "poster": "https://image.tmdb.org/t/p/w500/ubsAc9vU7FYoMcWAIokD2L6nRQZ.jpg",
+        "rating": 5.3,
+        "overview": "Młoda kobieta sięga po nową pigułkę na odchudzanie, a zrzucony tłuszcz powraca w postaci jej żądnego krwi sobowtóra."
       }
     },
     {
-      "channel_id": "Kino Polska",
-      "channel_name": "Kino Polska",
-      "title": "Instalove",
-      "start_time": "2026-12-13T05:40:00",
-      "end_time": "2026-12-13T06:00:00",
-      "category": "etiuda filmowa",
-      "year": 2022,
-      "tmdb": {
-        "tmdb_id": 1618423,
-        "title": "InstaLove",
-        "year": "2022",
-        "poster": null,
-        "rating": 0.0,
-        "overview": "Angelika i Emil są przykładem związku idealnego. Kiedy dziewczyna odkrywa tajemnicę chłopaka jej świat wywraca się do góry nogami. Pewnych rzeczy nie da się ukryć, zwłaszcza kiedy obserwuje Cię 180 tysięcy ludzi."
-      }
-    },
-    {
-      "channel_id": "Kino Polska",
-      "channel_name": "Kino Polska",
-      "title": "Och! Kabaret",
-      "start_time": "2026-12-13T06:00:00",
-      "end_time": "2026-12-13T06:55:00",
-      "category": "program rozrywkowy",
-      "year": 2023
-    },
-    {
-      "channel_id": "Kino Polska",
-      "channel_name": "Kino Polska",
-      "title": "Bolek i Lolek - Pogromca zwierząt",
-      "start_time": "2026-12-13T06:55:00",
-      "end_time": "2026-12-13T07:05:00",
-      "category": "serial animowany",
-      "year": 1964
-    },
-    {
-      "channel_id": "Kino Polska",
-      "channel_name": "Kino Polska",
-      "title": "Bolek i Lolek - Corrida",
-      "start_time": "2026-12-13T07:05:00",
-      "end_time": "2026-12-13T07:25:00",
-      "category": "serial animowany",
-      "year": 1963
-    },
-    {
-      "channel_id": "Kino Polska",
-      "channel_name": "Kino Polska",
-      "title": "Bolek i Lolek - Indiańskie trofeum",
-      "start_time": "2026-12-13T07:25:00",
-      "end_time": "2026-12-13T07:35:00",
-      "category": "serial animowany",
-      "year": 1963
-    },
-    {
-      "channel_id": "Kino Polska",
-      "channel_name": "Kino Polska",
-      "title": "Bolek i Lolek - Kosmonauci",
-      "start_time": "2026-12-13T07:35:00",
-      "end_time": "2026-12-13T07:45:00",
-      "category": "serial animowany",
-      "year": 1964
-    },
-    {
-      "channel_id": "Kino Polska",
-      "channel_name": "Kino Polska",
-      "title": "Ranking naj polskiego kina",
-      "start_time": "2026-12-13T07:55:00",
-      "end_time": "2026-12-13T08:35:00",
-      "category": "program rozrywkowy",
-      "year": 2024
-    },
-    {
-      "channel_id": "Kino Polska",
-      "channel_name": "Kino Polska",
-      "title": "Ranking naj polskiego kina",
-      "start_time": "2026-12-13T08:35:00",
-      "end_time": "2026-12-13T09:15:00",
-      "category": "program rozrywkowy",
-      "year": 2024
-    },
-    {
-      "channel_id": "Kino Polska",
-      "channel_name": "Kino Polska",
-      "title": "Zakazane piosenki",
-      "start_time": "2026-12-13T10:20:00",
-      "end_time": "2026-12-13T12:45:00",
-      "category": "film wojenny",
-      "year": 1946
-    },
-    {
-      "channel_id": "Kino Polska",
-      "channel_name": "Kino Polska",
-      "title": "Bitwa pod Wiedniem",
-      "start_time": "2026-12-13T12:45:00",
-      "end_time": "2026-12-13T15:25:00",
+      "channel_id": "Cinemax",
+      "channel_name": "Cinemax",
+      "title": "Dwaj prokuratorzy",
+      "start_time": "2026-12-19T03:40:00",
+      "end_time": "2026-12-19T05:35:00",
       "category": "dramat historyczny",
-      "year": 2012,
+      "year": 2025,
       "tmdb": {
-        "tmdb_id": 166452,
-        "title": "Bitwa pod Wiedniem",
-        "year": "2012",
-        "poster": "https://image.tmdb.org/t/p/w500/oRkTR4bzDJHpTkrUMMEmSlZSkBU.jpg",
-        "rating": 4.3,
-        "overview": "Latem 1683 roku trzysta tysięcy wojowników Imperium Osmańskiego pod wodzą Wielkiego Wezyra Kary Mustafy rozpoczyna oblężenie Wiednia. Po ucieczce Cesarza Leopolda los miasta staje się coraz bardziej niepewny. Jeśli Wiedeń upadnie, armia Wielkiego Wezyra bez trudu dotrze aż do Morza Północnego, a potem także do Rzymu. Po wielu tygodniach oblężenia, 12 września 1683 roku, dochodzi do decydującej bitwy. Szale zwycięstwa przechylają się wielokrotnie. W chwili, gdy wszystko zapowiada bliski tryumf armii Wielkiego Wezyra, do boju włączają się polskie wojska. Pod wodzą króla Jana III Sobieskiego husaria stacza morderczą walkę, w której ważą się nie tylko losy miasta, ale i całej Europy."
-      }
-    },
-    {
-      "channel_id": "Kino Polska",
-      "channel_name": "Kino Polska",
-      "title": "Pokaż, kotku, co masz w środku",
-      "start_time": "2026-12-13T15:25:00",
-      "end_time": "2026-12-13T17:30:00",
-      "category": "komedia",
-      "year": 2011,
-      "tmdb": {
-        "tmdb_id": 112527,
-        "title": "Pokaż kotku, co masz w środku",
-        "year": "2011",
-        "poster": "https://image.tmdb.org/t/p/w500/cMXjvEqBZG7BpAhMSWpiHXnDpsT.jpg",
-        "rating": 4.8,
-        "overview": "Fabuła to seria feralnych zdarzeń przytrafiająca się nieprzeciętnym postaciom. Ojciec głównego bohatera, Zygmunt, w niespodziewanym momencie decyduje się poślubić nieznajomą, tajemniczą kobietę. Krótko po tym zdarzeniu traci wszystkie pieniądze, a jego syn, Andrzej, postanawia odzyskać je uprowadzając podejrzaną o to dziewczynę, w której od razu się zakochuje. Oprócz tego Zygmunt musi stawić czoła niestrudzonemu adoratorowi swojej żony, a całą, i tak już wystarczająco napiętą sytuację rodzinną, komplikuje romans dorosłej córki. Dodatkowo akcję urozmaica Jan Frycz w roli niepozostającego obojętnym na wdzięki swej seksownej pielęgniarki lekarza, atrakcyjna uczennica z głową pełną szalonych pomysłów, szef stacji benzynowej, któremu tankowanie weszło w krew a także wiele nietuzinkowych postaci."
-      }
-    },
-    {
-      "channel_id": "Kino Polska",
-      "channel_name": "Kino Polska",
-      "title": "Seksmisja",
-      "start_time": "2026-12-13T17:30:00",
-      "end_time": "2026-12-13T20:00:00",
-      "category": "komedia SF",
-      "year": 1983
-    },
-    {
-      "channel_id": "Kino Polska",
-      "channel_name": "Kino Polska",
-      "title": "Innego końca nie będzie",
-      "start_time": "2026-12-13T20:00:00",
-      "end_time": "2026-12-13T22:00:00",
-      "category": "film obyczajowy",
-      "year": 2024,
-      "tmdb": {
-        "tmdb_id": 1282165,
-        "title": "Innego końca nie będzie",
+        "tmdb_id": 1257406,
+        "title": "Dwaj prokuratorzy",
         "year": "2025",
-        "poster": "https://image.tmdb.org/t/p/w500/raxdFxCNzTYsX7izacxNAmJ7hNg.jpg",
-        "rating": 5.9,
-        "overview": "Po powrocie do rodzinnego domu Ola musi naprawić relacje z najbliższymi, którzy próbują ułożyć sobie życie po samobójczej śmierci ojca."
+        "poster": "https://image.tmdb.org/t/p/w500/rEAgCzWPhw0Y3swmCSqvEdSI9sl.jpg",
+        "rating": 6.775,
+        "overview": "Związek Radziecki, 1937 r. Tysiące listów więźniów niesłusznie oskarżonych przez reżim zostaje spalonych w celi więziennej. Wbrew wszelkim przeciwnościom jeden z nich dociera do celu, na biurko nowo mianowanego lokalnego prokuratora, Aleksandra Korniewa. Walczy o spotkanie z więźniem, ofiarą agentów tajnej policji, NKWD. Doświadczony i uczciwy bolszewik, młody prokurator uważa, że ​​doszło do awarii. Dążenie do sprawiedliwości zaprowadzi go do biura Prokuratora Generalnego w Moskwie. W czasach wielkich czystek stalinowskich człowiek pogrążył się w totalitarnym reżimie, którego nazwy nie dało się nazwać."
       }
     },
     {
-      "channel_id": "Kino Polska",
-      "channel_name": "Kino Polska",
-      "title": "Dobrze się kłamie w miłym towarzystwie",
-      "start_time": "2026-12-13T22:00:00",
-      "end_time": "2026-12-13T23:55:00",
-      "category": "komediodramat",
-      "year": 2016,
+      "channel_id": "Cinemax",
+      "channel_name": "Cinemax",
+      "title": "Próg bólu",
+      "start_time": "2026-12-19T05:35:00",
+      "end_time": "2026-12-19T06:00:00",
+      "category": "film krótkometrażowy",
+      "year": 2024
+    },
+    {
+      "channel_id": "Cinemax",
+      "channel_name": "Cinemax",
+      "title": "Ricky Bobby - Demon prędkości",
+      "start_time": "2026-12-19T06:00:00",
+      "end_time": "2026-12-19T07:45:00",
+      "category": "komedia obyczajowa",
+      "year": 2006,
       "tmdb": {
-        "tmdb_id": 381341,
-        "title": "Dobrze się kłamie w miłym towarzystwie",
-        "year": "2016",
-        "poster": "https://image.tmdb.org/t/p/w500/4vWB6mLM1T1BA7X2Ptevymd8aQt.jpg",
-        "rating": 7.843,
-        "overview": "Siedmioro długoletnich przyjaciół spotyka się na kolacji. Dla urozmaicenia wieczoru rozpoczynają zabawę polegającą na dzieleniu się między sobą treścią każdego SMS-a, e-maila lub rozmowy telefonicznej, jakie otrzymują w trakcie spotkania. Kiedy tym samym wiele tajemnic zaczyna wypływać na światło dzienne, niewinna gra rodzi konflikty, które niełatwo będzie zażegnać..."
+        "tmdb_id": 9718,
+        "title": "Ricky Bobby - Demon prędkości",
+        "year": "2006",
+        "poster": "https://image.tmdb.org/t/p/w500/3iCiTqsmJz1mO85AHzTiHNkRmb6.jpg",
+        "rating": 6.388,
+        "overview": "Ricky Bobby już w dzieciństwie kochał samochody i tak jak jego ojciec został kierowcą rajdowym. Od samego początku przyświeca mu jeden cel - zawsze być pierwszym na mecie. Tej zasady wiernie się trzyma, dzięki czemu zwycięża w kolejnych zawodach NASCAR i staje się bohaterem narodowym. Pozycja Bobby’ego jest zagrożona, gdy pojawia się francuski kierowca Formuły 1, z którym musi stanąć do wyścigu."
       }
     },
     {
-      "channel_id": "Kino Polska",
-      "channel_name": "Kino Polska",
-      "title": "Sponsoring",
-      "start_time": "2026-12-13T23:55:00",
-      "end_time": "2026-12-14T02:10:00",
-      "category": "dramat społeczny",
-      "year": 2011,
+      "channel_id": "Cinemax",
+      "channel_name": "Cinemax",
+      "title": "Klik: I robisz, co chcesz",
+      "start_time": "2026-12-19T07:45:00",
+      "end_time": "2026-12-19T09:35:00",
+      "category": "komedia",
+      "year": 2006,
       "tmdb": {
-        "tmdb_id": 85545,
-        "title": "Sponsoring",
-        "year": "2011",
-        "poster": "https://image.tmdb.org/t/p/w500/82GSIbP5p6vURqkvHeSNcNgTOGW.jpg",
-        "rating": 5.281,
-        "overview": "Sceny z życia paryskich studentek dorabiających sobie prostytucją - w obiektywie Małgorzaty Szumowskiej, autorki \"33 scen z życia\" - jednego z najczęściej nagradzanych polskich filmów ostatnich lat. Anna, dobrze sytuowana dziennikarka, przygotowuje artykuł na temat prostytucji wśród studentek. W trakcie pracy nad materiałem poznaje dwie sprzedające swoje ciała dziewczyny - Charlotte oraz Alicję, które wprowadzają ją w świat płatnej miłości. Odstręczający, ale też - ku zaskoczeniu Anny - na swój sposób pociągający."
+        "tmdb_id": 9339,
+        "title": "Klik: I robisz, co chcesz",
+        "year": "2006",
+        "poster": "https://image.tmdb.org/t/p/w500/gcBgdbBzpCu7wnsgiMd3wUatIXu.jpg",
+        "rating": 6.319,
+        "overview": "Goniący za karierą architekt otrzymuje od nowo poznanego sprzedawcy pilota, dzięki któremu może kontrolować różne części swojego życia."
+      }
+    },
+    {
+      "channel_id": "Cinemax",
+      "channel_name": "Cinemax",
+      "title": "Zęby mleczne",
+      "start_time": "2026-12-19T09:35:00",
+      "end_time": "2026-12-19T11:20:00",
+      "category": "dramat kryminalny",
+      "year": 2025,
+      "tmdb": {
+        "tmdb_id": 1517125,
+        "title": "Zęby mleczne",
+        "year": "2025",
+        "poster": "https://image.tmdb.org/t/p/w500/kAQbRsOCdSiGMRHQxpS2dMsDOMQ.jpg",
+        "rating": 6.333,
+        "overview": "Rumunia, 1989. Zmierzch dyktatury Nicolae Ceaușescu. W małym, odizolowanym miasteczku dziesięcioletnia Maria jest ostatnią osobą, która widziała, jak jej siostra znika na jej oczach. Rozdarta stratą, próbuje odnaleźć sens w nowej, przerażającej rzeczywistości. Czy znajdzie w sobie odwagę, by dorosnąć?"
+      }
+    },
+    {
+      "channel_id": "Cinemax",
+      "channel_name": "Cinemax",
+      "title": "Dwóch mężczyzn w mieście",
+      "start_time": "2026-12-19T11:20:00",
+      "end_time": "2026-12-19T13:15:00",
+      "category": "film obyczajowy",
+      "year": 2014,
+      "tmdb": {
+        "tmdb_id": 254772,
+        "title": "Dwóch mężczyzn w mieście",
+        "year": "2014",
+        "poster": "https://image.tmdb.org/t/p/w500/df8tTDXxd4wgDgaldnph2I0R2UB.jpg",
+        "rating": 5.516,
+        "overview": "Po trudnej młodości i 18 latach w więzieniu William odzyskuje wolność i chce zacząć uczciwe życie, lecz przeszłość szybko go dogania."
+      }
+    },
+    {
+      "channel_id": "Cinemax",
+      "channel_name": "Cinemax",
+      "title": "CJ7",
+      "start_time": "2026-12-19T13:15:00",
+      "end_time": "2026-12-19T14:45:00",
+      "category": "komedia",
+      "year": 2008,
+      "tmdb": {
+        "tmdb_id": 13688,
+        "title": "CJ7",
+        "year": "2008",
+        "poster": "https://image.tmdb.org/t/p/w500/fUnzMEhXWTNPVdV59KQL2YCxPUS.jpg",
+        "rating": 7.3,
+        "overview": "Chow Ti jest biednym robotnikiem budowlanym żyjącym w slumsach. Po śmierci żony samotnie wychowuje syna Dicky'ego. Chcąc, aby jego dziecko zaszło w życiu znacznie wyżej niż on sam, niemal wszystkie pieniądze przeznacza na czesne syna w elitarnej, prywatnej szkole. Kolegami Dicky'ego są tam dzieci z zamożnych rodzin, które wyśmiewają jego brudne ubrania i rozwalające się buty. Bawią się najdroższymi zabawkami, o których Dicky może tylko pomarzyć. Pewnego dnia, przeszukując jak zwykle wysypisko śmieci w poszukaniu czegoś wartościowego, Chow Ti znajduje coś wyglądającego jak piłka. Zabiera ją dla syna. Wkrótce okazuje się, że jest to kosmiczna zabawka, pozostawiona na Ziemi przez przybyszów z innej planety."
+      }
+    },
+    {
+      "channel_id": "Cinemax",
+      "channel_name": "Cinemax",
+      "title": "Najdzielniejsza",
+      "start_time": "2026-12-19T14:45:00",
+      "end_time": "2026-12-19T16:25:00",
+      "category": "film obyczajowy",
+      "year": 2025,
+      "tmdb": {
+        "tmdb_id": 1308618,
+        "title": "Najdzielniejsza",
+        "year": "2025",
+        "poster": "https://image.tmdb.org/t/p/w500/kpUkx4nxuH9ssoTi4NLunlRcXgu.jpg",
+        "rating": 6.75,
+        "overview": "Bertille, młodsza z dwóch sióstr z rodziny Roussier, cierpi na poważne upośledzenie, którego diagnoza jest niepewna. Rodzina żyje w niepewnej równowadze, mając pod opieką dziecko, które monopolizuje wysiłki i myśli wszystkich i które w każdej chwili może stracić życie. Każdy buduje siebie, żyje najlepiej jak potrafi, dostosowując się do wymagań tego rytmu i niepewności, które mu towarzyszą. Rodzice, Madeleine i Gilles, starsza siostra, Marion. Jak wygląda codzienne życie i przyszłość matki, ojca, pary, nastolatki, która zbyt szybko dorosła z powodu odpowiedzialności za młodszą córkę? Gdy zostaje postawiona nowa diagnoza, karty zostają potasowane, a przed nami pojawia się nowy horyzont..."
+      }
+    },
+    {
+      "channel_id": "Cinemax",
+      "channel_name": "Cinemax",
+      "title": "Klik: I robisz, co chcesz",
+      "start_time": "2026-12-19T16:25:00",
+      "end_time": "2026-12-19T18:15:00",
+      "category": "komedia",
+      "year": 2006,
+      "tmdb": {
+        "tmdb_id": 9339,
+        "title": "Klik: I robisz, co chcesz",
+        "year": "2006",
+        "poster": "https://image.tmdb.org/t/p/w500/gcBgdbBzpCu7wnsgiMd3wUatIXu.jpg",
+        "rating": 6.319,
+        "overview": "Goniący za karierą architekt otrzymuje od nowo poznanego sprzedawcy pilota, dzięki któremu może kontrolować różne części swojego życia."
+      }
+    },
+    {
+      "channel_id": "Cinemax",
+      "channel_name": "Cinemax",
+      "title": "Ricky Bobby - Demon prędkości",
+      "start_time": "2026-12-19T18:15:00",
+      "end_time": "2026-12-19T20:00:00",
+      "category": "komedia obyczajowa",
+      "year": 2006,
+      "tmdb": {
+        "tmdb_id": 9718,
+        "title": "Ricky Bobby - Demon prędkości",
+        "year": "2006",
+        "poster": "https://image.tmdb.org/t/p/w500/3iCiTqsmJz1mO85AHzTiHNkRmb6.jpg",
+        "rating": 6.388,
+        "overview": "Ricky Bobby już w dzieciństwie kochał samochody i tak jak jego ojciec został kierowcą rajdowym. Od samego początku przyświeca mu jeden cel - zawsze być pierwszym na mecie. Tej zasady wiernie się trzyma, dzięki czemu zwycięża w kolejnych zawodach NASCAR i staje się bohaterem narodowym. Pozycja Bobby’ego jest zagrożona, gdy pojawia się francuski kierowca Formuły 1, z którym musi stanąć do wyścigu."
+      }
+    },
+    {
+      "channel_id": "Cinemax",
+      "channel_name": "Cinemax",
+      "title": "A.I.: Sztuczna inteligencja",
+      "start_time": "2026-12-19T20:00:00",
+      "end_time": "2026-12-19T22:25:00",
+      "category": "film SF",
+      "year": 2001,
+      "tmdb": {
+        "tmdb_id": 644,
+        "title": "A.I. Sztuczna inteligencja",
+        "year": "2001",
+        "poster": "https://image.tmdb.org/t/p/w500/crls6h5cTyztGDKvgZp1W1RMNaM.jpg",
+        "rating": 7.079,
+        "overview": "Kiedy prototypowy robot-dziecko o imieniu David (Haley Joel Osment) zostaje zaprogramowany, by kochać, jego ludzcy rodzice nie są na to przygotowani. Porzucony w obcym i wrogim świecie David zaprzyjaźnia się ze sprytnym robotem (Jude Law) i wyrusza w spektakularną podróż, dzięki której może odkryć prawdę o sobie samym."
+      }
+    },
+    {
+      "channel_id": "Cinemax",
+      "channel_name": "Cinemax",
+      "title": "Złap mnie, jeśli potrafisz",
+      "start_time": "2026-12-19T22:25:00",
+      "end_time": "2026-12-20T00:45:00",
+      "category": "komedia kryminalna",
+      "year": 2002,
+      "tmdb": {
+        "tmdb_id": 640,
+        "title": "Złap mnie, jeśli potrafisz",
+        "year": "2002",
+        "poster": "https://image.tmdb.org/t/p/w500/di4jwznxiu03bjGV1UvKR42v6we.jpg",
+        "rating": 7.978,
+        "overview": "Frank W. Abagnale pracował jako lekarz, prawnik oraz pilot wielkiej linii lotniczej - wszystko to, zanim ukończył 21 lat. Był mistrzem oszustwa, a także błyskotliwym fałszerzem. Dzięki niezwykłym zdolnościom do podrabiania podpisów na czekach, zgromadził fortunę wartą miliony dolarów. Agent FBI Carl Hanratty postawił sobie za główny cel złapanie Franka i doprowadzenie go przed oblicze sprawiedliwości. Frank jednak zawsze jest o krok przed agentem, zostawiając przynętę, która sprawia, że kontynuuje on pościg."
       }
     },
     {
@@ -11985,6 +11859,92 @@
       "end_time": "2026-12-18T20:00:00",
       "category": "serial biograficzny",
       "year": 2012
+    },
+    {
+      "channel_id": "Kino Polska",
+      "channel_name": "Kino Polska",
+      "title": "Dobrze się kłamie w miłym towarzystwie",
+      "start_time": "2026-12-18T20:00:00",
+      "end_time": "2026-12-18T22:00:00",
+      "category": "komediodramat",
+      "year": 2016,
+      "tmdb": {
+        "tmdb_id": 381341,
+        "title": "Dobrze się kłamie w miłym towarzystwie",
+        "year": "2016",
+        "poster": "https://image.tmdb.org/t/p/w500/4vWB6mLM1T1BA7X2Ptevymd8aQt.jpg",
+        "rating": 7.843,
+        "overview": "Siedmioro długoletnich przyjaciół spotyka się na kolacji. Dla urozmaicenia wieczoru rozpoczynają zabawę polegającą na dzieleniu się między sobą treścią każdego SMS-a, e-maila lub rozmowy telefonicznej, jakie otrzymują w trakcie spotkania. Kiedy tym samym wiele tajemnic zaczyna wypływać na światło dzienne, niewinna gra rodzi konflikty, które niełatwo będzie zażegnać..."
+      }
+    },
+    {
+      "channel_id": "Kino Polska",
+      "channel_name": "Kino Polska",
+      "title": "Wrooklyn Zoo",
+      "start_time": "2026-12-18T22:00:00",
+      "end_time": "2026-12-19T00:50:00",
+      "category": "dramat obyczajowy",
+      "year": 2024,
+      "tmdb": {
+        "tmdb_id": 1270766,
+        "title": "Wrooklyn Zoo",
+        "year": "2024",
+        "poster": "https://image.tmdb.org/t/p/w500/u9YvGb8eDmmcRt1xhezZ9zK3fj1.jpg",
+        "rating": 6.4,
+        "overview": "Zbuntowany maturzysta i magnetyczna romska dziewczyna przeżywają burzliwy romans w mieście wstrząsanym wojną gangów."
+      }
+    },
+    {
+      "channel_id": "Kino Polska",
+      "channel_name": "Kino Polska",
+      "title": "Dzień świra",
+      "start_time": "2026-12-19T00:50:00",
+      "end_time": "2026-12-19T02:55:00",
+      "category": "komediodramat",
+      "year": 2002,
+      "tmdb": {
+        "tmdb_id": 20719,
+        "title": "Dzień świra",
+        "year": "2002",
+        "poster": "https://image.tmdb.org/t/p/w500/o1xOJcjH1ZlsRS7Y608D42Oq0Dw.jpg",
+        "rating": 7.588,
+        "overview": "Rozczarowany życiem nauczyciel przez cały doprowadzający go do szału dzień szuka przyczyny swoich niepowodzeń, o które wini wszystkich oprócz siebie."
+      }
+    },
+    {
+      "channel_id": "Kino Polska",
+      "channel_name": "Kino Polska",
+      "title": "Przepraszam, czy tu biją",
+      "start_time": "2026-12-19T02:55:00",
+      "end_time": "2026-12-19T04:35:00",
+      "category": "film sensacyjny",
+      "year": 1976,
+      "tmdb": {
+        "tmdb_id": 318545,
+        "title": "Przepraszam, czy tu biją?",
+        "year": "1976",
+        "poster": "https://image.tmdb.org/t/p/w500/2BSpj40F9EHwec0HGujeLaeXxUB.jpg",
+        "rating": 6.3,
+        "overview": "Przywódca przestępczej grupy, Belus, chcąc sprawdzić lojalność jej członków, organizuje fikcyjny napad. Sam powiadamia milicję i z ukrycia obserwuje, który z kolegów zdradzi. Zdrajcą okazuje się Bimber. Po jego zeznaniach milicja dowiaduje się, że napad był pozorowany, a prawdziwy skok dopiero się szykuje. Inspektorzy Milde i Górny usiłują namówić chłopaka zwanego Studentem do współpracy i uczynić wszystko, aby tym razem złapać sprytnego Belusa."
+      }
+    },
+    {
+      "channel_id": "Kino Polska",
+      "channel_name": "Kino Polska",
+      "title": "Wracając do Marka",
+      "start_time": "2026-12-19T04:35:00",
+      "end_time": "2026-12-19T06:00:00",
+      "category": "film dokumentalny",
+      "year": 2002
+    },
+    {
+      "channel_id": "Kino Polska",
+      "channel_name": "Kino Polska",
+      "title": "Och! Kabaret",
+      "start_time": "2026-12-19T06:00:00",
+      "end_time": "2026-12-19T06:50:00",
+      "category": "program rozrywkowy",
+      "year": 2023
     }
   ]
 }
